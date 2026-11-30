@@ -3667,3 +3667,136 @@
 2026-11-30 [20:13:01] 15:13 ET | in play: F | market filter ON (SPY 732.82 vs open 731.75 / VWAP 732.37) | trades today 1/2
 2026-11-30 [20:13:31] 15:13 ET | in play: F | market filter ON (SPY 732.82 vs open 731.75 / VWAP 732.37) | trades today 1/2
 2026-11-30 [20:14:01] Reached the 340-minute run limit. Handing off to the next scheduled run.
+2026-11-30 [20:14:10] Connected (strategy v2: stocks in play). Paper equity 100,162.77 | bot budget 10,000 | $50 risk per trade
+2026-11-30 [20:14:10] NEWS [ ] SOFI: UBS Maintains Hold Rating and $22 Price Target for SoFi Technologies
+2026-11-30 [20:14:10] NEWS [ ] NFLX: Netflix Co-CEO Ted Sarandos to Participate in the UBS Global TMT Conference
+2026-11-30 [20:14:10] NEWS [ ] AVGO: Morgan Stanley Names Broadcom as Top Semiconductor Pick
+2026-11-30 [20:14:10] NEWS [ ] NVDA: NVIDIA Announces Massive AI Infrastructure Buildout in Israel
+2026-11-30 [20:14:10] NEWS [+] AAPL: Apple Partners with Global News Publishers for Siri AI
+2026-11-30 [20:14:10] NEWS [+] AAPL: Apple Launches New (RED) Collection for World AIDS Day
+2026-11-30 [20:14:10] NEWS [ ] AMZN: eGain integrates AI Knowledge Hub with Amazon Bedrock and Amazon Quick
+2026-11-30 [20:14:10] NEWS [ ] NVDA: Serve Robotics Expands Collaboration with NVIDIA
+2026-11-30 [20:14:10] NEWS [ ] COIN: Hilbert Group Reports Impact of Deribit Outage on Investment Strategy
+2026-11-30 [20:14:10] NEWS [ ] MSFT: TierPoint Earns Microsoft Azure Expert Managed Services Provider Designation
+2026-11-30 [20:14:10] NEWS [ ] MSFT: Densitas Launches radVox® Assist for Dragon Copilot on Microsoft Marketplace
+2026-11-30 [20:14:10] NEWS [ ] CRM: WhiteBridge Launches 'WhiteBridge for Salesforce' Integration
+2026-11-30 [20:14:10] NEWS [ ] SHOP: iDenfy Earns Built for Shopify Status
+2026-11-30 [20:14:10] NEWS [ ] NVDA: NVIDIA Expands National Security and Export Control Compliance Programs
+2026-11-30 [20:14:10] NEWS [ ] TSLA: CLSA Raises Tesla Price Target to $520
+2026-11-30 [20:14:10] NEWS [+] SHOP: DZ Bank Upgrades Shopify to Buy From Hold
+2026-11-30 [20:14:10] NEWS [ ] UBER: Uber and Nuro Expand Autonomous Delivery Services
+2026-11-30 [20:14:10] NEWS [+] NVDA: Corsair Gaming and NVIDIA Collaborate on Enterprise XR and AI Infrastructure
+2026-11-30 [20:14:10] NEWS [ ] MSFT: Microsoft Threat Intelligence Reports on AI-Powered Hacking Framework
+2026-11-30 [20:14:10] NEWS [ ] TSLA: Norway Wealth Fund to Vote Against Elon Musk's Compensation Package
+2026-11-30 [20:14:10] NEWS [ ] ORCL: Brand Engagement Network's Cataneo MYDAS Platform Available on Oracle Cloud Marketplace
+2026-11-30 [20:14:10] NEWS [ ] AMD: AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane
+2026-11-30 [20:14:10] NEWS [ ] AVGO: Morgan Stanley Adds Broadcom to High-Conviction Buy List
+2026-11-30 [20:14:10] NEWS [ ] CRM: Wells Fargo Adjusts Price Target on Salesforce
+2026-11-30 [20:14:10] NEWS [ ] NVDA: NVIDIA CEO Jensen Huang Scheduled to Testify Before Senate Banking Committee
+2026-11-30 [20:14:10] NEWS [ ] NVDA: Sereact, MS Direct, and BESTSECRET Launch NVIDIA-Powered Robotics for Fashion Returns
+2026-11-30 [20:14:10] NEWS [ ] AMZN: Amazon Unveils AWS Quick AI-Powered Productivity Suite
+2026-11-30 [20:14:10] NEWS [ ] AMZN: Genomics Ltd. Integrates Mystra Platform with AWS Quick
+2026-11-30 [20:14:10] NEWS [ ] META: Meta Commits to Simplifying Illegal Content Reporting for EU Users
+2026-11-30 [20:14:10] NEWS [ ] MSFT: Amazon Unveils Productivity Apps to Compete with Microsoft Office
+2026-11-30 [20:14:10] NEWS [-] COIN: Coinbase Issues Statement on AI and Encryption Security
+2026-11-30 [20:14:10] NEWS [ ] JPM: JPMorgan Chase Bank Acts as Administrative Agent for Sherwin-Williams Credit Agreement
+2026-11-30 [20:14:10] NEWS [ ] BA: Moody's Affirms Boeing's Baa3 Senior Unsecured Rating with Positive Outlook
+2026-11-30 [20:14:10] NEWS [ ] JPM: JPMorgan Deploys $10 Billion Into UK Defense Firms
+2026-11-30 [20:14:10] NEWS [ ] COST: BTIG Adjusts Price Target on Costco Wholesale to $1,275 From $1,125
+2026-11-30 [20:14:10] NEWS [ ] CVX: Chevron Commences Drilling Exploration Well Offshore Namibia
+2026-11-30 [20:14:10] NEWS [ ] NKE: Nike Enters Multi-Year Offtake Agreement with Loop Industries
+2026-11-30 [20:14:10] NEWS [ ] JPM: JPMorgan Chase Files Notification of Major Holdings in Bodycote Plc
+2026-11-30 [20:14:10] NEWS [ ] MARA: MARA Holdings, Inc. Completes Acquisition of Long Ridge Energy & Power LLC
+2026-11-30 [20:14:10] NEWS [ ] COST: Caputo Flour Launches Signature "00" Baking Flour at Costco Locations in Texas
+2026-11-30 [20:14:10] NEWS [ ] JPM: JPMorgan Chase Participates in Powerfleet Debt Refinancing
+2026-11-30 [20:14:10] NEWS [ ] WMT: Morgan Stanley Removes Walmart from List
+2026-11-30 [20:14:10] NEWS [ ] XOM: BNP Paribas Adjusts Price Target on Exxon Mobil
+2026-11-30 [20:14:10] NEWS [ ] BAC: Rothschild & Co Redburn Initiates Coverage of Bank of America
+2026-11-30 [20:14:10] NEWS [ ] CVX: BNP Paribas Adjusts Price Target on Chevron
+2026-11-30 [20:14:10] NEWS [ ] CVX: Woodside Energy Completes Asset Swap With Chevron
+2026-11-30 [20:14:10] NEWS [ ] JPM: JPMorgan Chase Bank Participates in Financing for La Alegría Solar Project
+2026-11-30 [20:14:10] NEWS [ ] JPM: Rothschild & Co Redburn Initiates Coverage of JPMorgan Chase
+2026-11-30 [20:14:10] NEWS [ ] MARA: MARA Holdings, Inc. Selects Anchorage Digital Bank as Bitcoin Custodian
+2026-11-30 [20:14:10] NEWS [ ] JPM: JPMorgan Chase Developing Private Club for Ultra-Wealthy Clients
+2026-11-30 [20:14:10] NEWS [ ] F: Ford Evaluates Potential Introduction of Ranger MS-RT in Malaysia
+2026-11-30 [20:14:10] NEWS [ ] DIS: Disney's 'Hexed' Opens to Disappointing Box Office Results
+2026-11-30 [20:14:13] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-11-30 [20:14:13] Scanner: today's stocks in play: F 10.4x
+2026-11-30 [20:14:13] F: first breakout already happened earlier today, not chasing it.
+2026-11-30 [20:14:13] 15:14 ET | in play: F | market filter ON (SPY 732.82 vs open 731.75 / VWAP 732.37) | trades today 1/2
+2026-11-30 [20:14:43] 15:14 ET | in play: F | market filter ON (SPY 732.82 vs open 731.75 / VWAP 732.37) | trades today 1/2
+2026-11-30 [20:15:13] 15:15 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:15:44] 15:15 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:16:14] 15:16 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:16:45] 15:16 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:17:15] 15:17 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:17:45] 15:17 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:18:16] 15:18 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:18:46] 15:18 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:19:16] 15:19 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:19:46] 15:19 ET | in play: F | market filter ON (SPY 733.12 vs open 731.75 / VWAP 732.39) | trades today 1/2
+2026-11-30 [20:20:17] 15:20 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:20:47] 15:20 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:21:18] 15:21 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:21:48] 15:21 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:22:18] 15:22 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:22:49] 15:22 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:23:19] 15:23 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:23:49] 15:23 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:24:20] 15:24 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:24:50] 15:24 ET | in play: F | market filter ON (SPY 733.40 vs open 731.75 / VWAP 732.42) | trades today 1/2
+2026-11-30 [20:25:21] 15:25 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:25:51] 15:25 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:26:21] 15:26 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:26:52] 15:26 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:27:22] 15:27 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:27:52] 15:27 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:28:22] 15:28 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:28:53] 15:28 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:29:23] 15:29 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:29:53] 15:29 ET | in play: F | market filter ON (SPY 733.91 vs open 731.75 / VWAP 732.47) | trades today 1/2
+2026-11-30 [20:30:24] 15:30 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:30:54] 15:30 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:31:24] 15:31 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:31:55] 15:31 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:32:25] 15:32 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:32:55] 15:32 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:33:26] 15:33 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:33:56] 15:33 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:34:27] 15:34 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:34:57] 15:34 ET | in play: F | market filter ON (SPY 733.45 vs open 731.75 / VWAP 732.51) | trades today 1/2
+2026-11-30 [20:35:28] 15:35 ET | in play: F | market filter ON (SPY 734.19 vs open 731.75 / VWAP 732.55) | trades today 1/2
+2026-11-30 [20:35:58] 15:35 ET | in play: F | market filter ON (SPY 734.19 vs open 731.75 / VWAP 732.55) | trades today 1/2
+2026-11-30 [20:36:29] 15:36 ET | in play: F | market filter ON (SPY 734.19 vs open 731.75 / VWAP 732.55) | trades today 1/2
+2026-11-30 [20:36:59] 15:36 ET | in play: F | market filter ON (SPY 734.19 vs open 731.75 / VWAP 732.55) | trades today 1/2
+2026-11-30 [20:37:29] 15:37 ET | in play: F | market filter ON (SPY 734.19 vs open 731.75 / VWAP 732.55) | trades today 1/2
+2026-11-30 [20:38:00] 15:37 ET | in play: F | market filter ON (SPY 734.19 vs open 731.75 / VWAP 732.55) | trades today 1/2
+2026-11-30 [20:38:30] 15:38 ET | in play: F | market filter ON (SPY 734.19 vs open 731.75 / VWAP 732.55) | trades today 1/2
+2026-11-30 [20:39:00] 15:39 ET | in play: F | market filter ON (SPY 734.19 vs open 731.75 / VWAP 732.55) | trades today 1/2
+2026-11-30 [20:39:31] 15:39 ET | in play: F | market filter ON (SPY 734.19 vs open 731.75 / VWAP 732.55) | trades today 1/2
+2026-11-30 [20:40:01] 15:40 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:40:32] 15:40 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:41:02] 15:41 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:41:33] 15:41 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:42:03] 15:42 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:42:33] 15:42 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:43:04] 15:43 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:43:34] 15:43 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:44:04] 15:44 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:44:34] 15:44 ET | in play: F | market filter ON (SPY 734.04 vs open 731.75 / VWAP 732.62) | trades today 1/2
+2026-11-30 [20:45:05] 15:45 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:45:36] 15:45 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:46:06] 15:46 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:46:37] 15:46 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:47:07] 15:47 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:47:37] 15:47 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:48:08] 15:48 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:48:38] 15:48 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:49:09] 15:49 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:49:39] 15:49 ET | in play: F | market filter ON (SPY 734.72 vs open 731.75 / VWAP 732.68) | trades today 1/2
+2026-11-30 [20:50:09] Risk manager: closing all positions before the bell.
+2026-11-30 [20:50:39] Risk manager: closing all positions before the bell.
+2026-11-30 [20:51:09] Risk manager: closing all positions before the bell.
+2026-11-30 [20:51:40] Risk manager: closing all positions before the bell.
+2026-11-30 [21:00:12] Market closed. Next open: 2026-12-01 09:30 ET
+2026-11-30 [21:00:12] No more trading today. Shutting down until the next scheduled start.
