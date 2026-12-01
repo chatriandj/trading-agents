@@ -4505,3 +4505,6 @@
 2026-12-01 [20:49:08] 15:49 ET | in play: none | market filter ON (SPY 739.65 vs open 735.55 / VWAP 737.81) | trades today 0/2
 2026-12-01 [20:49:40] 15:49 ET | in play: none | market filter ON (SPY 739.65 vs open 735.55 / VWAP 737.81) | trades today 0/2
 2026-12-01 [20:59:57] Reached the 340-minute run limit. Handing off to the next scheduled run.
+2026-12-01 [21:01:57] Connected (strategy v2: stocks in play). Paper equity 100,166.26 | bot budget 10,000 | $50 risk per trade
+2026-12-01 [21:01:58] Market closed. Next open: 2026-12-02 09:30 ET
+2026-12-01 [21:01:58] No more trading today. Shutting down until the next scheduled start.
