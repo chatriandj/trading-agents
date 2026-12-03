@@ -5448,3 +5448,820 @@
 2026-12-03 [14:52:58] 09:52 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 734.34 vs open 733.13 / VWAP 734.26) | trades today 2/2
 2026-12-03 [14:53:28] Reached the 340-minute run limit.
 2026-12-03 [14:53:30] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
+2026-12-03 [14:53:41] Connected (strategy v2: stocks in play). Paper equity 100,174.16 | bot budget 10,000 | $50 risk per trade
+2026-12-03 [14:53:41] NEWS [ ] AAPL: Apple Announces Winners of the 2026 App Store Awards
+2026-12-03 [14:53:41] NEWS [ ] SMCI: Supermicro and Epic Semi Sign MoU for Saudi Arabia AI Infrastructure
+2026-12-03 [14:53:41] NEWS [ ] COIN: California Attorney General Files Amicus Briefs Supporting State Regulation of Prediction Markets
+2026-12-03 [14:53:41] NEWS [+] ORCL: Kern Medical Expands Relationship with Oracle Health
+2026-12-03 [14:53:41] NEWS [ ] AMZN: Ambetter Health Collaborates with Amazon Prime to Reward Healthy Activities
+2026-12-03 [14:53:41] NEWS [+] NVDA: Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions
+2026-12-03 [14:53:41] NEWS [+] TSLA: Tesla November Vehicle Registrations in Germany Increase 257% Year-Over-Year
+2026-12-03 [14:53:41] NEWS [+] AMZN: AWS Expands AI Partnerships with OpenAI and Anthropic
+2026-12-03 [14:53:41] NEWS [ ] MSFT: CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment
+2026-12-03 [14:53:41] NEWS [ ] COIN: Coinbase CFO Alesia Haas to Participate in Nasdaq London Investor Conference
+2026-12-03 [14:53:41] NEWS [ ] SHOP: Shopify Announces AI-Driven Commerce Integration Strategy
+2026-12-03 [14:53:41] NEWS [ ] NFLX: Netflix Releases New Adaptation of 'Pride and Prejudice'
+2026-12-03 [14:53:41] NEWS [ ] AVGO: Infomina Appointed Exclusive Distributor for Broadcom Software in Asia-Pacific
+2026-12-03 [14:53:41] NEWS [ ] CRM: Analysts Adjust Price Targets for Salesforce Following Q3 Earnings
+2026-12-03 [14:53:41] NEWS [ ] TSLA: Tesla Scraps Plan for New AI Chip for Full Self-Driving
+2026-12-03 [14:53:41] NEWS [+] MSFT: Snowflake Expands Partnership with Microsoft
+2026-12-03 [14:53:41] NEWS [ ] UBER: Uber's South African EV Partner Valternative Raises $42 Million
+2026-12-03 [14:53:41] NEWS [+] MU: Goldman Sachs Upgrades Micron Technology to Buy From Neutral
+2026-12-03 [14:53:41] NEWS [ ] META: EU Accuses Meta of Breaching Digital Services Act Over Scam Ads
+2026-12-03 [14:53:41] NEWS [-] AAPL: Apple Denied Appeal in Apple Pay Antitrust Class Action
+2026-12-03 [14:53:41] NEWS [ ] AAPL: Apple Joins Tech Industry Call for Post-Quantum Cryptography Migration
+2026-12-03 [14:53:41] NEWS [ ] ORCL: Oracle and Tech Industry Leaders Call for Post-Quantum Cryptography Transition
+2026-12-03 [14:53:41] NEWS [ ] AMZN: Teamsters Organize Protest at Amazon Chicago Facility
+2026-12-03 [14:53:41] NEWS [ ] META: Meta Partners with Smart Communications for WhatsApp eSIM Service in the Philippines
+2026-12-03 [14:53:41] NEWS [ ] AAPL: Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts
+2026-12-03 [14:53:41] NEWS [ ] INTC: Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing
+2026-12-03 [14:53:41] NEWS [-] META: Meta Promotes AI-Powered Glasses for Holiday Season
+2026-12-03 [14:53:41] NEWS [ ] MSFT: Microsoft Declares Quarterly Dividend
+2026-12-03 [14:53:41] NEWS [ ] NVDA: NVIDIA Executives Testify Before Congress Regarding AI Chip Exports
+2026-12-03 [14:53:41] NEWS [ ] AMZN: Amazon MGM Theatrical Receives OOH Media Plan Award
+2026-12-03 [14:53:41] NEWS [ ] AAPL: Icelandic Organizations Launch Campaign for Apple to Support Icelandic Language
+2026-12-03 [14:53:41] NEWS [ ] TSLA: Tesla to Expand Cybercab Robotaxi Service to Miami
+2026-12-03 [14:53:41] NEWS [ ] PLTR: Palantir Executives Participate in Nvidia GTC Panel
+2026-12-03 [14:53:41] NEWS [ ] CRM: Salesforce Reports Fiscal Q3 2027 Financial Results
+2026-12-03 [14:53:41] NEWS [+] AVGO: Mizuho Lowers Broadcom Price Target to $475
+2026-12-03 [14:53:41] NEWS [ ] AVGO: Oppenheimer Projects Upside for Broadcom Ahead of Earnings
+2026-12-03 [14:53:41] NEWS [ ] NVDA: Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference
+2026-12-03 [14:53:41] NEWS [ ] AMZN: Amazon Implements Workforce Reductions
+2026-12-03 [14:53:41] NEWS [+] AMZN: Amazon Web Services and OpenAI Expand Strategic Partnership
+2026-12-03 [14:53:41] NEWS [ ] META: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture
+2026-12-03 [14:53:41] NEWS [ ] MSFT: Lunit FMS Now Available on Microsoft Marketplace
+2026-12-03 [14:53:41] NEWS [ ] NVDA: ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety
+2026-12-03 [14:53:41] NEWS [ ] META: Meta Deepens Instagram Integration in Facebook Dating and Adds AI Assistant Features
+2026-12-03 [14:53:41] NEWS [ ] COIN: Virtune Completes Quarterly Rebalancing of Coinbase 50 Index ETP
+2026-12-03 [14:53:41] NEWS [ ] NFLX: Netflix Resolves Global Intellectual Property Dispute with DivX, LLC
+2026-12-03 [14:53:41] NEWS [ ] MSFT: Microsoft Evaluates Energy Investments in Mexico for Data Center Operations
+2026-12-03 [14:53:41] NEWS [ ] AMZN: Tatari Integrates Amazon Sales Measurement for TV Advertisers
+2026-12-03 [14:53:41] NEWS [ ] AMZN: PointFive Signs Business Plan Agreement with AWS
+2026-12-03 [14:53:41] NEWS [ ] MU: Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking
+2026-12-03 [14:53:41] NEWS [ ] AMZN: Amazon Unveils Trainium3SR AI Inference Chip
+2026-12-03 [14:53:41] NEWS [ ] SNAP: Snap Starts Shipments of SPECS Augmented Reality Glasses
+2026-12-03 [14:53:41] NEWS [ ] COST: Analysts Adjust Price Targets for Costco Wholesale Corporation
+2026-12-03 [14:53:41] NEWS [ ] GM: WeaveGrid and BGE Expand Smart Charge Management Program to Include General Motors EVs
+2026-12-03 [14:53:41] NEWS [ ] DIS: Disney Cruise Line Announces Jonas Brothers-Themed Sailings
+2026-12-03 [14:53:41] NEWS [ ] JPM: JPMorgan Chase & Co. Discloses Crossing 5% Voting Rights Threshold in Tate & Lyle PLC
+2026-12-03 [14:53:41] NEWS [ ] XOM: Piper Sandler Adjusts Price Target on Exxon Mobil to $194 From $185
+2026-12-03 [14:53:41] NEWS [ ] COST: Truist Adjusts Price Target on Costco Wholesale
+2026-12-03 [14:53:41] NEWS [ ] CVX: Piper Sandler Adjusts Price Target on Chevron
+2026-12-03 [14:53:41] NEWS [+] DIS: Hong Kong Disneyland Resort and Hong Kong China Rugby Announce Collaboration
+2026-12-03 [14:53:41] NEWS [-] JPM: VNG Reportedly Consults JPMorgan Chase for Potential $300 Million IPO
+2026-12-03 [14:53:41] NEWS [ ] GM: Equita Sim Maintains Hold Rating on Gentili Mosconi
+2026-12-03 [14:53:41] NEWS [ ] GM: Gentili Mosconi Reports Nine-Month 2026 Financial Results
+2026-12-03 [14:53:41] NEWS [ ] CVX: Carvolix Launches €20 Million Private Placement
+2026-12-03 [14:53:41] NEWS [ ] CVX: Chevron Announces 2027 Capital Expenditure Budget
+2026-12-03 [14:53:41] NEWS [ ] DIS: Disney Executive Brent Woodford Sells Shares
+2026-12-03 [14:53:41] NEWS [ ] COST: Costco Wholesale Corporation Reports November 2026 Sales Results
+2026-12-03 [14:53:41] NEWS [ ] GM: General Motors Announces Plans for Over 30 Vehicle Launches in South America by 2030
+2026-12-03 [14:53:41] NEWS [-] F: Ford Recalls Over 704,000 SUVs Over Carbon Monoxide Leak Risk
+2026-12-03 [14:53:41] NEWS [ ] COST: Costain Group PLC CEO Exercises and Retains Share Options
+2026-12-03 [14:53:41] NEWS [ ] BA: Boeing Successfully Conducts MQ-28 Air-to-Ground Weapon Test
+2026-12-03 [14:53:41] NEWS [ ] DIS: Disney Advertising Secures Ethos as Title Sponsor for Citrus Bowl
+2026-12-03 [14:53:46] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-03 [14:53:46] Scanner: today's stocks in play: CRM 10.5x, MARA 6.6x, COIN 3.1x, HOOD 2.9x
+2026-12-03 [14:53:46] COIN: first breakout already happened earlier today, not chasing it.
+2026-12-03 [14:53:46] HOOD: first breakout already happened earlier today, not chasing it.
+2026-12-03 [14:53:46] 09:53 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 734.34 vs open 733.13 / VWAP 734.26) | trades today 2/2
+2026-12-03 [14:54:17] 09:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 734.34 vs open 733.13 / VWAP 734.26) | trades today 2/2
+2026-12-03 [14:54:47] 09:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 734.34 vs open 733.13 / VWAP 734.26) | trades today 2/2
+2026-12-03 [14:55:18] CRM: blocked by risk manager - max 2 trades per day reached
+2026-12-03 [14:55:18] 09:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [14:55:48] 09:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [14:56:18] 09:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [14:56:49] 09:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [14:57:19] 09:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [14:57:49] 09:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [14:58:20] 09:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [14:58:51] 09:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [14:59:21] 09:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [14:59:51] 09:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.45 vs open 733.13 / VWAP 734.35) | trades today 2/2
+2026-12-03 [15:00:22] 10:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:00:52] 10:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:01:23] 10:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:01:53] 10:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:02:23] 10:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:02:53] 10:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:03:24] 10:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:03:54] 10:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:04:24] 10:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:04:55] 10:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.59 vs open 733.13 / VWAP 734.57) | trades today 2/2
+2026-12-03 [15:05:25] 10:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:05:55] 10:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:06:26] 10:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:06:56] 10:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:07:26] 10:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:07:57] 10:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:08:27] 10:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:08:57] 10:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:09:27] 10:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:09:57] 10:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 734.76) | trades today 2/2
+2026-12-03 [15:10:28] 10:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.03 vs open 733.13 / VWAP 734.81) | trades today 2/2
+2026-12-03 [15:10:58] 10:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.03 vs open 733.13 / VWAP 734.81) | trades today 2/2
+2026-12-03 [15:11:28] 10:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.03 vs open 733.13 / VWAP 734.81) | trades today 2/2
+2026-12-03 [15:11:59] 10:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.03 vs open 733.13 / VWAP 734.81) | trades today 2/2
+2026-12-03 [15:12:29] 10:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.03 vs open 733.13 / VWAP 734.81) | trades today 2/2
+2026-12-03 [15:12:59] 10:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.03 vs open 733.13 / VWAP 734.81) | trades today 2/2
+2026-12-03 [15:13:29] 10:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.03 vs open 733.13 / VWAP 734.81) | trades today 2/2
+2026-12-03 [15:14:00] 10:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.03 vs open 733.13 / VWAP 734.81) | trades today 2/2
+2026-12-03 [15:14:30] 10:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.03 vs open 733.13 / VWAP 734.81) | trades today 2/2
+2026-12-03 [15:15:01] 10:15 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:15:31] 10:15 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:16:02] 10:16 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:16:32] 10:16 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:17:02] 10:17 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:17:32] 10:17 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:18:02] 10:18 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:18:33] 10:18 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:19:03] 10:19 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:19:33] 10:19 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 734.73 vs open 733.13 / VWAP 734.83) | trades today 2/2
+2026-12-03 [15:20:03] 10:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:20:34] 10:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:21:04] 10:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:21:34] 10:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:22:04] 10:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:22:35] 10:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:23:05] 10:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:23:35] 10:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:24:05] 10:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:24:35] 10:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.13 vs open 733.13 / VWAP 734.86) | trades today 2/2
+2026-12-03 [15:25:06] 10:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:25:36] 10:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:26:06] 10:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:26:36] 10:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:27:07] 10:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:27:37] 10:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:28:07] 10:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:28:37] 10:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:29:07] 10:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:29:38] 10:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.48 vs open 733.13 / VWAP 734.94) | trades today 2/2
+2026-12-03 [15:30:08] 10:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:30:39] 10:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:31:09] 10:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:31:39] 10:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:32:09] 10:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:32:39] 10:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:33:10] 10:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:33:40] 10:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:34:10] 10:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:34:41] 10:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.18 vs open 733.13 / VWAP 734.98) | trades today 2/2
+2026-12-03 [15:35:11] 10:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:35:41] 10:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:36:11] 10:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:36:42] 10:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:37:12] 10:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:37:42] 10:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:38:12] 10:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:38:42] 10:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:39:13] 10:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:39:43] 10:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.90 vs open 733.13 / VWAP 735.09) | trades today 2/2
+2026-12-03 [15:40:13] 10:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:40:43] 10:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:41:14] 10:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:41:44] 10:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:42:14] 10:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:42:45] 10:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:43:15] 10:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:43:45] 10:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:44:15] 10:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:44:46] 10:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.58 vs open 733.13 / VWAP 735.15) | trades today 2/2
+2026-12-03 [15:45:16] 10:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:45:46] 10:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:46:16] 10:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:46:46] 10:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:47:17] 10:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:47:47] 10:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:48:17] 10:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:48:48] 10:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:49:18] 10:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:49:48] 10:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.88 vs open 733.13 / VWAP 735.19) | trades today 2/2
+2026-12-03 [15:50:18] 10:50 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:50:49] 10:50 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:51:19] 10:51 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:51:49] 10:51 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:52:20] 10:52 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:52:50] 10:52 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:53:20] 10:53 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:53:51] 10:53 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:54:21] 10:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:54:51] 10:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 735.64 vs open 733.13 / VWAP 735.21) | trades today 2/2
+2026-12-03 [15:55:22] 10:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [15:55:52] 10:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [15:56:22] 10:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [15:56:53] 10:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [15:57:23] 10:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [15:57:53] 10:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [15:58:23] 10:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [15:58:54] 10:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [15:59:24] 10:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [15:59:54] 10:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.56 vs open 733.13 / VWAP 735.24) | trades today 2/2
+2026-12-03 [16:00:25] MARA: blocked by risk manager - max 2 trades per day reached
+2026-12-03 [16:00:25] 11:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:00:56] 11:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:01:26] 11:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:01:56] 11:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:02:26] NEWS [ ] SHOP: Shopify and Break The Web Named Finalist in 2026 Search Engine Land Awards
+2026-12-03 [16:02:26] NEWS [ ] BAC: Bank of America CDR (CAD Hedged) Declares Dividend
+2026-12-03 [16:02:26] 11:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:02:57] 11:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:03:27] 11:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:03:57] 11:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:04:27] 11:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:04:58] 11:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 736.78 vs open 733.13 / VWAP 735.33) | trades today 2/2
+2026-12-03 [16:05:28] 11:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 735.57) | trades today 2/2
+2026-12-03 [16:05:58] 11:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 735.57) | trades today 2/2
+2026-12-03 [16:06:28] 11:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 735.57) | trades today 2/2
+2026-12-03 [16:06:58] 11:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 735.57) | trades today 2/2
+2026-12-03 [16:07:29] 11:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 735.57) | trades today 2/2
+2026-12-03 [16:07:59] 11:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 735.57) | trades today 2/2
+2026-12-03 [16:08:29] 11:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 735.57) | trades today 2/2
+2026-12-03 [16:08:59] 11:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 735.57) | trades today 2/2
+2026-12-03 [16:09:30] 11:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 735.57) | trades today 2/2
+2026-12-03 [16:10:00] 11:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:10:30] 11:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:11:01] 11:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:11:31] 11:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:12:01] 11:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:12:32] 11:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:13:02] 11:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:13:33] 11:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:14:03] 11:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:14:33] 11:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.98 vs open 733.13 / VWAP 735.82) | trades today 2/2
+2026-12-03 [16:15:04] 11:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:15:34] 11:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:16:04] 11:16 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:16:35] 11:16 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:17:05] 11:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:17:35] 11:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:18:05] 11:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:18:36] 11:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:19:06] 11:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:19:36] 11:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.01 vs open 733.13 / VWAP 735.96) | trades today 2/2
+2026-12-03 [16:20:07] 11:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:20:37] 11:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:21:08] 11:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:21:38] 11:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:22:08] 11:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:22:39] 11:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:23:09] 11:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:23:39] 11:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:24:09] 11:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:24:40] 11:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.73 vs open 733.13 / VWAP 735.99) | trades today 2/2
+2026-12-03 [16:25:10] 11:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:25:40] 11:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:26:11] 11:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:26:41] 11:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:27:11] 11:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:27:41] 11:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:28:12] 11:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:28:42] 11:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:29:12] 11:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:29:42] 11:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.94 vs open 733.13 / VWAP 736.04) | trades today 2/2
+2026-12-03 [16:30:13] 11:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:30:43] 11:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:31:13] 11:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:31:44] 11:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:32:14] NEWS [ ] CVX: Carvolix Successfully Raises €20 Million in Private Placement
+2026-12-03 [16:32:14] 11:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:32:44] 11:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:33:14] 11:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:33:45] 11:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:34:15] 11:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:34:45] 11:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.54 vs open 733.13 / VWAP 736.10) | trades today 2/2
+2026-12-03 [16:35:15] 11:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:35:45] 11:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:36:16] 11:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:36:46] 11:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:37:16] 11:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:37:46] 11:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:38:17] 11:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:38:47] 11:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:39:17] 11:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:39:47] 11:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.61 vs open 733.13 / VWAP 736.14) | trades today 2/2
+2026-12-03 [16:40:18] 11:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:40:48] 11:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:41:18] 11:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:41:48] 11:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:42:18] 11:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:42:49] 11:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:43:19] 11:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:43:49] 11:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:44:19] 11:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:44:50] 11:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.68 vs open 733.13 / VWAP 736.17) | trades today 2/2
+2026-12-03 [16:45:20] 11:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:45:50] 11:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:46:20] 11:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:46:51] 11:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:47:21] 11:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:47:51] 11:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:48:22] 11:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:48:52] 11:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:49:22] 11:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:49:52] 11:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.36 vs open 733.13 / VWAP 736.28) | trades today 2/2
+2026-12-03 [16:50:22] 11:50 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:50:53] 11:50 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:51:23] 11:51 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:51:54] 11:51 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:52:24] 11:52 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:52:54] 11:52 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:53:25] 11:53 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:53:55] 11:53 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:54:25] 11:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:54:55] 11:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.33) | trades today 2/2
+2026-12-03 [16:55:25] 11:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [16:55:56] 11:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [16:56:26] 11:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [16:56:56] 11:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [16:57:26] 11:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [16:57:57] 11:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [16:58:27] 11:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [16:58:57] 11:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [16:59:27] 11:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [16:59:58] 11:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.21 vs open 733.13 / VWAP 736.41) | trades today 2/2
+2026-12-03 [17:00:28] 12:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.08 vs open 733.13 / VWAP 736.54) | trades today 2/2
+2026-12-03 [17:00:58] 12:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.08 vs open 733.13 / VWAP 736.54) | trades today 2/2
+2026-12-03 [17:01:28] 12:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.08 vs open 733.13 / VWAP 736.54) | trades today 2/2
+2026-12-03 [17:01:59] 12:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.08 vs open 733.13 / VWAP 736.54) | trades today 2/2
+2026-12-03 [17:02:29] 12:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.08 vs open 733.13 / VWAP 736.54) | trades today 2/2
+2026-12-03 [17:02:59] 12:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.08 vs open 733.13 / VWAP 736.54) | trades today 2/2
+2026-12-03 [17:03:29] 12:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.08 vs open 733.13 / VWAP 736.54) | trades today 2/2
+2026-12-03 [17:04:00] 12:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.08 vs open 733.13 / VWAP 736.54) | trades today 2/2
+2026-12-03 [17:04:30] 12:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.08 vs open 733.13 / VWAP 736.54) | trades today 2/2
+2026-12-03 [17:05:00] 12:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:05:31] 12:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:06:01] 12:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:06:31] 12:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:07:02] 12:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:07:32] 12:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:08:03] 12:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:08:33] 12:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:09:03] 12:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:09:33] 12:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.66 vs open 733.13 / VWAP 736.63) | trades today 2/2
+2026-12-03 [17:10:04] 12:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:10:34] 12:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:11:05] 12:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:11:35] 12:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:12:05] 12:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:12:35] 12:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:13:05] 12:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:13:36] 12:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:14:06] 12:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:14:36] 12:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.87 vs open 733.13 / VWAP 736.66) | trades today 2/2
+2026-12-03 [17:15:07] 12:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:15:37] 12:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:16:07] 12:16 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:16:37] 12:16 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:17:08] 12:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:17:38] 12:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:18:09] 12:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:18:39] 12:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:19:09] 12:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:19:39] 12:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.56 vs open 733.13 / VWAP 736.69) | trades today 2/2
+2026-12-03 [17:20:10] 12:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:20:41] 12:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:21:11] 12:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:21:41] 12:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:22:11] 12:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:22:42] 12:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:23:12] 12:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:23:43] 12:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:24:13] 12:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:24:43] 12:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.23 vs open 733.13 / VWAP 736.72) | trades today 2/2
+2026-12-03 [17:25:14] 12:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:25:44] 12:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:26:14] 12:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:26:44] 12:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:27:15] 12:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:27:45] 12:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:28:15] 12:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:28:46] 12:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:29:16] 12:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:29:46] 12:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.75 vs open 733.13 / VWAP 736.77) | trades today 2/2
+2026-12-03 [17:30:17] 12:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:30:47] 12:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:31:17] 12:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:31:48] 12:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:32:18] 12:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:32:49] 12:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:33:19] 12:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:33:49] 12:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:34:20] 12:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:34:50] 12:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 736.81) | trades today 2/2
+2026-12-03 [17:35:21] 12:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:35:51] 12:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:36:21] 12:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:36:52] 12:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:37:22] 12:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:37:52] 12:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:38:22] 12:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:38:53] 12:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:39:23] 12:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:39:53] 12:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.78 vs open 733.13 / VWAP 736.86) | trades today 2/2
+2026-12-03 [17:40:24] 12:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:40:54] 12:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:41:24] 12:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:41:55] 12:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:42:25] 12:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:42:55] 12:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:43:26] 12:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:43:56] 12:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:44:27] 12:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:44:57] 12:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.57 vs open 733.13 / VWAP 736.89) | trades today 2/2
+2026-12-03 [17:45:27] 12:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.00 vs open 733.13 / VWAP 736.95) | trades today 2/2
+2026-12-03 [17:45:58] 12:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.00 vs open 733.13 / VWAP 736.95) | trades today 2/2
+2026-12-03 [17:46:28] 12:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.00 vs open 733.13 / VWAP 736.95) | trades today 2/2
+2026-12-03 [17:46:58] 12:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.00 vs open 733.13 / VWAP 736.95) | trades today 2/2
+2026-12-03 [17:47:29] 12:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.00 vs open 733.13 / VWAP 736.95) | trades today 2/2
+2026-12-03 [17:47:59] 12:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.00 vs open 733.13 / VWAP 736.95) | trades today 2/2
+2026-12-03 [17:48:29] 12:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.00 vs open 733.13 / VWAP 736.95) | trades today 2/2
+2026-12-03 [17:49:00] 12:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.00 vs open 733.13 / VWAP 736.95) | trades today 2/2
+2026-12-03 [17:49:30] 12:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.00 vs open 733.13 / VWAP 736.95) | trades today 2/2
+2026-12-03 [17:50:01] 12:50 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:50:31] 12:50 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:51:02] 12:51 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:51:32] 12:51 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:52:02] 12:52 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:52:33] 12:52 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:53:03] 12:53 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:53:33] 12:53 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:54:06] 12:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:54:36] 12:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.44 vs open 733.13 / VWAP 737.04) | trades today 2/2
+2026-12-03 [17:55:07] 12:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [17:55:37] 12:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [17:56:07] 12:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [17:56:37] 12:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [17:57:08] 12:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [17:57:38] 12:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [17:58:08] 12:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [17:58:38] 12:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [17:59:08] 12:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [17:59:39] 12:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.06 vs open 733.13 / VWAP 737.09) | trades today 2/2
+2026-12-03 [18:00:09] 13:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:00:39] 13:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:01:10] 13:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:01:40] 13:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:02:11] 13:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:02:41] 13:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:03:11] 13:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:03:42] 13:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:04:12] 13:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:04:42] 13:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.63 vs open 733.13 / VWAP 737.15) | trades today 2/2
+2026-12-03 [18:05:13] 13:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:05:43] 13:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:06:13] 13:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:06:44] 13:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:07:14] 13:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:07:44] 13:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:08:15] 13:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:08:45] 13:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:09:16] 13:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:09:46] 13:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 740.13 vs open 733.13 / VWAP 737.18) | trades today 2/2
+2026-12-03 [18:10:16] 13:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:10:47] 13:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:11:17] 13:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:11:47] 13:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:12:17] 13:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:12:48] 13:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:13:18] 13:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:13:49] 13:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:14:19] 13:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:14:49] 13:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.55 vs open 733.13 / VWAP 737.23) | trades today 2/2
+2026-12-03 [18:15:20] 13:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:15:50] 13:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:16:20] 13:16 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:16:50] 13:16 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:17:21] 13:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:17:51] 13:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:18:21] 13:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:18:52] 13:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:19:22] 13:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:19:52] 13:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 739.52 vs open 733.13 / VWAP 737.30) | trades today 2/2
+2026-12-03 [18:20:22] 13:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:20:53] 13:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:21:23] 13:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:21:53] 13:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:22:23] 13:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:22:54] 13:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:23:24] 13:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:23:54] 13:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:24:24] 13:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:24:55] 13:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.36 vs open 733.13 / VWAP 737.32) | trades today 2/2
+2026-12-03 [18:25:25] 13:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:25:55] 13:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:26:26] 13:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:26:56] 13:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:27:26] 13:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:27:57] 13:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:28:27] 13:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:28:57] 13:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:29:28] 13:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:29:58] 13:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.33) | trades today 2/2
+2026-12-03 [18:30:28] 13:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.38 vs open 733.13 / VWAP 737.35) | trades today 2/2
+2026-12-03 [18:30:59] 13:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.38 vs open 733.13 / VWAP 737.35) | trades today 2/2
+2026-12-03 [18:31:29] 13:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.38 vs open 733.13 / VWAP 737.35) | trades today 2/2
+2026-12-03 [18:31:59] 13:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.38 vs open 733.13 / VWAP 737.35) | trades today 2/2
+2026-12-03 [18:32:30] 13:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.38 vs open 733.13 / VWAP 737.35) | trades today 2/2
+2026-12-03 [18:33:00] 13:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.38 vs open 733.13 / VWAP 737.35) | trades today 2/2
+2026-12-03 [18:33:31] 13:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.38 vs open 733.13 / VWAP 737.35) | trades today 2/2
+2026-12-03 [18:34:01] 13:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.38 vs open 733.13 / VWAP 737.35) | trades today 2/2
+2026-12-03 [18:34:31] 13:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.38 vs open 733.13 / VWAP 737.35) | trades today 2/2
+2026-12-03 [18:35:01] 13:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:35:32] 13:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:36:02] 13:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:36:33] 13:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:37:03] 13:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:37:33] 13:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:38:04] 13:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:38:34] 13:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:39:04] 13:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:39:34] 13:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.45 vs open 733.13 / VWAP 737.37) | trades today 2/2
+2026-12-03 [18:40:05] 13:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:40:35] 13:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:41:06] 13:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:41:36] 13:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:42:06] 13:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:42:37] 13:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:43:07] 13:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:43:37] 13:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:44:07] 13:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:44:38] 13:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.27 vs open 733.13 / VWAP 737.38) | trades today 2/2
+2026-12-03 [18:45:09] 13:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:45:39] 13:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:46:09] 13:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:46:40] 13:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:47:10] 13:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:47:40] 13:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:48:11] 13:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:48:41] 13:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:49:11] 13:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:49:43] 13:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.85 vs open 733.13 / VWAP 737.39) | trades today 2/2
+2026-12-03 [18:50:13] 13:50 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:50:43] 13:50 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:51:13] 13:51 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:51:44] 13:51 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:52:14] 13:52 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:52:44] 13:52 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:53:14] 13:53 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:53:45] 13:53 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:54:15] 13:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:54:45] 13:54 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:55:16] 13:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:55:46] 13:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:56:16] 13:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:56:47] 13:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:57:17] 13:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:57:47] 13:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:58:18] 13:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:58:48] 13:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:59:18] 13:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [18:59:49] 13:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.40) | trades today 2/2
+2026-12-03 [19:00:19] 14:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:00:49] 14:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:01:20] 14:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:01:50] 14:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:02:20] NEWS [ ] SOFI: Goldman Sachs Maintains SoFi Technologies With Hold Rating, Cuts Target Price to $16
+2026-12-03 [19:02:20] NEWS [+] CRM: Salesforce and OpenAI Announce ChatGPTforce Partnership
+2026-12-03 [19:02:20] NEWS [+] PLTR: Palantir Technologies UK Subsidiary Donates to Reform UK
+2026-12-03 [19:02:20] NEWS [ ] XOM: Wells Fargo Adjusts Price Target on Exxon Mobil to $188
+2026-12-03 [19:02:20] NEWS [ ] BAC: Bank of America Recognized in 22nd Annual Bank Monitor Awards
+2026-12-03 [19:02:20] NEWS [ ] WMT: Walmart Canada and Walmart Foundation Complete $20 Million Opportunity Commitment
+2026-12-03 [19:02:20] 14:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:02:51] 14:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:03:21] NEWS [-] JPM: JPMorgan Chase Halts Bond Sale for Qualtrics
+2026-12-03 [19:03:21] 14:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:03:51] 14:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:04:22] 14:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:04:52] 14:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.93 vs open 733.13 / VWAP 737.41) | trades today 2/2
+2026-12-03 [19:05:22] 14:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:05:53] 14:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:06:23] 14:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:06:53] 14:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:07:24] 14:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:07:54] 14:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:08:24] 14:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:08:55] 14:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:09:25] 14:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:09:56] 14:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.33 vs open 733.13 / VWAP 737.42) | trades today 2/2
+2026-12-03 [19:10:26] 14:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:10:56] 14:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:11:27] 14:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:11:57] 14:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:12:27] 14:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:12:58] 14:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:13:28] 14:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:13:58] 14:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:14:29] 14:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:14:59] 14:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.39 vs open 733.13 / VWAP 737.43) | trades today 2/2
+2026-12-03 [19:15:29] 14:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.44) | trades today 2/2
+2026-12-03 [19:16:00] 14:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.44) | trades today 2/2
+2026-12-03 [19:16:30] 14:16 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.44) | trades today 2/2
+2026-12-03 [19:17:00] 14:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.44) | trades today 2/2
+2026-12-03 [19:17:31] 14:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.44) | trades today 2/2
+2026-12-03 [19:18:01] 14:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.44) | trades today 2/2
+2026-12-03 [19:18:32] 14:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.44) | trades today 2/2
+2026-12-03 [19:19:02] 14:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.44) | trades today 2/2
+2026-12-03 [19:19:32] 14:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.44) | trades today 2/2
+2026-12-03 [19:20:03] 14:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:20:33] 14:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:21:04] 14:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:21:34] 14:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:22:05] 14:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:22:35] 14:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:23:06] 14:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:23:36] 14:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:24:07] 14:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:24:37] 14:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.58 vs open 733.13 / VWAP 737.45) | trades today 2/2
+2026-12-03 [19:25:07] 14:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:25:38] 14:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:26:08] 14:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:26:38] 14:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:27:09] 14:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:27:39] 14:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:28:10] 14:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:28:40] 14:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:29:10] 14:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:29:41] 14:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.70 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:30:11] 14:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:30:42] 14:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:31:12] 14:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:31:43] 14:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:32:13] 14:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:32:43] 14:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:33:13] 14:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:33:44] 14:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:34:14] 14:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:34:44] 14:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.78 vs open 733.13 / VWAP 737.46) | trades today 2/2
+2026-12-03 [19:35:15] 14:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:35:45] 14:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:36:15] 14:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:36:46] 14:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:37:16] 14:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:37:46] 14:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:38:17] 14:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:38:47] 14:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:39:17] 14:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:39:48] 14:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.77 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:40:18] 14:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:40:48] 14:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:41:19] 14:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:41:49] 14:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:42:20] 14:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:42:50] 14:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:43:20] 14:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:43:51] 14:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:44:21] 14:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:44:51] 14:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.16 vs open 733.13 / VWAP 737.48) | trades today 2/2
+2026-12-03 [19:45:21] 14:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:45:52] 14:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:46:22] 14:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:46:52] 14:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:47:23] 14:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:47:53] 14:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:48:23] 14:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:48:54] 14:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:49:24] 14:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:49:55] 14:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.23 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:50:25] 14:50 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:50:55] 14:50 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:51:26] 14:51 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:51:56] 14:51 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:52:26] 14:52 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:52:57] 14:52 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:53:27] 14:53 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:53:57] 14:53 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:54:28] 14:54 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:54:58] 14:54 ET | in play: CRM, MARA, COIN, HOOD | market filter off (SPY 737.37 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:55:29] 14:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.82 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:55:59] 14:55 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.82 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:56:29] 14:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.82 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:56:59] 14:56 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.82 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:57:30] 14:57 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.82 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:58:00] 14:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.82 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:58:31] 14:58 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.82 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:59:01] 14:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.82 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [19:59:31] 14:59 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.82 vs open 733.13 / VWAP 737.49) | trades today 2/2
+2026-12-03 [20:00:02] 15:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:00:32] 15:00 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:01:03] 15:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:01:33] 15:01 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:02:04] 15:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:02:34] NEWS [ ] META: Zocdoc Integrates Healthcare Appointment Booking with Meta's Muse AI
+2026-12-03 [20:02:34] NEWS [ ] JPM: AlphaSense Secures $700 Million Funding Led by JPMorgan Chase
+2026-12-03 [20:02:34] NEWS [-] JPM: JPMorgan Chase Reports AI Fraud Detection Model Performance
+2026-12-03 [20:02:34] NEWS [ ] BA: First B-52 Bomber Arrives at Boeing for CERP Modification
+2026-12-03 [20:02:34] 15:02 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:03:04] 15:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:03:35] NEWS [+] CRM: Oppenheimer Adjusts Salesforce Price Target to $225
+2026-12-03 [20:03:35] 15:03 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:04:05] 15:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:04:35] 15:04 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 737.51 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:05:06] 15:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:05:36] 15:05 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:06:06] 15:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:06:37] 15:06 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:07:07] 15:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:07:37] 15:07 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:08:08] 15:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:08:38] 15:08 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:09:08] 15:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:09:39] 15:09 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.04 vs open 733.13 / VWAP 737.50) | trades today 2/2
+2026-12-03 [20:10:09] 15:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:10:40] 15:10 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:11:10] 15:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:11:40] 15:11 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:12:11] 15:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:12:41] 15:12 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:13:12] 15:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:13:43] 15:13 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:14:13] 15:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:14:43] 15:14 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.35 vs open 733.13 / VWAP 737.52) | trades today 2/2
+2026-12-03 [20:15:14] 15:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:15:44] 15:15 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:16:15] 15:16 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:16:45] 15:16 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:17:16] 15:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:17:46] 15:17 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:18:16] 15:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:18:47] 15:18 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:19:17] 15:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:19:47] 15:19 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.74 vs open 733.13 / VWAP 737.54) | trades today 2/2
+2026-12-03 [20:20:18] 15:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:20:48] 15:20 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:21:18] 15:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:21:49] 15:21 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:22:19] 15:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:22:49] 15:22 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:23:20] 15:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:23:50] 15:23 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:24:20] 15:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:24:51] 15:24 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.60 vs open 733.13 / VWAP 737.56) | trades today 2/2
+2026-12-03 [20:25:21] 15:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.78 vs open 733.13 / VWAP 737.57) | trades today 2/2
+2026-12-03 [20:25:51] 15:25 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.78 vs open 733.13 / VWAP 737.57) | trades today 2/2
+2026-12-03 [20:26:22] 15:26 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.78 vs open 733.13 / VWAP 737.57) | trades today 2/2
+2026-12-03 [20:27:17] Unexpected error:
+Traceback (most recent call last):
+  File "/home/runner/work/trading-agents/trading-agents/main.py", line 361, in main
+    dashboard.write(status, acct, api.positions(), decisions, alerts, config.BUDGET)
+                                  ^^^^^^^^^^^^^^^
+  File "/home/runner/work/trading-agents/trading-agents/alpaca_api.py", line 61, in positions
+    return trade("GET", "/v2/positions") or []
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/trading-agents/trading-agents/alpaca_api.py", line 44, in trade
+    return _request(method, config.BASE_URL + path, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/trading-agents/trading-agents/alpaca_api.py", line 27, in _request
+    with urllib.request.urlopen(req, timeout=20) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1361, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1264, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1116, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+2026-12-03 [20:27:47] 15:27 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.78 vs open 733.13 / VWAP 737.57) | trades today 2/2
+2026-12-03 [20:28:17] 15:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.78 vs open 733.13 / VWAP 737.57) | trades today 2/2
+2026-12-03 [20:28:48] 15:28 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.78 vs open 733.13 / VWAP 737.57) | trades today 2/2
+2026-12-03 [20:29:18] 15:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.78 vs open 733.13 / VWAP 737.57) | trades today 2/2
+2026-12-03 [20:29:49] 15:29 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.78 vs open 733.13 / VWAP 737.57) | trades today 2/2
+2026-12-03 [20:30:19] 15:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
+2026-12-03 [20:30:50] 15:30 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
+2026-12-03 [20:31:20] 15:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
+2026-12-03 [20:31:50] 15:31 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
+2026-12-03 [20:32:21] 15:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
+2026-12-03 [20:32:51] 15:32 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
+2026-12-03 [20:33:21] 15:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
+2026-12-03 [20:33:51] Reached the 340-minute run limit.
+2026-12-03 [20:33:53] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
