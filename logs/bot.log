@@ -6265,3 +6265,112 @@ TimeoutError: The read operation timed out
 2026-12-03 [20:33:21] 15:33 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
 2026-12-03 [20:33:51] Reached the 340-minute run limit.
 2026-12-03 [20:33:53] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
+2026-12-03 [20:34:04] Connected (strategy v2: stocks in play). Paper equity 100,214.76 | bot budget 10,000 | $50 risk per trade
+2026-12-03 [20:34:05] NEWS [+] CRM: Oppenheimer Adjusts Salesforce Price Target to $225
+2026-12-03 [20:34:05] NEWS [ ] META: Zocdoc Integrates Healthcare Appointment Booking with Meta's Muse AI
+2026-12-03 [20:34:05] NEWS [ ] SOFI: Goldman Sachs Maintains SoFi Technologies With Hold Rating, Cuts Target Price to $16
+2026-12-03 [20:34:05] NEWS [+] CRM: Salesforce and OpenAI Announce ChatGPTforce Partnership
+2026-12-03 [20:34:05] NEWS [+] PLTR: Palantir Technologies UK Subsidiary Donates to Reform UK
+2026-12-03 [20:34:05] NEWS [ ] SHOP: Shopify and Break The Web Named Finalist in 2026 Search Engine Land Awards
+2026-12-03 [20:34:05] NEWS [ ] AAPL: Apple Announces Winners of the 2026 App Store Awards
+2026-12-03 [20:34:05] NEWS [ ] SMCI: Supermicro and Epic Semi Sign MoU for Saudi Arabia AI Infrastructure
+2026-12-03 [20:34:05] NEWS [ ] COIN: California Attorney General Files Amicus Briefs Supporting State Regulation of Prediction Markets
+2026-12-03 [20:34:05] NEWS [+] ORCL: Kern Medical Expands Relationship with Oracle Health
+2026-12-03 [20:34:05] NEWS [ ] AMZN: Ambetter Health Collaborates with Amazon Prime to Reward Healthy Activities
+2026-12-03 [20:34:05] NEWS [+] NVDA: Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions
+2026-12-03 [20:34:05] NEWS [+] TSLA: Tesla November Vehicle Registrations in Germany Increase 257% Year-Over-Year
+2026-12-03 [20:34:05] NEWS [+] AMZN: AWS Expands AI Partnerships with OpenAI and Anthropic
+2026-12-03 [20:34:05] NEWS [ ] MSFT: CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment
+2026-12-03 [20:34:05] NEWS [ ] COIN: Coinbase CFO Alesia Haas to Participate in Nasdaq London Investor Conference
+2026-12-03 [20:34:05] NEWS [ ] SHOP: Shopify Announces AI-Driven Commerce Integration Strategy
+2026-12-03 [20:34:05] NEWS [ ] NFLX: Netflix Releases New Adaptation of 'Pride and Prejudice'
+2026-12-03 [20:34:05] NEWS [ ] AVGO: Infomina Appointed Exclusive Distributor for Broadcom Software in Asia-Pacific
+2026-12-03 [20:34:05] NEWS [ ] CRM: Analysts Adjust Price Targets for Salesforce Following Q3 Earnings
+2026-12-03 [20:34:05] NEWS [ ] TSLA: Tesla Scraps Plan for New AI Chip for Full Self-Driving
+2026-12-03 [20:34:05] NEWS [+] MSFT: Snowflake Expands Partnership with Microsoft
+2026-12-03 [20:34:05] NEWS [ ] UBER: Uber's South African EV Partner Valternative Raises $42 Million
+2026-12-03 [20:34:05] NEWS [+] MU: Goldman Sachs Upgrades Micron Technology to Buy From Neutral
+2026-12-03 [20:34:05] NEWS [ ] META: EU Accuses Meta of Breaching Digital Services Act Over Scam Ads
+2026-12-03 [20:34:05] NEWS [-] AAPL: Apple Denied Appeal in Apple Pay Antitrust Class Action
+2026-12-03 [20:34:05] NEWS [ ] AAPL: Apple Joins Tech Industry Call for Post-Quantum Cryptography Migration
+2026-12-03 [20:34:05] NEWS [ ] ORCL: Oracle and Tech Industry Leaders Call for Post-Quantum Cryptography Transition
+2026-12-03 [20:34:05] NEWS [ ] AMZN: Teamsters Organize Protest at Amazon Chicago Facility
+2026-12-03 [20:34:05] NEWS [ ] META: Meta Partners with Smart Communications for WhatsApp eSIM Service in the Philippines
+2026-12-03 [20:34:05] NEWS [ ] AAPL: Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts
+2026-12-03 [20:34:05] NEWS [ ] INTC: Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing
+2026-12-03 [20:34:05] NEWS [-] META: Meta Promotes AI-Powered Glasses for Holiday Season
+2026-12-03 [20:34:05] NEWS [ ] MSFT: Microsoft Declares Quarterly Dividend
+2026-12-03 [20:34:05] NEWS [ ] NVDA: NVIDIA Executives Testify Before Congress Regarding AI Chip Exports
+2026-12-03 [20:34:05] NEWS [ ] AMZN: Amazon MGM Theatrical Receives OOH Media Plan Award
+2026-12-03 [20:34:05] NEWS [ ] AAPL: Icelandic Organizations Launch Campaign for Apple to Support Icelandic Language
+2026-12-03 [20:34:05] NEWS [ ] TSLA: Tesla to Expand Cybercab Robotaxi Service to Miami
+2026-12-03 [20:34:05] NEWS [ ] PLTR: Palantir Executives Participate in Nvidia GTC Panel
+2026-12-03 [20:34:05] NEWS [ ] CRM: Salesforce Reports Fiscal Q3 2027 Financial Results
+2026-12-03 [20:34:05] NEWS [+] AVGO: Mizuho Lowers Broadcom Price Target to $475
+2026-12-03 [20:34:05] NEWS [ ] AVGO: Oppenheimer Projects Upside for Broadcom Ahead of Earnings
+2026-12-03 [20:34:05] NEWS [ ] NVDA: Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference
+2026-12-03 [20:34:05] NEWS [ ] JPM: AlphaSense Secures $700 Million Funding Led by JPMorgan Chase
+2026-12-03 [20:34:05] NEWS [-] JPM: JPMorgan Chase Reports AI Fraud Detection Model Performance
+2026-12-03 [20:34:05] NEWS [ ] BA: First B-52 Bomber Arrives at Boeing for CERP Modification
+2026-12-03 [20:34:05] NEWS [-] JPM: JPMorgan Chase Halts Bond Sale for Qualtrics
+2026-12-03 [20:34:05] NEWS [ ] XOM: Wells Fargo Adjusts Price Target on Exxon Mobil to $188
+2026-12-03 [20:34:05] NEWS [ ] BAC: Bank of America Recognized in 22nd Annual Bank Monitor Awards
+2026-12-03 [20:34:05] NEWS [ ] WMT: Walmart Canada and Walmart Foundation Complete $20 Million Opportunity Commitment
+2026-12-03 [20:34:05] NEWS [ ] CVX: Carvolix Successfully Raises €20 Million in Private Placement
+2026-12-03 [20:34:05] NEWS [ ] BAC: Bank of America CDR (CAD Hedged) Declares Dividend
+2026-12-03 [20:34:05] NEWS [ ] SNAP: Snap Starts Shipments of SPECS Augmented Reality Glasses
+2026-12-03 [20:34:05] NEWS [ ] COST: Analysts Adjust Price Targets for Costco Wholesale Corporation
+2026-12-03 [20:34:05] NEWS [ ] GM: WeaveGrid and BGE Expand Smart Charge Management Program to Include General Motors EVs
+2026-12-03 [20:34:05] NEWS [ ] DIS: Disney Cruise Line Announces Jonas Brothers-Themed Sailings
+2026-12-03 [20:34:05] NEWS [ ] JPM: JPMorgan Chase & Co. Discloses Crossing 5% Voting Rights Threshold in Tate & Lyle PLC
+2026-12-03 [20:34:05] NEWS [ ] XOM: Piper Sandler Adjusts Price Target on Exxon Mobil to $194 From $185
+2026-12-03 [20:34:05] NEWS [ ] COST: Truist Adjusts Price Target on Costco Wholesale
+2026-12-03 [20:34:05] NEWS [ ] CVX: Piper Sandler Adjusts Price Target on Chevron
+2026-12-03 [20:34:05] NEWS [+] DIS: Hong Kong Disneyland Resort and Hong Kong China Rugby Announce Collaboration
+2026-12-03 [20:34:05] NEWS [-] JPM: VNG Reportedly Consults JPMorgan Chase for Potential $300 Million IPO
+2026-12-03 [20:34:05] NEWS [ ] GM: Equita Sim Maintains Hold Rating on Gentili Mosconi
+2026-12-03 [20:34:05] NEWS [ ] GM: Gentili Mosconi Reports Nine-Month 2026 Financial Results
+2026-12-03 [20:34:05] NEWS [ ] CVX: Carvolix Launches €20 Million Private Placement
+2026-12-03 [20:34:05] NEWS [ ] CVX: Chevron Announces 2027 Capital Expenditure Budget
+2026-12-03 [20:34:05] NEWS [ ] DIS: Disney Executive Brent Woodford Sells Shares
+2026-12-03 [20:34:05] NEWS [ ] COST: Costco Wholesale Corporation Reports November 2026 Sales Results
+2026-12-03 [20:34:15] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-03 [20:34:15] Scanner: today's stocks in play: CRM 10.5x, MARA 6.6x, COIN 3.1x, HOOD 2.9x
+2026-12-03 [20:34:15] CRM: first breakout already happened earlier today, not chasing it.
+2026-12-03 [20:34:15] MARA: first breakout already happened earlier today, not chasing it.
+2026-12-03 [20:34:15] COIN: first breakout already happened earlier today, not chasing it.
+2026-12-03 [20:34:15] HOOD: first breakout already happened earlier today, not chasing it.
+2026-12-03 [20:34:15] 15:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
+2026-12-03 [20:34:47] 15:34 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.51 vs open 733.13 / VWAP 737.59) | trades today 2/2
+2026-12-03 [20:35:18] 15:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.57 vs open 733.13 / VWAP 737.61) | trades today 2/2
+2026-12-03 [20:35:50] 15:35 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.57 vs open 733.13 / VWAP 737.61) | trades today 2/2
+2026-12-03 [20:36:22] 15:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.57 vs open 733.13 / VWAP 737.61) | trades today 2/2
+2026-12-03 [20:36:54] 15:36 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.57 vs open 733.13 / VWAP 737.61) | trades today 2/2
+2026-12-03 [20:37:25] 15:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.57 vs open 733.13 / VWAP 737.61) | trades today 2/2
+2026-12-03 [20:37:57] 15:37 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.57 vs open 733.13 / VWAP 737.61) | trades today 2/2
+2026-12-03 [20:38:28] 15:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.57 vs open 733.13 / VWAP 737.61) | trades today 2/2
+2026-12-03 [20:39:00] 15:38 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.57 vs open 733.13 / VWAP 737.61) | trades today 2/2
+2026-12-03 [20:39:32] 15:39 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.57 vs open 733.13 / VWAP 737.61) | trades today 2/2
+2026-12-03 [20:40:04] 15:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:40:35] 15:40 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:41:07] 15:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:41:39] 15:41 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:42:10] 15:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:42:42] 15:42 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:43:14] 15:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:43:45] 15:43 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:44:17] 15:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:44:48] 15:44 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.72 vs open 733.13 / VWAP 737.64) | trades today 2/2
+2026-12-03 [20:45:21] 15:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.46 vs open 733.13 / VWAP 737.67) | trades today 2/2
+2026-12-03 [20:45:52] 15:45 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.46 vs open 733.13 / VWAP 737.67) | trades today 2/2
+2026-12-03 [20:46:24] 15:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.46 vs open 733.13 / VWAP 737.67) | trades today 2/2
+2026-12-03 [20:46:55] 15:46 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.46 vs open 733.13 / VWAP 737.67) | trades today 2/2
+2026-12-03 [20:47:27] 15:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.46 vs open 733.13 / VWAP 737.67) | trades today 2/2
+2026-12-03 [20:47:58] 15:47 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.46 vs open 733.13 / VWAP 737.67) | trades today 2/2
+2026-12-03 [20:48:30] 15:48 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.46 vs open 733.13 / VWAP 737.67) | trades today 2/2
+2026-12-03 [20:49:01] 15:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.46 vs open 733.13 / VWAP 737.67) | trades today 2/2
+2026-12-03 [20:49:33] 15:49 ET | in play: CRM, MARA, COIN, HOOD | market filter ON (SPY 738.46 vs open 733.13 / VWAP 737.67) | trades today 2/2
+2026-12-03 [20:50:04] Risk manager: closing all positions before the bell.
+2026-12-03 [20:50:35] Risk manager: closing all positions before the bell.
+2026-12-03 [21:00:18] Market closed. Next open: 2026-12-04 09:30 ET
+2026-12-03 [21:00:18] No more trading today. Shutting down until the next scheduled start.
