@@ -66,6 +66,33 @@ def single_instance():
         sys.exit(0)
 
 
+def relay_next_run():
+    """GitHub Actions: before the 6-hour job limit, start a fresh run of this workflow so trading
+    continues without a gap (scheduled runs can start 1-2+ hours late; workflow_dispatch starts
+    within about a minute). Needs GITHUB_TOKEN with actions: write."""
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    wf, ref = os.environ.get("RELAY_WORKFLOW", "trading-bot.yml"), os.environ.get("GITHUB_REF_NAME", "main")
+    if not (token and repo):
+        log("Relay: not on GitHub Actions, nothing to start.")
+        return False
+    import urllib.request
+    req = urllib.request.Request(
+        f"https://api.github.com/repos/{repo}/actions/workflows/{wf}/dispatches",
+        data=json.dumps({"ref": ref}).encode(), method="POST",
+        headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+                 "Content-Type": "application/json",
+                 "X-GitHub-Api-Version": "2022-11-28"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                log(f"Relay: started the next run (HTTP {r.status}). It picks up as soon as this one exits.")
+                return True
+        except Exception as e:
+            log(f"Relay attempt {attempt + 1} failed: {e}")
+            time.sleep(5)
+    return False
+
+
 def code_stamp():
     files = glob.glob(os.path.join(HERE, "*.py")) + glob.glob(os.path.join(HERE, "agents", "*.py"))
     return {f: os.path.getmtime(f) for f in files}
@@ -184,7 +211,16 @@ def main():
         try:
             restart_if_updated(stamp)
             if MAX_RUNTIME_MIN and time.time() - START_TIME > MAX_RUNTIME_MIN * 60:
-                log(f"Reached the {MAX_RUNTIME_MIN:.0f}-minute run limit. Handing off to the next scheduled run.")
+                log(f"Reached the {MAX_RUNTIME_MIN:.0f}-minute run limit.")
+                try:
+                    clk0 = api.clock()
+                    still_today = clk0["is_open"] or clk0["next_open"][:10] == parse_clock(clk0["timestamp"])[0]
+                except Exception:
+                    still_today = True
+                if still_today:
+                    relay_next_run()
+                else:
+                    log("Market is done for today; no relay needed.")
                 return
             flag = os.path.join(LOG_DIR, "stop.flag")
             if os.path.exists(flag):

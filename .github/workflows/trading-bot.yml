@@ -1,16 +1,21 @@
 name: Trading bot
 
-# Two runs each weekday cover the whole trading session (GitHub caps each job at 6 hours).
-# Times are UTC: 13:10 UTC is before the US open in both summer and winter;
-# the second run picks up mid-day and stops by itself after the close.
+# GitHub's scheduled starts often run 1-2+ hours late, so the first run is scheduled hours
+# before the 9:30 ET open (11:05 UTC = 6:05 ET in winter, 7:05 ET in summer). The bot waits
+# for the open, trades, and just before GitHub's 6-hour job limit it starts the next run itself
+# (workflow_dispatch starts within about a minute), so the whole session is covered.
+# The later schedules are only backups in case a run fails to start; the concurrency group
+# makes them wait, and a run that starts after the close just exits.
 on:
   schedule:
-    - cron: "10 13 * * 1-5"
-    - cron: "0 19 * * 1-5"
+    - cron: "5 11 * * 1-5"
+    - cron: "35 12 * * 1-5"
+    - cron: "30 16 * * 1-5"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: trading-bot
@@ -36,6 +41,8 @@ jobs:
           APCA_API_BASE_URL: https://paper-api.alpaca.markets
           BUDGET: "10000"
           MAX_RUNTIME_MIN: "340"
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELAY_WORKFLOW: trading-bot.yml
           DASHBOARD_PATH: docs/index.html
         run: python main.py --auto
 
