@@ -6857,3 +6857,424 @@ TimeoutError: The read operation timed out
 2026-12-04 [17:47:00] 12:46 ET | in play: ORCL | market filter off (SPY 729.85 vs open 734.21 / VWAP 731.48) | trades today 0/2
 2026-12-04 [17:47:30] Reached the 340-minute run limit.
 2026-12-04 [17:47:32] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
+2026-12-04 [17:47:42] Connected (strategy v2: stocks in play). Paper equity 100,186.08 | bot budget 10,000 | $50 risk per trade
+2026-12-04 [17:47:43] NEWS [ ] NFLX: U.S. Government Criticizes UK Proposal to Tax Streaming Services for BBC Funding
+2026-12-04 [17:47:43] NEWS [ ] MU: New Street Research Adjusts Micron Technology Price Target
+2026-12-04 [17:47:43] NEWS [ ] COIN: Monness Crespi & Hardt Adjusts Coinbase Global Price Target to $90 From $100
+2026-12-04 [17:47:43] NEWS [-] ORCL: Cerdivo Announces Strategic Alliance with Asure to Integrate U.S. Payroll Tax Services with Oracle C
+2026-12-04 [17:47:43] NEWS [ ] TSLA: Tesla UK Car Registrations Increase 37.5% in November 2026
+2026-12-04 [17:47:43] NEWS [ ] CRM: HSBC Adjusts Price Target on Salesforce
+2026-12-04 [17:47:43] NEWS [ ] ORCL: Oracle Shares Decline Amid Market Concerns Over OpenAI Performance
+2026-12-04 [17:47:43] NEWS [ ] ORCL: Oracle NetSuite Recognized as a Leader in Gartner Magic Quadrant Reports
+2026-12-04 [17:47:43] NEWS [ ] AMZN: Amazon UK Country Manager John Boumphrey to Step Down
+2026-12-04 [17:47:43] NEWS [+] AMZN: Amazon Signs 120-Launch Contract with Blue Origin
+2026-12-04 [17:47:43] NEWS [ ] TSLA: Elon Musk Targets Global Autonomous Driving Availability by 2027
+2026-12-04 [17:47:43] NEWS [ ] AMZN: Amazon Removes AI Chatbot Toys Over Child Safety Concerns
+2026-12-04 [17:47:43] NEWS [ ] AVGO: Fubon Securities Adjusts Price Target on Broadcom to $450 From $600
+2026-12-04 [17:47:43] NEWS [ ] PLTR: Palantir Technologies CTO Shyam Sankar Sells Shares Worth Over $20 Million
+2026-12-04 [17:47:43] NEWS [ ] META: Barclays Maintains Overweight Rating on Meta Platforms with $880 Price Target
+2026-12-04 [17:47:43] NEWS [ ] TSLA: Tesla Updates Driver Assistance Options on China Website, Signaling Imminent FSD Roll-out
+2026-12-04 [17:47:43] NEWS [ ] NVDA: US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang
+2026-12-04 [17:47:43] NEWS [ ] META: Meta CTO Discusses Hardware Strategy and AI Integration
+2026-12-04 [17:47:43] NEWS [ ] CRM: Salesforce Declares Quarterly Cash Dividend
+2026-12-04 [17:47:43] NEWS [ ] AMZN: 3M and Amazon Web Services Announce Strategic AI Collaboration
+2026-12-04 [17:47:43] NEWS [-] AMZN: SentinelOne Integrates Prompt Security with Amazon Bedrock AgentCore
+2026-12-04 [17:47:43] NEWS [ ] MSFT: Microsoft Dynamics 365 Recognized as a Champion in 2026 ERP Emotional Footprint Report
+2026-12-04 [17:47:43] NEWS [ ] AMZN: PixelWerks Selects AWS as Cloud Infrastructure Provider
+2026-12-04 [17:47:43] NEWS [ ] META: Meta Announces Quarterly Cash Dividend
+2026-12-04 [17:47:43] NEWS [-] CRM: Levi & Korsinsky Commences Investigation into Salesforce Following Guidance Miss
+2026-12-04 [17:47:43] NEWS [+] TSLA: CalPERS Votes Against Elon Musk's Compensation Package
+2026-12-04 [17:47:43] NEWS [ ] NVDA: NVIDIA CEO Comments on New Chip Export Rules
+2026-12-04 [17:47:43] NEWS [ ] MSFT: American Council of the Blind and Microsoft Collaborate on Accessibility Training
+2026-12-04 [17:47:43] NEWS [+] CRM: Oppenheimer Adjusts Salesforce Price Target to $225
+2026-12-04 [17:47:43] NEWS [ ] META: Zocdoc Integrates Healthcare Appointment Booking with Meta's Muse AI
+2026-12-04 [17:47:43] NEWS [ ] SOFI: Goldman Sachs Maintains SoFi Technologies With Hold Rating, Cuts Target Price to $16
+2026-12-04 [17:47:43] NEWS [+] CRM: Salesforce and OpenAI Announce ChatGPTforce Partnership
+2026-12-04 [17:47:43] NEWS [+] PLTR: Palantir Technologies UK Subsidiary Donates to Reform UK
+2026-12-04 [17:47:43] NEWS [ ] COST: Costain Group CFO Helen Willis Appointed as Non-Executive Director at Travis Perkins
+2026-12-04 [17:47:43] NEWS [ ] HOOD: Robinhood Addresses Cybersecurity and Encryption Standards
+2026-12-04 [17:47:43] NEWS [ ] GM: General Motors CEO Mary Barra Honored with Ad Council's Annual Public Service Award
+2026-12-04 [17:47:43] NEWS [ ] XOM: ExxonMobil Joins EcoDesignBlade Project for Sustainable Wind Turbine Blades
+2026-12-04 [17:47:43] NEWS [ ] WMT: Walmart Named Corporate Inductee for 2027 Advertising Hall of Fame
+2026-12-04 [17:47:43] NEWS [ ] HOOD: Needham Adjusts Price Target on Robinhood Markets to $105 From $116
+2026-12-04 [17:47:43] NEWS [ ] JPM: JPMorgan Chase Analysts Update Price Target for Roche
+2026-12-04 [17:47:43] NEWS [ ] COST: RBC Capital Markets Adjusts Costco Wholesale Price Target
+2026-12-04 [17:47:43] NEWS [+] RIVN: Morgan Stanley Upgrades Rivian Automotive to Equalweight
+2026-12-04 [17:47:43] NEWS [ ] CVX: Mizuho Raises Chevron Price Target
+2026-12-04 [17:47:43] NEWS [ ] HOOD: Robinhood CIO Stephanie Guild Discusses Bitcoin Cybersecurity and Market Outlook
+2026-12-04 [17:47:43] NEWS [ ] JPM: Morgan Stanley Adjusts Price Target on JPMorgan Chase
+2026-12-04 [17:47:43] NEWS [-] NKE: Moody's Downgrades Nike to A3 from A2, Maintains Negative Outlook
+2026-12-04 [17:47:43] NEWS [-] BAC: Morgan Stanley Downgrades Bank of America to Equalweight
+2026-12-04 [17:47:43] NEWS [ ] CVX: Carvolix Receives €1.98 Million in Government Funding for ARTEDRONE
+2026-12-04 [17:47:43] NEWS [+] BAC: Bank of America Securities Upgrades H. Lundbeck
+2026-12-04 [17:47:43] NEWS [ ] DIS: The Walt Disney Company Board Appoints Doug McMillon as New Director
+2026-12-04 [17:47:43] NEWS [-] DIS: Disney Secures Licensing Deal with Character.AI
+2026-12-04 [17:47:43] NEWS [ ] WMT: Flipkart Appoints Rohit Bhagat as Group CEO and Executive Chair
+2026-12-04 [17:47:43] NEWS [ ] JPM: AlphaSense Secures $700 Million Funding Led by JPMorgan Chase
+2026-12-04 [17:47:43] NEWS [-] JPM: JPMorgan Chase Reports AI Fraud Detection Model Performance
+2026-12-04 [17:47:43] NEWS [ ] BA: First B-52 Bomber Arrives at Boeing for CERP Modification
+2026-12-04 [17:47:43] NEWS [-] JPM: JPMorgan Chase Halts Bond Sale for Qualtrics
+2026-12-04 [17:47:43] NEWS [ ] XOM: Wells Fargo Adjusts Price Target on Exxon Mobil to $188
+2026-12-04 [17:47:43] NEWS [ ] BAC: Bank of America Recognized in 22nd Annual Bank Monitor Awards
+2026-12-04 [17:47:43] NEWS [ ] WMT: Walmart Canada and Walmart Foundation Complete $20 Million Opportunity Commitment
+2026-12-04 [17:47:53] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-04 [17:47:54] Scanner: today's stocks in play: ORCL 3.8x
+2026-12-04 [17:47:54] 12:47 ET | in play: ORCL | market filter off (SPY 729.85 vs open 734.21 / VWAP 731.48) | trades today 0/2
+2026-12-04 [17:48:26] 12:48 ET | in play: ORCL | market filter off (SPY 729.85 vs open 734.21 / VWAP 731.48) | trades today 0/2
+2026-12-04 [17:48:57] 12:48 ET | in play: ORCL | market filter off (SPY 729.85 vs open 734.21 / VWAP 731.48) | trades today 0/2
+2026-12-04 [17:49:29] 12:49 ET | in play: ORCL | market filter off (SPY 729.85 vs open 734.21 / VWAP 731.48) | trades today 0/2
+2026-12-04 [17:50:01] 12:49 ET | in play: ORCL | market filter off (SPY 729.85 vs open 734.21 / VWAP 731.48) | trades today 0/2
+2026-12-04 [17:50:33] 12:50 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 731.45) | trades today 0/2
+2026-12-04 [17:51:04] 12:51 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 731.45) | trades today 0/2
+2026-12-04 [17:51:36] 12:51 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 731.45) | trades today 0/2
+2026-12-04 [17:52:08] 12:52 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 731.45) | trades today 0/2
+2026-12-04 [17:52:39] 12:52 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 731.45) | trades today 0/2
+2026-12-04 [17:53:11] 12:53 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 731.45) | trades today 0/2
+2026-12-04 [17:53:43] 12:53 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 731.45) | trades today 0/2
+2026-12-04 [17:54:15] 12:54 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 731.45) | trades today 0/2
+2026-12-04 [17:54:47] 12:54 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 731.45) | trades today 0/2
+2026-12-04 [17:55:18] 12:55 ET | in play: ORCL | market filter off (SPY 729.62 vs open 734.21 / VWAP 731.43) | trades today 0/2
+2026-12-04 [17:55:50] 12:55 ET | in play: ORCL | market filter off (SPY 729.62 vs open 734.21 / VWAP 731.43) | trades today 0/2
+2026-12-04 [17:56:22] 12:56 ET | in play: ORCL | market filter off (SPY 729.62 vs open 734.21 / VWAP 731.43) | trades today 0/2
+2026-12-04 [17:56:54] 12:56 ET | in play: ORCL | market filter off (SPY 729.62 vs open 734.21 / VWAP 731.43) | trades today 0/2
+2026-12-04 [17:57:26] 12:57 ET | in play: ORCL | market filter off (SPY 729.62 vs open 734.21 / VWAP 731.43) | trades today 0/2
+2026-12-04 [17:57:57] 12:57 ET | in play: ORCL | market filter off (SPY 729.62 vs open 734.21 / VWAP 731.43) | trades today 0/2
+2026-12-04 [17:58:29] 12:58 ET | in play: ORCL | market filter off (SPY 729.62 vs open 734.21 / VWAP 731.43) | trades today 0/2
+2026-12-04 [17:59:01] 12:58 ET | in play: ORCL | market filter off (SPY 729.62 vs open 734.21 / VWAP 731.43) | trades today 0/2
+2026-12-04 [17:59:32] 12:59 ET | in play: ORCL | market filter off (SPY 729.62 vs open 734.21 / VWAP 731.43) | trades today 0/2
+2026-12-04 [18:00:05] 13:00 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:00:37] 13:00 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:01:08] 13:01 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:01:40] 13:01 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:02:12] 13:02 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:02:44] 13:02 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:03:16] 13:03 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:03:47] 13:03 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:04:19] 13:04 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:04:51] 13:04 ET | in play: ORCL | market filter off (SPY 728.91 vs open 734.21 / VWAP 731.38) | trades today 0/2
+2026-12-04 [18:05:23] 13:05 ET | in play: ORCL | market filter off (SPY 728.43 vs open 734.21 / VWAP 731.34) | trades today 0/2
+2026-12-04 [18:05:55] 13:05 ET | in play: ORCL | market filter off (SPY 728.43 vs open 734.21 / VWAP 731.34) | trades today 0/2
+2026-12-04 [18:06:26] 13:06 ET | in play: ORCL | market filter off (SPY 728.43 vs open 734.21 / VWAP 731.34) | trades today 0/2
+2026-12-04 [18:06:58] 13:06 ET | in play: ORCL | market filter off (SPY 728.43 vs open 734.21 / VWAP 731.34) | trades today 0/2
+2026-12-04 [18:07:30] 13:07 ET | in play: ORCL | market filter off (SPY 728.43 vs open 734.21 / VWAP 731.34) | trades today 0/2
+2026-12-04 [18:08:02] 13:08 ET | in play: ORCL | market filter off (SPY 728.43 vs open 734.21 / VWAP 731.34) | trades today 0/2
+2026-12-04 [18:08:34] 13:08 ET | in play: ORCL | market filter off (SPY 728.43 vs open 734.21 / VWAP 731.34) | trades today 0/2
+2026-12-04 [18:09:05] 13:09 ET | in play: ORCL | market filter off (SPY 728.43 vs open 734.21 / VWAP 731.34) | trades today 0/2
+2026-12-04 [18:09:37] 13:09 ET | in play: ORCL | market filter off (SPY 728.43 vs open 734.21 / VWAP 731.34) | trades today 0/2
+2026-12-04 [18:10:09] 13:10 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:10:41] 13:10 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:11:13] 13:11 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:11:44] 13:11 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:12:16] 13:12 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:12:48] 13:12 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:13:19] 13:13 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:13:51] 13:13 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:14:23] 13:14 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:14:55] 13:14 ET | in play: ORCL | market filter off (SPY 728.03 vs open 734.21 / VWAP 731.30) | trades today 0/2
+2026-12-04 [18:15:27] 13:15 ET | in play: ORCL | market filter off (SPY 728.49 vs open 734.21 / VWAP 731.27) | trades today 0/2
+2026-12-04 [18:15:59] 13:15 ET | in play: ORCL | market filter off (SPY 728.49 vs open 734.21 / VWAP 731.27) | trades today 0/2
+2026-12-04 [18:16:30] 13:16 ET | in play: ORCL | market filter off (SPY 728.49 vs open 734.21 / VWAP 731.27) | trades today 0/2
+2026-12-04 [18:17:02] 13:17 ET | in play: ORCL | market filter off (SPY 728.49 vs open 734.21 / VWAP 731.27) | trades today 0/2
+2026-12-04 [18:17:34] 13:17 ET | in play: ORCL | market filter off (SPY 728.49 vs open 734.21 / VWAP 731.27) | trades today 0/2
+2026-12-04 [18:18:06] 13:18 ET | in play: ORCL | market filter off (SPY 728.49 vs open 734.21 / VWAP 731.27) | trades today 0/2
+2026-12-04 [18:18:37] 13:18 ET | in play: ORCL | market filter off (SPY 728.49 vs open 734.21 / VWAP 731.27) | trades today 0/2
+2026-12-04 [18:19:09] 13:19 ET | in play: ORCL | market filter off (SPY 728.49 vs open 734.21 / VWAP 731.27) | trades today 0/2
+2026-12-04 [18:19:41] 13:19 ET | in play: ORCL | market filter off (SPY 728.49 vs open 734.21 / VWAP 731.27) | trades today 0/2
+2026-12-04 [18:20:13] 13:20 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:20:44] 13:20 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:21:16] 13:21 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:21:48] 13:21 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:22:20] 13:22 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:22:52] 13:22 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:23:23] 13:23 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:23:55] 13:23 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:24:27] 13:24 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:24:59] 13:24 ET | in play: ORCL | market filter off (SPY 728.10 vs open 734.21 / VWAP 731.22) | trades today 0/2
+2026-12-04 [18:25:30] 13:25 ET | in play: ORCL | market filter off (SPY 729.12 vs open 734.21 / VWAP 731.18) | trades today 0/2
+2026-12-04 [18:26:02] 13:26 ET | in play: ORCL | market filter off (SPY 729.12 vs open 734.21 / VWAP 731.18) | trades today 0/2
+2026-12-04 [18:26:34] 13:26 ET | in play: ORCL | market filter off (SPY 729.12 vs open 734.21 / VWAP 731.18) | trades today 0/2
+2026-12-04 [18:27:06] 13:27 ET | in play: ORCL | market filter off (SPY 729.12 vs open 734.21 / VWAP 731.18) | trades today 0/2
+2026-12-04 [18:27:38] 13:27 ET | in play: ORCL | market filter off (SPY 729.12 vs open 734.21 / VWAP 731.18) | trades today 0/2
+2026-12-04 [18:28:09] 13:28 ET | in play: ORCL | market filter off (SPY 729.12 vs open 734.21 / VWAP 731.18) | trades today 0/2
+2026-12-04 [18:28:41] 13:28 ET | in play: ORCL | market filter off (SPY 729.12 vs open 734.21 / VWAP 731.18) | trades today 0/2
+2026-12-04 [18:29:13] 13:29 ET | in play: ORCL | market filter off (SPY 729.12 vs open 734.21 / VWAP 731.18) | trades today 0/2
+2026-12-04 [18:29:45] 13:29 ET | in play: ORCL | market filter off (SPY 729.12 vs open 734.21 / VWAP 731.18) | trades today 0/2
+2026-12-04 [18:30:17] 13:30 ET | in play: ORCL | market filter off (SPY 728.70 vs open 734.21 / VWAP 731.13) | trades today 0/2
+2026-12-04 [18:30:48] 13:30 ET | in play: ORCL | market filter off (SPY 728.70 vs open 734.21 / VWAP 731.13) | trades today 0/2
+2026-12-04 [18:31:20] 13:31 ET | in play: ORCL | market filter off (SPY 728.70 vs open 734.21 / VWAP 731.13) | trades today 0/2
+2026-12-04 [18:31:52] 13:31 ET | in play: ORCL | market filter off (SPY 728.70 vs open 734.21 / VWAP 731.13) | trades today 0/2
+2026-12-04 [18:32:24] 13:32 ET | in play: ORCL | market filter off (SPY 728.70 vs open 734.21 / VWAP 731.13) | trades today 0/2
+2026-12-04 [18:32:55] 13:32 ET | in play: ORCL | market filter off (SPY 728.70 vs open 734.21 / VWAP 731.13) | trades today 0/2
+2026-12-04 [18:33:27] 13:33 ET | in play: ORCL | market filter off (SPY 728.70 vs open 734.21 / VWAP 731.13) | trades today 0/2
+2026-12-04 [18:33:59] 13:33 ET | in play: ORCL | market filter off (SPY 728.70 vs open 734.21 / VWAP 731.13) | trades today 0/2
+2026-12-04 [18:34:31] 13:34 ET | in play: ORCL | market filter off (SPY 728.70 vs open 734.21 / VWAP 731.13) | trades today 0/2
+2026-12-04 [18:35:02] 13:35 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:35:34] 13:35 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:36:06] 13:36 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:36:38] 13:36 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:37:09] 13:37 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:37:41] 13:37 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:38:13] 13:38 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:38:45] 13:38 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:39:16] 13:39 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:39:48] 13:39 ET | in play: ORCL | market filter off (SPY 728.62 vs open 734.21 / VWAP 731.08) | trades today 0/2
+2026-12-04 [18:40:20] 13:40 ET | in play: ORCL | market filter off (SPY 729.00 vs open 734.21 / VWAP 731.06) | trades today 0/2
+2026-12-04 [18:40:52] 13:40 ET | in play: ORCL | market filter off (SPY 729.00 vs open 734.21 / VWAP 731.06) | trades today 0/2
+2026-12-04 [18:41:24] 13:41 ET | in play: ORCL | market filter off (SPY 729.00 vs open 734.21 / VWAP 731.06) | trades today 0/2
+2026-12-04 [18:41:55] 13:41 ET | in play: ORCL | market filter off (SPY 729.00 vs open 734.21 / VWAP 731.06) | trades today 0/2
+2026-12-04 [18:42:27] 13:42 ET | in play: ORCL | market filter off (SPY 729.00 vs open 734.21 / VWAP 731.06) | trades today 0/2
+2026-12-04 [18:42:59] 13:42 ET | in play: ORCL | market filter off (SPY 729.00 vs open 734.21 / VWAP 731.06) | trades today 0/2
+2026-12-04 [18:43:30] 13:43 ET | in play: ORCL | market filter off (SPY 729.00 vs open 734.21 / VWAP 731.06) | trades today 0/2
+2026-12-04 [18:44:02] 13:44 ET | in play: ORCL | market filter off (SPY 729.00 vs open 734.21 / VWAP 731.06) | trades today 0/2
+2026-12-04 [18:44:34] 13:44 ET | in play: ORCL | market filter off (SPY 729.00 vs open 734.21 / VWAP 731.06) | trades today 0/2
+2026-12-04 [18:45:06] 13:45 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:45:38] 13:45 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:46:10] 13:46 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:46:41] 13:46 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:47:13] 13:47 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:47:45] 13:47 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:48:17] 13:48 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:48:49] 13:48 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:49:21] 13:49 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:49:52] 13:49 ET | in play: ORCL | market filter off (SPY 728.52 vs open 734.21 / VWAP 731.04) | trades today 0/2
+2026-12-04 [18:50:24] 13:50 ET | in play: ORCL | market filter off (SPY 729.11 vs open 734.21 / VWAP 731.03) | trades today 0/2
+2026-12-04 [18:50:56] 13:50 ET | in play: ORCL | market filter off (SPY 729.11 vs open 734.21 / VWAP 731.03) | trades today 0/2
+2026-12-04 [18:51:28] 13:51 ET | in play: ORCL | market filter off (SPY 729.11 vs open 734.21 / VWAP 731.03) | trades today 0/2
+2026-12-04 [18:51:59] 13:51 ET | in play: ORCL | market filter off (SPY 729.11 vs open 734.21 / VWAP 731.03) | trades today 0/2
+2026-12-04 [18:52:31] 13:52 ET | in play: ORCL | market filter off (SPY 729.11 vs open 734.21 / VWAP 731.03) | trades today 0/2
+2026-12-04 [18:53:03] 13:53 ET | in play: ORCL | market filter off (SPY 729.11 vs open 734.21 / VWAP 731.03) | trades today 0/2
+2026-12-04 [18:53:35] 13:53 ET | in play: ORCL | market filter off (SPY 729.11 vs open 734.21 / VWAP 731.03) | trades today 0/2
+2026-12-04 [18:54:07] 13:54 ET | in play: ORCL | market filter off (SPY 729.11 vs open 734.21 / VWAP 731.03) | trades today 0/2
+2026-12-04 [18:54:39] 13:54 ET | in play: ORCL | market filter off (SPY 729.11 vs open 734.21 / VWAP 731.03) | trades today 0/2
+2026-12-04 [18:55:10] 13:55 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [18:55:42] 13:55 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [18:56:14] 13:56 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [18:56:46] 13:56 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [18:57:17] 13:57 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [18:57:49] 13:57 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [18:58:21] 13:58 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [18:58:53] 13:58 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [18:59:24] 13:59 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [18:59:56] 13:59 ET | in play: ORCL | market filter off (SPY 728.61 vs open 734.21 / VWAP 731.02) | trades today 0/2
+2026-12-04 [19:00:28] 14:00 ET | in play: ORCL | market filter off (SPY 728.58 vs open 734.21 / VWAP 731.00) | trades today 0/2
+2026-12-04 [19:01:00] 14:00 ET | in play: ORCL | market filter off (SPY 728.58 vs open 734.21 / VWAP 731.00) | trades today 0/2
+2026-12-04 [19:01:32] 14:01 ET | in play: ORCL | market filter off (SPY 728.58 vs open 734.21 / VWAP 731.00) | trades today 0/2
+2026-12-04 [19:02:04] 14:02 ET | in play: ORCL | market filter off (SPY 728.58 vs open 734.21 / VWAP 731.00) | trades today 0/2
+2026-12-04 [19:02:35] NEWS [ ] COIN: Goldman Sachs Adjusts Coinbase Price Target
+2026-12-04 [19:02:35] NEWS [ ] NFLX: Netflix Announces Plans for 'Netflix House' Entertainment Venue in Las Vegas
+2026-12-04 [19:02:35] NEWS [ ] META: Videowise Partners with Meta for Live Shopping Ads
+2026-12-04 [19:02:35] NEWS [ ] COST: Raymond James Adjusts Costco Wholesale Price Target to $1,200 From $1,050
+2026-12-04 [19:02:35] NEWS [ ] PYPL: Monness Maintains Sell Rating on PayPal with $48 Price Target
+2026-12-04 [19:02:35] NEWS [ ] JPM: JPMorgan Chase Files Voting Rights Notification for LANXESS AG
+2026-12-04 [19:02:36] 14:02 ET | in play: ORCL | market filter off (SPY 728.58 vs open 734.21 / VWAP 731.00) | trades today 0/2
+2026-12-04 [19:03:07] NEWS [ ] TSLA: Tesla Rolls Out Assisted Driving Features in China
+2026-12-04 [19:03:07] NEWS [+] TSLA: France to Support Approval of Tesla Assisted Driving in EU
+2026-12-04 [19:03:07] NEWS [ ] UBER: Evercore Initiates Coverage of Uber Technologies with Buy Rating
+2026-12-04 [19:03:07] NEWS [ ] BA: Boeing Nears First 737 Max 7 Delivery to Southwest Airlines
+2026-12-04 [19:03:07] NEWS [ ] BA: Boeing Faces Production Challenges at Wichita Facility
+2026-12-04 [19:03:07] 14:03 ET | in play: ORCL | market filter off (SPY 728.58 vs open 734.21 / VWAP 731.00) | trades today 0/2
+2026-12-04 [19:03:39] 14:03 ET | in play: ORCL | market filter off (SPY 728.58 vs open 734.21 / VWAP 731.00) | trades today 0/2
+2026-12-04 [19:04:11] 14:04 ET | in play: ORCL | market filter off (SPY 728.58 vs open 734.21 / VWAP 731.00) | trades today 0/2
+2026-12-04 [19:04:43] 14:04 ET | in play: ORCL | market filter off (SPY 728.58 vs open 734.21 / VWAP 731.00) | trades today 0/2
+2026-12-04 [19:05:15] 14:05 ET | in play: ORCL | market filter off (SPY 728.87 vs open 734.21 / VWAP 730.97) | trades today 0/2
+2026-12-04 [19:05:47] 14:05 ET | in play: ORCL | market filter off (SPY 728.87 vs open 734.21 / VWAP 730.97) | trades today 0/2
+2026-12-04 [19:06:19] 14:06 ET | in play: ORCL | market filter off (SPY 728.87 vs open 734.21 / VWAP 730.97) | trades today 0/2
+2026-12-04 [19:06:51] 14:06 ET | in play: ORCL | market filter off (SPY 728.87 vs open 734.21 / VWAP 730.97) | trades today 0/2
+2026-12-04 [19:07:23] 14:07 ET | in play: ORCL | market filter off (SPY 728.87 vs open 734.21 / VWAP 730.97) | trades today 0/2
+2026-12-04 [19:07:54] 14:07 ET | in play: ORCL | market filter off (SPY 728.87 vs open 734.21 / VWAP 730.97) | trades today 0/2
+2026-12-04 [19:08:26] 14:08 ET | in play: ORCL | market filter off (SPY 728.87 vs open 734.21 / VWAP 730.97) | trades today 0/2
+2026-12-04 [19:08:58] 14:08 ET | in play: ORCL | market filter off (SPY 728.87 vs open 734.21 / VWAP 730.97) | trades today 0/2
+2026-12-04 [19:09:31] 14:09 ET | in play: ORCL | market filter off (SPY 728.87 vs open 734.21 / VWAP 730.97) | trades today 0/2
+2026-12-04 [19:10:03] 14:10 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:10:35] 14:10 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:11:07] 14:11 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:11:39] 14:11 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:12:11] 14:12 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:12:43] 14:12 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:13:15] 14:13 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:13:47] 14:13 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:14:19] 14:14 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:14:51] 14:14 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.95) | trades today 0/2
+2026-12-04 [19:15:24] 14:15 ET | in play: ORCL | market filter off (SPY 729.84 vs open 734.21 / VWAP 730.91) | trades today 0/2
+2026-12-04 [19:15:56] 14:15 ET | in play: ORCL | market filter off (SPY 729.84 vs open 734.21 / VWAP 730.91) | trades today 0/2
+2026-12-04 [19:16:28] 14:16 ET | in play: ORCL | market filter off (SPY 729.84 vs open 734.21 / VWAP 730.91) | trades today 0/2
+2026-12-04 [19:17:00] 14:16 ET | in play: ORCL | market filter off (SPY 729.84 vs open 734.21 / VWAP 730.91) | trades today 0/2
+2026-12-04 [19:17:32] 14:17 ET | in play: ORCL | market filter off (SPY 729.84 vs open 734.21 / VWAP 730.91) | trades today 0/2
+2026-12-04 [19:18:04] 14:18 ET | in play: ORCL | market filter off (SPY 729.84 vs open 734.21 / VWAP 730.91) | trades today 0/2
+2026-12-04 [19:18:36] 14:18 ET | in play: ORCL | market filter off (SPY 729.84 vs open 734.21 / VWAP 730.91) | trades today 0/2
+2026-12-04 [19:19:08] 14:19 ET | in play: ORCL | market filter off (SPY 729.84 vs open 734.21 / VWAP 730.91) | trades today 0/2
+2026-12-04 [19:19:40] 14:19 ET | in play: ORCL | market filter off (SPY 729.84 vs open 734.21 / VWAP 730.91) | trades today 0/2
+2026-12-04 [19:20:12] 14:20 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:20:44] 14:20 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:21:17] 14:21 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:21:49] 14:21 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:22:21] 14:22 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:22:53] 14:22 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:23:25] 14:23 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:23:57] 14:23 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:24:29] 14:24 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:25:01] 14:24 ET | in play: ORCL | market filter off (SPY 729.60 vs open 734.21 / VWAP 730.90) | trades today 0/2
+2026-12-04 [19:25:33] 14:25 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.89) | trades today 0/2
+2026-12-04 [19:26:06] 14:26 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.89) | trades today 0/2
+2026-12-04 [19:26:38] 14:26 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.89) | trades today 0/2
+2026-12-04 [19:27:10] 14:27 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.89) | trades today 0/2
+2026-12-04 [19:27:42] 14:27 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.89) | trades today 0/2
+2026-12-04 [19:28:14] 14:28 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.89) | trades today 0/2
+2026-12-04 [19:28:46] 14:28 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.89) | trades today 0/2
+2026-12-04 [19:29:18] 14:29 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.89) | trades today 0/2
+2026-12-04 [19:29:50] 14:29 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.89) | trades today 0/2
+2026-12-04 [19:30:22] 14:30 ET | in play: ORCL | market filter off (SPY 729.38 vs open 734.21 / VWAP 730.87) | trades today 0/2
+2026-12-04 [19:30:54] 14:30 ET | in play: ORCL | market filter off (SPY 729.38 vs open 734.21 / VWAP 730.87) | trades today 0/2
+2026-12-04 [19:31:26] 14:31 ET | in play: ORCL | market filter off (SPY 729.38 vs open 734.21 / VWAP 730.87) | trades today 0/2
+2026-12-04 [19:31:59] 14:31 ET | in play: ORCL | market filter off (SPY 729.38 vs open 734.21 / VWAP 730.87) | trades today 0/2
+2026-12-04 [19:32:31] 14:32 ET | in play: ORCL | market filter off (SPY 729.38 vs open 734.21 / VWAP 730.87) | trades today 0/2
+2026-12-04 [19:33:03] 14:33 ET | in play: ORCL | market filter off (SPY 729.38 vs open 734.21 / VWAP 730.87) | trades today 0/2
+2026-12-04 [19:33:35] 14:33 ET | in play: ORCL | market filter off (SPY 729.38 vs open 734.21 / VWAP 730.87) | trades today 0/2
+2026-12-04 [19:34:07] 14:34 ET | in play: ORCL | market filter off (SPY 729.38 vs open 734.21 / VWAP 730.87) | trades today 0/2
+2026-12-04 [19:34:39] 14:34 ET | in play: ORCL | market filter off (SPY 729.38 vs open 734.21 / VWAP 730.87) | trades today 0/2
+2026-12-04 [19:35:11] 14:35 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:35:43] 14:35 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:36:15] 14:36 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:36:47] 14:36 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:37:19] 14:37 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:37:51] 14:37 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:38:23] 14:38 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:38:55] 14:38 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:39:27] 14:39 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:39:59] 14:39 ET | in play: ORCL | market filter off (SPY 729.61 vs open 734.21 / VWAP 730.86) | trades today 0/2
+2026-12-04 [19:40:31] 14:40 ET | in play: ORCL | market filter off (SPY 729.96 vs open 734.21 / VWAP 730.84) | trades today 0/2
+2026-12-04 [19:41:03] 14:41 ET | in play: ORCL | market filter off (SPY 729.96 vs open 734.21 / VWAP 730.84) | trades today 0/2
+2026-12-04 [19:41:35] 14:41 ET | in play: ORCL | market filter off (SPY 729.96 vs open 734.21 / VWAP 730.84) | trades today 0/2
+2026-12-04 [19:42:07] 14:42 ET | in play: ORCL | market filter off (SPY 729.96 vs open 734.21 / VWAP 730.84) | trades today 0/2
+2026-12-04 [19:42:39] 14:42 ET | in play: ORCL | market filter off (SPY 729.96 vs open 734.21 / VWAP 730.84) | trades today 0/2
+2026-12-04 [19:43:11] 14:43 ET | in play: ORCL | market filter off (SPY 729.96 vs open 734.21 / VWAP 730.84) | trades today 0/2
+2026-12-04 [19:43:43] 14:43 ET | in play: ORCL | market filter off (SPY 729.96 vs open 734.21 / VWAP 730.84) | trades today 0/2
+2026-12-04 [19:44:15] 14:44 ET | in play: ORCL | market filter off (SPY 729.96 vs open 734.21 / VWAP 730.84) | trades today 0/2
+2026-12-04 [19:44:47] 14:44 ET | in play: ORCL | market filter off (SPY 729.96 vs open 734.21 / VWAP 730.84) | trades today 0/2
+2026-12-04 [19:45:19] 14:45 ET | in play: ORCL | market filter off (SPY 729.39 vs open 734.21 / VWAP 730.83) | trades today 0/2
+2026-12-04 [19:45:51] 14:45 ET | in play: ORCL | market filter off (SPY 729.39 vs open 734.21 / VWAP 730.83) | trades today 0/2
+2026-12-04 [19:46:23] 14:46 ET | in play: ORCL | market filter off (SPY 729.39 vs open 734.21 / VWAP 730.83) | trades today 0/2
+2026-12-04 [19:46:55] 14:46 ET | in play: ORCL | market filter off (SPY 729.39 vs open 734.21 / VWAP 730.83) | trades today 0/2
+2026-12-04 [19:47:27] 14:47 ET | in play: ORCL | market filter off (SPY 729.39 vs open 734.21 / VWAP 730.83) | trades today 0/2
+2026-12-04 [19:47:59] 14:47 ET | in play: ORCL | market filter off (SPY 729.39 vs open 734.21 / VWAP 730.83) | trades today 0/2
+2026-12-04 [19:48:31] 14:48 ET | in play: ORCL | market filter off (SPY 729.39 vs open 734.21 / VWAP 730.83) | trades today 0/2
+2026-12-04 [19:49:04] 14:49 ET | in play: ORCL | market filter off (SPY 729.39 vs open 734.21 / VWAP 730.83) | trades today 0/2
+2026-12-04 [19:49:36] 14:49 ET | in play: ORCL | market filter off (SPY 729.39 vs open 734.21 / VWAP 730.83) | trades today 0/2
+2026-12-04 [19:50:08] 14:50 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:50:40] 14:50 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:51:12] 14:51 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:51:44] 14:51 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:52:16] 14:52 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:52:48] 14:52 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:53:20] 14:53 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:53:52] 14:53 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:54:24] 14:54 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:54:56] 14:54 ET | in play: ORCL | market filter off (SPY 729.17 vs open 734.21 / VWAP 730.80) | trades today 0/2
+2026-12-04 [19:55:28] 14:55 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.76) | trades today 0/2
+2026-12-04 [19:56:00] 14:55 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.76) | trades today 0/2
+2026-12-04 [19:56:32] 14:56 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.76) | trades today 0/2
+2026-12-04 [19:57:04] 14:57 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.76) | trades today 0/2
+2026-12-04 [19:57:36] 14:57 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.76) | trades today 0/2
+2026-12-04 [19:58:08] 14:58 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.76) | trades today 0/2
+2026-12-04 [19:58:40] 14:58 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.76) | trades today 0/2
+2026-12-04 [19:59:13] 14:59 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.76) | trades today 0/2
+2026-12-04 [19:59:45] 14:59 ET | in play: ORCL | market filter off (SPY 729.21 vs open 734.21 / VWAP 730.76) | trades today 0/2
+2026-12-04 [20:00:17] 15:00 ET | in play: ORCL | market filter off (SPY 728.54 vs open 734.21 / VWAP 730.71) | trades today 0/2
+2026-12-04 [20:00:49] 15:00 ET | in play: ORCL | market filter off (SPY 728.54 vs open 734.21 / VWAP 730.71) | trades today 0/2
+2026-12-04 [20:01:21] 15:01 ET | in play: ORCL | market filter off (SPY 728.54 vs open 734.21 / VWAP 730.71) | trades today 0/2
+2026-12-04 [20:01:53] 15:01 ET | in play: ORCL | market filter off (SPY 728.54 vs open 734.21 / VWAP 730.71) | trades today 0/2
+2026-12-04 [20:02:24] NEWS [ ] AAPL: Apple Reportedly Delays iPhone 18 Production Amid Rising Costs
+2026-12-04 [20:02:25] 15:02 ET | in play: ORCL | market filter off (SPY 728.54 vs open 734.21 / VWAP 730.71) | trades today 0/2
+2026-12-04 [20:02:57] 15:02 ET | in play: ORCL | market filter off (SPY 728.54 vs open 734.21 / VWAP 730.71) | trades today 0/2
+2026-12-04 [20:03:28] NEWS [+] ORCL: Oracle Credit Risk Reaches Record High
+2026-12-04 [20:03:28] NEWS [ ] WMT: Walmart of Mexico and Central America Reopens Stores in Nuevo León
+2026-12-04 [20:03:28] NEWS [ ] WMT: Walmart Initiates Buyback of Flipkart Employee Shares
+2026-12-04 [20:03:29] 15:03 ET | in play: ORCL | market filter off (SPY 728.54 vs open 734.21 / VWAP 730.71) | trades today 0/2
+2026-12-04 [20:04:01] 15:03 ET | in play: ORCL | market filter off (SPY 728.54 vs open 734.21 / VWAP 730.71) | trades today 0/2
+2026-12-04 [20:04:33] 15:04 ET | in play: ORCL | market filter off (SPY 728.54 vs open 734.21 / VWAP 730.71) | trades today 0/2
+2026-12-04 [20:05:05] 15:05 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:05:37] 15:05 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:06:10] 15:06 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:06:42] 15:06 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:07:14] 15:07 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:07:46] 15:07 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:08:18] 15:08 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:08:50] 15:08 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:09:22] 15:09 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:09:54] 15:09 ET | in play: ORCL | market filter off (SPY 727.51 vs open 734.21 / VWAP 730.62) | trades today 0/2
+2026-12-04 [20:10:27] 15:10 ET | in play: ORCL | market filter off (SPY 727.83 vs open 734.21 / VWAP 730.55) | trades today 0/2
+2026-12-04 [20:10:59] 15:10 ET | in play: ORCL | market filter off (SPY 727.83 vs open 734.21 / VWAP 730.55) | trades today 0/2
+2026-12-04 [20:11:31] 15:11 ET | in play: ORCL | market filter off (SPY 727.83 vs open 734.21 / VWAP 730.55) | trades today 0/2
+2026-12-04 [20:12:03] 15:12 ET | in play: ORCL | market filter off (SPY 727.83 vs open 734.21 / VWAP 730.55) | trades today 0/2
+2026-12-04 [20:12:35] 15:12 ET | in play: ORCL | market filter off (SPY 727.83 vs open 734.21 / VWAP 730.55) | trades today 0/2
+2026-12-04 [20:13:07] 15:13 ET | in play: ORCL | market filter off (SPY 727.83 vs open 734.21 / VWAP 730.55) | trades today 0/2
+2026-12-04 [20:13:39] 15:13 ET | in play: ORCL | market filter off (SPY 727.83 vs open 734.21 / VWAP 730.55) | trades today 0/2
+2026-12-04 [20:14:11] 15:14 ET | in play: ORCL | market filter off (SPY 727.83 vs open 734.21 / VWAP 730.55) | trades today 0/2
+2026-12-04 [20:14:43] 15:14 ET | in play: ORCL | market filter off (SPY 727.83 vs open 734.21 / VWAP 730.55) | trades today 0/2
+2026-12-04 [20:15:15] 15:15 ET | in play: ORCL | market filter off (SPY 727.38 vs open 734.21 / VWAP 730.49) | trades today 0/2
+2026-12-04 [20:15:47] 15:15 ET | in play: ORCL | market filter off (SPY 727.38 vs open 734.21 / VWAP 730.49) | trades today 0/2
+2026-12-04 [20:16:19] 15:16 ET | in play: ORCL | market filter off (SPY 727.38 vs open 734.21 / VWAP 730.49) | trades today 0/2
+2026-12-04 [20:16:51] 15:16 ET | in play: ORCL | market filter off (SPY 727.38 vs open 734.21 / VWAP 730.49) | trades today 0/2
+2026-12-04 [20:17:24] 15:17 ET | in play: ORCL | market filter off (SPY 727.38 vs open 734.21 / VWAP 730.49) | trades today 0/2
+2026-12-04 [20:17:56] 15:17 ET | in play: ORCL | market filter off (SPY 727.38 vs open 734.21 / VWAP 730.49) | trades today 0/2
+2026-12-04 [20:18:28] 15:18 ET | in play: ORCL | market filter off (SPY 727.38 vs open 734.21 / VWAP 730.49) | trades today 0/2
+2026-12-04 [20:19:00] 15:18 ET | in play: ORCL | market filter off (SPY 727.38 vs open 734.21 / VWAP 730.49) | trades today 0/2
+2026-12-04 [20:19:32] 15:19 ET | in play: ORCL | market filter off (SPY 727.38 vs open 734.21 / VWAP 730.49) | trades today 0/2
+2026-12-04 [20:20:04] 15:20 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:20:36] 15:20 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:21:08] 15:21 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:21:40] 15:21 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:22:12] 15:22 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:22:45] 15:22 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:23:17] 15:23 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:23:49] 15:23 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:24:21] 15:24 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:24:53] 15:24 ET | in play: ORCL | market filter off (SPY 727.64 vs open 734.21 / VWAP 730.44) | trades today 0/2
+2026-12-04 [20:25:25] 15:25 ET | in play: ORCL | market filter off (SPY 726.15 vs open 734.21 / VWAP 730.27) | trades today 0/2
+2026-12-04 [20:25:57] 15:25 ET | in play: ORCL | market filter off (SPY 726.15 vs open 734.21 / VWAP 730.27) | trades today 0/2
+2026-12-04 [20:26:29] 15:26 ET | in play: ORCL | market filter off (SPY 726.15 vs open 734.21 / VWAP 730.27) | trades today 0/2
+2026-12-04 [20:27:01] 15:26 ET | in play: ORCL | market filter off (SPY 726.15 vs open 734.21 / VWAP 730.27) | trades today 0/2
+2026-12-04 [20:27:33] 15:27 ET | in play: ORCL | market filter off (SPY 726.15 vs open 734.21 / VWAP 730.27) | trades today 0/2
+2026-12-04 [20:28:05] 15:28 ET | in play: ORCL | market filter off (SPY 726.15 vs open 734.21 / VWAP 730.27) | trades today 0/2
+2026-12-04 [20:28:37] 15:28 ET | in play: ORCL | market filter off (SPY 726.15 vs open 734.21 / VWAP 730.27) | trades today 0/2
+2026-12-04 [20:29:09] 15:29 ET | in play: ORCL | market filter off (SPY 726.15 vs open 734.21 / VWAP 730.27) | trades today 0/2
+2026-12-04 [20:29:42] 15:29 ET | in play: ORCL | market filter off (SPY 726.15 vs open 734.21 / VWAP 730.27) | trades today 0/2
+2026-12-04 [20:30:14] 15:30 ET | in play: ORCL | market filter off (SPY 726.36 vs open 734.21 / VWAP 730.08) | trades today 0/2
+2026-12-04 [20:30:46] 15:30 ET | in play: ORCL | market filter off (SPY 726.36 vs open 734.21 / VWAP 730.08) | trades today 0/2
+2026-12-04 [20:31:18] 15:31 ET | in play: ORCL | market filter off (SPY 726.36 vs open 734.21 / VWAP 730.08) | trades today 0/2
+2026-12-04 [20:31:50] 15:31 ET | in play: ORCL | market filter off (SPY 726.36 vs open 734.21 / VWAP 730.08) | trades today 0/2
+2026-12-04 [20:32:22] 15:32 ET | in play: ORCL | market filter off (SPY 726.36 vs open 734.21 / VWAP 730.08) | trades today 0/2
+2026-12-04 [20:32:54] 15:32 ET | in play: ORCL | market filter off (SPY 726.36 vs open 734.21 / VWAP 730.08) | trades today 0/2
+2026-12-04 [20:33:26] 15:33 ET | in play: ORCL | market filter off (SPY 726.36 vs open 734.21 / VWAP 730.08) | trades today 0/2
+2026-12-04 [20:33:58] 15:33 ET | in play: ORCL | market filter off (SPY 726.36 vs open 734.21 / VWAP 730.08) | trades today 0/2
+2026-12-04 [20:34:30] 15:34 ET | in play: ORCL | market filter off (SPY 726.36 vs open 734.21 / VWAP 730.08) | trades today 0/2
+2026-12-04 [20:35:02] 15:35 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:35:34] 15:35 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:36:06] 15:36 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:36:38] 15:36 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:37:11] 15:37 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:37:43] 15:37 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:38:15] 15:38 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:38:47] 15:38 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:39:24] 15:39 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:39:56] 15:39 ET | in play: ORCL | market filter off (SPY 727.26 vs open 734.21 / VWAP 729.99) | trades today 0/2
+2026-12-04 [20:40:28] 15:40 ET | in play: ORCL | market filter off (SPY 727.95 vs open 734.21 / VWAP 729.93) | trades today 0/2
+2026-12-04 [20:41:00] 15:40 ET | in play: ORCL | market filter off (SPY 727.95 vs open 734.21 / VWAP 729.93) | trades today 0/2
+2026-12-04 [20:41:32] 15:41 ET | in play: ORCL | market filter off (SPY 727.95 vs open 734.21 / VWAP 729.93) | trades today 0/2
+2026-12-04 [20:42:04] 15:42 ET | in play: ORCL | market filter off (SPY 727.95 vs open 734.21 / VWAP 729.93) | trades today 0/2
+2026-12-04 [20:42:37] 15:42 ET | in play: ORCL | market filter off (SPY 727.95 vs open 734.21 / VWAP 729.93) | trades today 0/2
+2026-12-04 [20:43:09] 15:43 ET | in play: ORCL | market filter off (SPY 727.95 vs open 734.21 / VWAP 729.93) | trades today 0/2
+2026-12-04 [20:43:41] 15:43 ET | in play: ORCL | market filter off (SPY 727.95 vs open 734.21 / VWAP 729.93) | trades today 0/2
+2026-12-04 [20:44:13] 15:44 ET | in play: ORCL | market filter off (SPY 727.95 vs open 734.21 / VWAP 729.93) | trades today 0/2
+2026-12-04 [20:44:45] 15:44 ET | in play: ORCL | market filter off (SPY 727.95 vs open 734.21 / VWAP 729.93) | trades today 0/2
+2026-12-04 [20:45:18] 15:45 ET | in play: ORCL | market filter off (SPY 727.85 vs open 734.21 / VWAP 729.86) | trades today 0/2
+2026-12-04 [20:45:50] 15:45 ET | in play: ORCL | market filter off (SPY 727.85 vs open 734.21 / VWAP 729.86) | trades today 0/2
+2026-12-04 [20:46:22] 15:46 ET | in play: ORCL | market filter off (SPY 727.85 vs open 734.21 / VWAP 729.86) | trades today 0/2
+2026-12-04 [20:46:54] 15:46 ET | in play: ORCL | market filter off (SPY 727.85 vs open 734.21 / VWAP 729.86) | trades today 0/2
+2026-12-04 [20:47:26] 15:47 ET | in play: ORCL | market filter off (SPY 727.85 vs open 734.21 / VWAP 729.86) | trades today 0/2
+2026-12-04 [20:47:59] 15:47 ET | in play: ORCL | market filter off (SPY 727.85 vs open 734.21 / VWAP 729.86) | trades today 0/2
+2026-12-04 [20:48:31] 15:48 ET | in play: ORCL | market filter off (SPY 727.85 vs open 734.21 / VWAP 729.86) | trades today 0/2
+2026-12-04 [20:49:03] 15:49 ET | in play: ORCL | market filter off (SPY 727.85 vs open 734.21 / VWAP 729.86) | trades today 0/2
+2026-12-04 [20:49:35] 15:49 ET | in play: ORCL | market filter off (SPY 727.85 vs open 734.21 / VWAP 729.86) | trades today 0/2
+2026-12-04 [21:00:24] Market closed. Next open: 2026-12-07 09:30 ET
+2026-12-04 [21:00:24] No more trading today. Shutting down until the next scheduled start.
