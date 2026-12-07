@@ -7725,3 +7725,405 @@ TimeoutError: The read operation timed out
 2026-12-07 [17:41:49] 12:41 ET | in play: TSLA, SHOP | market filter off (SPY 719.81 vs open 724.75 / VWAP 722.39) | trades today 0/2
 2026-12-07 [17:42:19] Reached the 340-minute run limit.
 2026-12-07 [17:42:21] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
+2026-12-07 [17:42:30] Connected (strategy v2: stocks in play). Paper equity 100,186.08 | bot budget 10,000 | $50 risk per trade
+2026-12-07 [17:42:31] NEWS [+] UBER: Uber and Leap Form Partnership for On-Demand Retail Delivery
+2026-12-07 [17:42:31] NEWS [ ] ORCL: Oracle Announces Date for Second Quarter Fiscal Year 2027 Earnings Release
+2026-12-07 [17:42:31] NEWS [+] CRM: Salesforce Insider David Kirk Purchases Shares
+2026-12-07 [17:42:31] NEWS [ ] ORCL: Oracle Fusion Cloud ERP Named a Champion in 2026 Emotional Footprint Report
+2026-12-07 [17:42:31] NEWS [+] AMZN: Space42 and Amazon Leo Announce Partnership for Broadband Services in the UAE
+2026-12-07 [17:42:31] NEWS [ ] AMZN: Amazon Participates in Blue Origin's $10 Billion Series A Funding Round
+2026-12-07 [17:42:31] NEWS [ ] COIN: The Smarter Web Company Repays Coinbase Credit Facility
+2026-12-07 [17:42:31] NEWS [+] CRM: Phillip Securities Upgrades Salesforce to Buy
+2026-12-07 [17:42:31] NEWS [ ] INTC: Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions
+2026-12-07 [17:42:31] NEWS [ ] AMZN: AWS Announces New AI Infrastructure and Agent Governance Tools at re:Invent 2026
+2026-12-07 [17:42:31] NEWS [ ] NVDA: NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony
+2026-12-07 [17:42:31] NEWS [ ] TSLA: Jefferies Adjusts Price Target on Tesla to $435 From $375
+2026-12-07 [17:42:31] NEWS [ ] META: Meta to Launch Anti-Grooming Measures on Facebook and Instagram in the UK
+2026-12-07 [17:42:31] NEWS [ ] AAPL: Apple Explores Potential App Store for AI Agents
+2026-12-07 [17:42:31] NEWS [ ] MU: Bernstein Downgrades Micron Technology to Market-Perform
+2026-12-07 [17:42:31] NEWS [ ] MSFT: Microsoft Addresses December 2026 Exchange Server Vulnerability
+2026-12-07 [17:42:31] NEWS [-] COIN: Prosecutors Charge Bronx Man in $6M Coinbase Impersonation Scheme
+2026-12-07 [17:42:31] NEWS [ ] AMZN: Bank of America Reaffirms Buy Rating on Amazon
+2026-12-07 [17:42:31] NEWS [ ] PLTR: Palantir Enters SIPRI Top 100 Arms Manufacturers Ranking
+2026-12-07 [17:42:31] NEWS [ ] TSLA: Tesla Expands Robotaxi Service Area in Austin
+2026-12-07 [17:42:31] NEWS [ ] JPM: J.P. Morgan Asset Management Releases 2027 Alternative Investments Outlook
+2026-12-07 [17:42:31] NEWS [ ] DIS: MoffettNathanson Raises Price Target on The Walt Disney Company
+2026-12-07 [17:42:31] NEWS [ ] JPM: JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses
+2026-12-07 [17:42:31] NEWS [ ] F: Ford Confirms Plug-in Hybrid Ranger Flex for Brazilian Market
+2026-12-07 [17:42:31] NEWS [ ] BA: Deutsche Bank Adjusts Boeing Price Target to $153
+2026-12-07 [17:42:31] NEWS [ ] SNAP: Snap Inc. Showcases Spectacles Technology at UnitedXR Europe
+2026-12-07 [17:42:31] NEWS [ ] JPM: JPMorgan Chase Discloses Increased Voting Rights in Evotec SE
+2026-12-07 [17:42:31] NEWS [ ] JPM: JPMorgan Chase Withdraws Major Holdings Notification for Bodycote Plc
+2026-12-07 [17:42:31] NEWS [ ] JPM: JPMorgan Chase Strategic Investment Group Participates in Blue Origin Funding Round
+2026-12-07 [17:42:31] NEWS [ ] JPM: JPMorgan Chase CEO Jamie Dimon Criticizes Rising Costs of AI-Driven Cybersecurity
+2026-12-07 [17:42:39] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-07 [17:42:40] Scanner: today's stocks in play: TSLA 5.8x, SHOP 3.3x
+2026-12-07 [17:42:40] 12:42 ET | in play: TSLA, SHOP | market filter off (SPY 719.81 vs open 724.75 / VWAP 722.39) | trades today 0/2
+2026-12-07 [17:43:11] 12:43 ET | in play: TSLA, SHOP | market filter off (SPY 719.81 vs open 724.75 / VWAP 722.39) | trades today 0/2
+2026-12-07 [17:43:43] 12:43 ET | in play: TSLA, SHOP | market filter off (SPY 719.81 vs open 724.75 / VWAP 722.39) | trades today 0/2
+2026-12-07 [17:44:14] 12:44 ET | in play: TSLA, SHOP | market filter off (SPY 719.81 vs open 724.75 / VWAP 722.39) | trades today 0/2
+2026-12-07 [17:44:46] 12:44 ET | in play: TSLA, SHOP | market filter off (SPY 719.81 vs open 724.75 / VWAP 722.39) | trades today 0/2
+2026-12-07 [17:45:17] 12:45 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:45:49] 12:45 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:46:20] 12:46 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:46:52] 12:46 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:47:23] 12:47 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:47:54] 12:47 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:48:26] 12:48 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:48:57] 12:48 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:49:29] 12:49 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:50:00] 12:49 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 722.35) | trades today 0/2
+2026-12-07 [17:50:32] 12:50 ET | in play: TSLA, SHOP | market filter off (SPY 719.49 vs open 724.75 / VWAP 722.30) | trades today 0/2
+2026-12-07 [17:51:03] 12:51 ET | in play: TSLA, SHOP | market filter off (SPY 719.49 vs open 724.75 / VWAP 722.30) | trades today 0/2
+2026-12-07 [17:51:35] 12:51 ET | in play: TSLA, SHOP | market filter off (SPY 719.49 vs open 724.75 / VWAP 722.30) | trades today 0/2
+2026-12-07 [17:52:06] 12:52 ET | in play: TSLA, SHOP | market filter off (SPY 719.49 vs open 724.75 / VWAP 722.30) | trades today 0/2
+2026-12-07 [17:52:38] 12:52 ET | in play: TSLA, SHOP | market filter off (SPY 719.49 vs open 724.75 / VWAP 722.30) | trades today 0/2
+2026-12-07 [17:53:09] 12:53 ET | in play: TSLA, SHOP | market filter off (SPY 719.49 vs open 724.75 / VWAP 722.30) | trades today 0/2
+2026-12-07 [17:53:40] 12:53 ET | in play: TSLA, SHOP | market filter off (SPY 719.49 vs open 724.75 / VWAP 722.30) | trades today 0/2
+2026-12-07 [17:54:12] 12:54 ET | in play: TSLA, SHOP | market filter off (SPY 719.49 vs open 724.75 / VWAP 722.30) | trades today 0/2
+2026-12-07 [17:54:43] 12:54 ET | in play: TSLA, SHOP | market filter off (SPY 719.49 vs open 724.75 / VWAP 722.30) | trades today 0/2
+2026-12-07 [17:55:14] 12:55 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [17:55:46] 12:55 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [17:56:17] 12:56 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [17:56:49] 12:56 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [17:57:20] 12:57 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [17:57:51] 12:57 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [17:58:23] 12:58 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [17:58:54] 12:58 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [17:59:26] 12:59 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [17:59:57] 12:59 ET | in play: TSLA, SHOP | market filter off (SPY 719.12 vs open 724.75 / VWAP 722.27) | trades today 0/2
+2026-12-07 [18:00:29] 13:00 ET | in play: TSLA, SHOP | market filter off (SPY 719.18 vs open 724.75 / VWAP 722.24) | trades today 0/2
+2026-12-07 [18:01:00] 13:00 ET | in play: TSLA, SHOP | market filter off (SPY 719.18 vs open 724.75 / VWAP 722.24) | trades today 0/2
+2026-12-07 [18:01:31] 13:01 ET | in play: TSLA, SHOP | market filter off (SPY 719.18 vs open 724.75 / VWAP 722.24) | trades today 0/2
+2026-12-07 [18:02:03] 13:02 ET | in play: TSLA, SHOP | market filter off (SPY 719.18 vs open 724.75 / VWAP 722.24) | trades today 0/2
+2026-12-07 [18:02:34] 13:02 ET | in play: TSLA, SHOP | market filter off (SPY 719.18 vs open 724.75 / VWAP 722.24) | trades today 0/2
+2026-12-07 [18:03:06] 13:03 ET | in play: TSLA, SHOP | market filter off (SPY 719.18 vs open 724.75 / VWAP 722.24) | trades today 0/2
+2026-12-07 [18:03:37] 13:03 ET | in play: TSLA, SHOP | market filter off (SPY 719.18 vs open 724.75 / VWAP 722.24) | trades today 0/2
+2026-12-07 [18:04:09] 13:04 ET | in play: TSLA, SHOP | market filter off (SPY 719.18 vs open 724.75 / VWAP 722.24) | trades today 0/2
+2026-12-07 [18:04:40] 13:04 ET | in play: TSLA, SHOP | market filter off (SPY 719.18 vs open 724.75 / VWAP 722.24) | trades today 0/2
+2026-12-07 [18:05:12] 13:05 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:05:43] 13:05 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:06:15] 13:06 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:06:46] 13:06 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:07:17] 13:07 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:07:49] 13:07 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:08:20] 13:08 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:08:51] 13:08 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:09:23] 13:09 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:09:54] 13:09 ET | in play: TSLA, SHOP | market filter off (SPY 719.58 vs open 724.75 / VWAP 722.22) | trades today 0/2
+2026-12-07 [18:10:26] 13:10 ET | in play: TSLA, SHOP | market filter off (SPY 720.01 vs open 724.75 / VWAP 722.18) | trades today 0/2
+2026-12-07 [18:10:57] 13:10 ET | in play: TSLA, SHOP | market filter off (SPY 720.01 vs open 724.75 / VWAP 722.18) | trades today 0/2
+2026-12-07 [18:11:29] 13:11 ET | in play: TSLA, SHOP | market filter off (SPY 720.01 vs open 724.75 / VWAP 722.18) | trades today 0/2
+2026-12-07 [18:12:00] 13:11 ET | in play: TSLA, SHOP | market filter off (SPY 720.01 vs open 724.75 / VWAP 722.18) | trades today 0/2
+2026-12-07 [18:12:32] 13:12 ET | in play: TSLA, SHOP | market filter off (SPY 720.01 vs open 724.75 / VWAP 722.18) | trades today 0/2
+2026-12-07 [18:13:03] 13:13 ET | in play: TSLA, SHOP | market filter off (SPY 720.01 vs open 724.75 / VWAP 722.18) | trades today 0/2
+2026-12-07 [18:13:35] 13:13 ET | in play: TSLA, SHOP | market filter off (SPY 720.01 vs open 724.75 / VWAP 722.18) | trades today 0/2
+2026-12-07 [18:14:07] 13:14 ET | in play: TSLA, SHOP | market filter off (SPY 720.01 vs open 724.75 / VWAP 722.18) | trades today 0/2
+2026-12-07 [18:14:38] 13:14 ET | in play: TSLA, SHOP | market filter off (SPY 720.01 vs open 724.75 / VWAP 722.18) | trades today 0/2
+2026-12-07 [18:15:09] 13:15 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:15:41] 13:15 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:16:12] 13:16 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:16:44] 13:16 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:17:15] 13:17 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:17:47] 13:17 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:18:18] 13:18 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:18:49] 13:18 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:19:21] 13:19 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:19:52] 13:19 ET | in play: TSLA, SHOP | market filter off (SPY 720.96 vs open 724.75 / VWAP 722.15) | trades today 0/2
+2026-12-07 [18:20:24] 13:20 ET | in play: TSLA, SHOP | market filter off (SPY 720.78 vs open 724.75 / VWAP 722.13) | trades today 0/2
+2026-12-07 [18:20:55] 13:20 ET | in play: TSLA, SHOP | market filter off (SPY 720.78 vs open 724.75 / VWAP 722.13) | trades today 0/2
+2026-12-07 [18:21:26] 13:21 ET | in play: TSLA, SHOP | market filter off (SPY 720.78 vs open 724.75 / VWAP 722.13) | trades today 0/2
+2026-12-07 [18:21:58] 13:21 ET | in play: TSLA, SHOP | market filter off (SPY 720.78 vs open 724.75 / VWAP 722.13) | trades today 0/2
+2026-12-07 [18:22:29] 13:22 ET | in play: TSLA, SHOP | market filter off (SPY 720.78 vs open 724.75 / VWAP 722.13) | trades today 0/2
+2026-12-07 [18:23:01] 13:22 ET | in play: TSLA, SHOP | market filter off (SPY 720.78 vs open 724.75 / VWAP 722.13) | trades today 0/2
+2026-12-07 [18:23:32] 13:23 ET | in play: TSLA, SHOP | market filter off (SPY 720.78 vs open 724.75 / VWAP 722.13) | trades today 0/2
+2026-12-07 [18:24:03] 13:24 ET | in play: TSLA, SHOP | market filter off (SPY 720.78 vs open 724.75 / VWAP 722.13) | trades today 0/2
+2026-12-07 [18:24:35] 13:24 ET | in play: TSLA, SHOP | market filter off (SPY 720.78 vs open 724.75 / VWAP 722.13) | trades today 0/2
+2026-12-07 [18:25:06] 13:25 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:25:38] 13:25 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:26:09] 13:26 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:26:40] 13:26 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:27:12] 13:27 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:27:43] 13:27 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:28:15] 13:28 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:28:46] 13:28 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:29:17] 13:29 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:29:49] 13:29 ET | in play: TSLA, SHOP | market filter off (SPY 721.12 vs open 724.75 / VWAP 722.11) | trades today 0/2
+2026-12-07 [18:30:20] 13:30 ET | in play: TSLA, SHOP | market filter off (SPY 720.73 vs open 724.75 / VWAP 722.09) | trades today 0/2
+2026-12-07 [18:30:52] 13:30 ET | in play: TSLA, SHOP | market filter off (SPY 720.73 vs open 724.75 / VWAP 722.09) | trades today 0/2
+2026-12-07 [18:31:23] 13:31 ET | in play: TSLA, SHOP | market filter off (SPY 720.73 vs open 724.75 / VWAP 722.09) | trades today 0/2
+2026-12-07 [18:31:54] 13:31 ET | in play: TSLA, SHOP | market filter off (SPY 720.73 vs open 724.75 / VWAP 722.09) | trades today 0/2
+2026-12-07 [18:32:26] 13:32 ET | in play: TSLA, SHOP | market filter off (SPY 720.73 vs open 724.75 / VWAP 722.09) | trades today 0/2
+2026-12-07 [18:32:57] 13:32 ET | in play: TSLA, SHOP | market filter off (SPY 720.73 vs open 724.75 / VWAP 722.09) | trades today 0/2
+2026-12-07 [18:33:29] 13:33 ET | in play: TSLA, SHOP | market filter off (SPY 720.73 vs open 724.75 / VWAP 722.09) | trades today 0/2
+2026-12-07 [18:34:00] 13:33 ET | in play: TSLA, SHOP | market filter off (SPY 720.73 vs open 724.75 / VWAP 722.09) | trades today 0/2
+2026-12-07 [18:34:31] 13:34 ET | in play: TSLA, SHOP | market filter off (SPY 720.73 vs open 724.75 / VWAP 722.09) | trades today 0/2
+2026-12-07 [18:35:03] 13:35 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:35:34] 13:35 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:36:06] 13:36 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:36:37] 13:36 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:37:09] 13:37 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:37:40] 13:37 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:38:11] 13:38 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:38:43] 13:38 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:39:14] 13:39 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:39:46] 13:39 ET | in play: TSLA, SHOP | market filter off (SPY 721.40 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:40:17] 13:40 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:40:48] 13:40 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:41:20] 13:41 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:41:51] 13:41 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:42:23] 13:42 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:42:54] 13:42 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:43:26] 13:43 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:43:57] 13:43 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:44:29] 13:44 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:45:00] 13:44 ET | in play: TSLA, SHOP | market filter off (SPY 721.47 vs open 724.75 / VWAP 722.08) | trades today 0/2
+2026-12-07 [18:45:32] 13:45 ET | in play: TSLA, SHOP | market filter off (SPY 721.18 vs open 724.75 / VWAP 722.07) | trades today 0/2
+2026-12-07 [18:46:03] 13:46 ET | in play: TSLA, SHOP | market filter off (SPY 721.18 vs open 724.75 / VWAP 722.07) | trades today 0/2
+2026-12-07 [18:46:34] 13:46 ET | in play: TSLA, SHOP | market filter off (SPY 721.18 vs open 724.75 / VWAP 722.07) | trades today 0/2
+2026-12-07 [18:47:06] 13:47 ET | in play: TSLA, SHOP | market filter off (SPY 721.18 vs open 724.75 / VWAP 722.07) | trades today 0/2
+2026-12-07 [18:47:37] 13:47 ET | in play: TSLA, SHOP | market filter off (SPY 721.18 vs open 724.75 / VWAP 722.07) | trades today 0/2
+2026-12-07 [18:48:09] 13:48 ET | in play: TSLA, SHOP | market filter off (SPY 721.18 vs open 724.75 / VWAP 722.07) | trades today 0/2
+2026-12-07 [18:48:40] 13:48 ET | in play: TSLA, SHOP | market filter off (SPY 721.18 vs open 724.75 / VWAP 722.07) | trades today 0/2
+2026-12-07 [18:49:12] 13:49 ET | in play: TSLA, SHOP | market filter off (SPY 721.18 vs open 724.75 / VWAP 722.07) | trades today 0/2
+2026-12-07 [18:49:43] 13:49 ET | in play: TSLA, SHOP | market filter off (SPY 721.18 vs open 724.75 / VWAP 722.07) | trades today 0/2
+2026-12-07 [18:50:14] 13:50 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:50:46] 13:50 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:51:18] 13:51 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:51:49] 13:51 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:52:21] 13:52 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:52:52] 13:52 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:53:23] 13:53 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:53:55] 13:53 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:54:26] 13:54 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:54:58] 13:54 ET | in play: TSLA, SHOP | market filter off (SPY 720.63 vs open 724.75 / VWAP 722.05) | trades today 0/2
+2026-12-07 [18:55:29] 13:55 ET | in play: TSLA, SHOP | market filter off (SPY 720.27 vs open 724.75 / VWAP 722.01) | trades today 0/2
+2026-12-07 [18:56:01] 13:55 ET | in play: TSLA, SHOP | market filter off (SPY 720.27 vs open 724.75 / VWAP 722.01) | trades today 0/2
+2026-12-07 [18:56:32] 13:56 ET | in play: TSLA, SHOP | market filter off (SPY 720.27 vs open 724.75 / VWAP 722.01) | trades today 0/2
+2026-12-07 [18:57:04] 13:57 ET | in play: TSLA, SHOP | market filter off (SPY 720.27 vs open 724.75 / VWAP 722.01) | trades today 0/2
+2026-12-07 [18:57:35] 13:57 ET | in play: TSLA, SHOP | market filter off (SPY 720.27 vs open 724.75 / VWAP 722.01) | trades today 0/2
+2026-12-07 [18:58:06] 13:58 ET | in play: TSLA, SHOP | market filter off (SPY 720.27 vs open 724.75 / VWAP 722.01) | trades today 0/2
+2026-12-07 [18:58:38] 13:58 ET | in play: TSLA, SHOP | market filter off (SPY 720.27 vs open 724.75 / VWAP 722.01) | trades today 0/2
+2026-12-07 [18:59:09] 13:59 ET | in play: TSLA, SHOP | market filter off (SPY 720.27 vs open 724.75 / VWAP 722.01) | trades today 0/2
+2026-12-07 [18:59:41] 13:59 ET | in play: TSLA, SHOP | market filter off (SPY 720.27 vs open 724.75 / VWAP 722.01) | trades today 0/2
+2026-12-07 [19:00:12] 14:00 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:00:44] 14:00 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:01:15] 14:01 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:01:46] 14:01 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:02:17] NEWS [ ] PLTR: NinjaTrader Launches Single Stock Perpetual Futures Including Palantir
+2026-12-07 [19:02:17] NEWS [ ] META: Trivago Partners with Meta to Integrate Hotel Price Comparisons into Muse AI
+2026-12-07 [19:02:17] NEWS [ ] META: Meta Contributes Velox to the Linux Foundation to Launch Velox Foundation
+2026-12-07 [19:02:17] NEWS [ ] MSFT: Microsoft Graph API Found Unprepared for Post-Quantum Cryptography
+2026-12-07 [19:02:17] NEWS [+] GM: Team Velocity Approved for General Motors' Dealer Website Choice Program
+2026-12-07 [19:02:17] NEWS [ ] GM: General Motors Impacted by Cyberattack on Battery Supplier LG Energy Solution
+2026-12-07 [19:02:17] NEWS [+] NKE: Nike and Qatar Olympic Committee Announce Long-Term Partnership
+2026-12-07 [19:02:18] 14:02 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:02:49] 14:02 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:03:20] NEWS [ ] AVGO: StoneX Lowers Broadcom Price Target to $425
+2026-12-07 [19:03:20] NEWS [ ] F: BlueOval SK Battery Park Receives National Design-Build Recognition
+2026-12-07 [19:03:20] NEWS [ ] JPM: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations
+2026-12-07 [19:03:21] 14:03 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:03:52] 14:03 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:04:24] 14:04 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:04:55] 14:04 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.98) | trades today 0/2
+2026-12-07 [19:05:27] 14:05 ET | in play: TSLA, SHOP | market filter off (SPY 720.26 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:05:59] 14:05 ET | in play: TSLA, SHOP | market filter off (SPY 720.26 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:06:30] 14:06 ET | in play: TSLA, SHOP | market filter off (SPY 720.26 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:07:02] 14:07 ET | in play: TSLA, SHOP | market filter off (SPY 720.26 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:07:34] 14:07 ET | in play: TSLA, SHOP | market filter off (SPY 720.26 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:08:05] 14:08 ET | in play: TSLA, SHOP | market filter off (SPY 720.26 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:08:37] 14:08 ET | in play: TSLA, SHOP | market filter off (SPY 720.26 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:09:08] 14:09 ET | in play: TSLA, SHOP | market filter off (SPY 720.26 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:09:40] 14:09 ET | in play: TSLA, SHOP | market filter off (SPY 720.26 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:10:11] 14:10 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:10:43] 14:10 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:11:15] 14:11 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:11:46] 14:11 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:12:18] 14:12 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:12:50] 14:12 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:13:21] 14:13 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:13:53] 14:13 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:14:25] 14:14 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:14:56] 14:14 ET | in play: TSLA, SHOP | market filter off (SPY 720.76 vs open 724.75 / VWAP 721.96) | trades today 0/2
+2026-12-07 [19:15:28] 14:15 ET | in play: TSLA, SHOP | market filter off (SPY 720.40 vs open 724.75 / VWAP 721.94) | trades today 0/2
+2026-12-07 [19:16:00] 14:15 ET | in play: TSLA, SHOP | market filter off (SPY 720.40 vs open 724.75 / VWAP 721.94) | trades today 0/2
+2026-12-07 [19:16:32] 14:16 ET | in play: TSLA, SHOP | market filter off (SPY 720.40 vs open 724.75 / VWAP 721.94) | trades today 0/2
+2026-12-07 [19:17:03] 14:17 ET | in play: TSLA, SHOP | market filter off (SPY 720.40 vs open 724.75 / VWAP 721.94) | trades today 0/2
+2026-12-07 [19:17:35] 14:17 ET | in play: TSLA, SHOP | market filter off (SPY 720.40 vs open 724.75 / VWAP 721.94) | trades today 0/2
+2026-12-07 [19:18:06] 14:18 ET | in play: TSLA, SHOP | market filter off (SPY 720.40 vs open 724.75 / VWAP 721.94) | trades today 0/2
+2026-12-07 [19:18:38] 14:18 ET | in play: TSLA, SHOP | market filter off (SPY 720.40 vs open 724.75 / VWAP 721.94) | trades today 0/2
+2026-12-07 [19:19:10] 14:19 ET | in play: TSLA, SHOP | market filter off (SPY 720.40 vs open 724.75 / VWAP 721.94) | trades today 0/2
+2026-12-07 [19:19:41] 14:19 ET | in play: TSLA, SHOP | market filter off (SPY 720.40 vs open 724.75 / VWAP 721.94) | trades today 0/2
+2026-12-07 [19:20:13] 14:20 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:20:44] 14:20 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:21:16] 14:21 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:21:48] 14:21 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:22:19] 14:22 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:22:51] 14:22 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:23:23] 14:23 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:23:54] 14:23 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:24:26] 14:24 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:24:58] 14:24 ET | in play: TSLA, SHOP | market filter off (SPY 720.53 vs open 724.75 / VWAP 721.93) | trades today 0/2
+2026-12-07 [19:25:29] 14:25 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 721.92) | trades today 0/2
+2026-12-07 [19:26:01] 14:26 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 721.92) | trades today 0/2
+2026-12-07 [19:26:33] 14:26 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 721.92) | trades today 0/2
+2026-12-07 [19:27:04] 14:27 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 721.92) | trades today 0/2
+2026-12-07 [19:27:36] 14:27 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 721.92) | trades today 0/2
+2026-12-07 [19:28:08] 14:28 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 721.92) | trades today 0/2
+2026-12-07 [19:28:40] 14:28 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 721.92) | trades today 0/2
+2026-12-07 [19:29:11] 14:29 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 721.92) | trades today 0/2
+2026-12-07 [19:29:43] 14:29 ET | in play: TSLA, SHOP | market filter off (SPY 719.91 vs open 724.75 / VWAP 721.92) | trades today 0/2
+2026-12-07 [19:30:15] 14:30 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:30:46] 14:30 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:31:18] 14:31 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:31:50] 14:31 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:32:21] 14:32 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:32:53] 14:32 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:33:25] 14:33 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:33:57] 14:33 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:34:28] 14:34 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:35:00] 14:34 ET | in play: TSLA, SHOP | market filter off (SPY 719.60 vs open 724.75 / VWAP 721.90) | trades today 0/2
+2026-12-07 [19:35:32] 14:35 ET | in play: TSLA, SHOP | market filter off (SPY 719.45 vs open 724.75 / VWAP 721.87) | trades today 0/2
+2026-12-07 [19:36:03] 14:36 ET | in play: TSLA, SHOP | market filter off (SPY 719.45 vs open 724.75 / VWAP 721.87) | trades today 0/2
+2026-12-07 [19:36:35] 14:36 ET | in play: TSLA, SHOP | market filter off (SPY 719.45 vs open 724.75 / VWAP 721.87) | trades today 0/2
+2026-12-07 [19:37:07] 14:37 ET | in play: TSLA, SHOP | market filter off (SPY 719.45 vs open 724.75 / VWAP 721.87) | trades today 0/2
+2026-12-07 [19:37:39] 14:37 ET | in play: TSLA, SHOP | market filter off (SPY 719.45 vs open 724.75 / VWAP 721.87) | trades today 0/2
+2026-12-07 [19:38:10] 14:38 ET | in play: TSLA, SHOP | market filter off (SPY 719.45 vs open 724.75 / VWAP 721.87) | trades today 0/2
+2026-12-07 [19:38:42] 14:38 ET | in play: TSLA, SHOP | market filter off (SPY 719.45 vs open 724.75 / VWAP 721.87) | trades today 0/2
+2026-12-07 [19:39:14] 14:39 ET | in play: TSLA, SHOP | market filter off (SPY 719.45 vs open 724.75 / VWAP 721.87) | trades today 0/2
+2026-12-07 [19:39:45] 14:39 ET | in play: TSLA, SHOP | market filter off (SPY 719.45 vs open 724.75 / VWAP 721.87) | trades today 0/2
+2026-12-07 [19:40:17] 14:40 ET | in play: TSLA, SHOP | market filter off (SPY 719.26 vs open 724.75 / VWAP 721.85) | trades today 0/2
+2026-12-07 [19:40:49] 14:40 ET | in play: TSLA, SHOP | market filter off (SPY 719.26 vs open 724.75 / VWAP 721.85) | trades today 0/2
+2026-12-07 [19:41:21] 14:41 ET | in play: TSLA, SHOP | market filter off (SPY 719.26 vs open 724.75 / VWAP 721.85) | trades today 0/2
+2026-12-07 [19:41:52] 14:41 ET | in play: TSLA, SHOP | market filter off (SPY 719.26 vs open 724.75 / VWAP 721.85) | trades today 0/2
+2026-12-07 [19:42:24] 14:42 ET | in play: TSLA, SHOP | market filter off (SPY 719.26 vs open 724.75 / VWAP 721.85) | trades today 0/2
+2026-12-07 [19:42:56] 14:42 ET | in play: TSLA, SHOP | market filter off (SPY 719.26 vs open 724.75 / VWAP 721.85) | trades today 0/2
+2026-12-07 [19:43:27] 14:43 ET | in play: TSLA, SHOP | market filter off (SPY 719.26 vs open 724.75 / VWAP 721.85) | trades today 0/2
+2026-12-07 [19:43:59] 14:43 ET | in play: TSLA, SHOP | market filter off (SPY 719.26 vs open 724.75 / VWAP 721.85) | trades today 0/2
+2026-12-07 [19:44:31] 14:44 ET | in play: TSLA, SHOP | market filter off (SPY 719.26 vs open 724.75 / VWAP 721.85) | trades today 0/2
+2026-12-07 [19:45:02] 14:45 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:45:34] 14:45 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:46:06] 14:46 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:46:38] 14:46 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:47:10] 14:47 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:47:41] 14:47 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:48:13] 14:48 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:48:44] 14:48 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:49:16] 14:49 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:49:48] 14:49 ET | in play: TSLA, SHOP | market filter off (SPY 719.52 vs open 724.75 / VWAP 721.83) | trades today 0/2
+2026-12-07 [19:50:20] 14:50 ET | in play: TSLA, SHOP | market filter off (SPY 719.25 vs open 724.75 / VWAP 721.80) | trades today 0/2
+2026-12-07 [19:50:51] 14:50 ET | in play: TSLA, SHOP | market filter off (SPY 719.25 vs open 724.75 / VWAP 721.80) | trades today 0/2
+2026-12-07 [19:51:23] 14:51 ET | in play: TSLA, SHOP | market filter off (SPY 719.25 vs open 724.75 / VWAP 721.80) | trades today 0/2
+2026-12-07 [19:51:55] 14:51 ET | in play: TSLA, SHOP | market filter off (SPY 719.25 vs open 724.75 / VWAP 721.80) | trades today 0/2
+2026-12-07 [19:52:26] 14:52 ET | in play: TSLA, SHOP | market filter off (SPY 719.25 vs open 724.75 / VWAP 721.80) | trades today 0/2
+2026-12-07 [19:52:58] 14:52 ET | in play: TSLA, SHOP | market filter off (SPY 719.25 vs open 724.75 / VWAP 721.80) | trades today 0/2
+2026-12-07 [19:53:30] 14:53 ET | in play: TSLA, SHOP | market filter off (SPY 719.25 vs open 724.75 / VWAP 721.80) | trades today 0/2
+2026-12-07 [19:54:02] 14:54 ET | in play: TSLA, SHOP | market filter off (SPY 719.25 vs open 724.75 / VWAP 721.80) | trades today 0/2
+2026-12-07 [19:54:34] 14:54 ET | in play: TSLA, SHOP | market filter off (SPY 719.25 vs open 724.75 / VWAP 721.80) | trades today 0/2
+2026-12-07 [19:55:05] 14:55 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [19:55:37] 14:55 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [19:56:09] 14:56 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [19:56:40] 14:56 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [19:57:12] 14:57 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [19:57:44] 14:57 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [19:58:15] 14:58 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [19:58:47] 14:58 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [19:59:19] 14:59 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [19:59:51] 14:59 ET | in play: TSLA, SHOP | market filter off (SPY 719.57 vs open 724.75 / VWAP 721.78) | trades today 0/2
+2026-12-07 [20:00:22] 15:00 ET | in play: TSLA, SHOP | market filter off (SPY 718.94 vs open 724.75 / VWAP 721.73) | trades today 0/2
+2026-12-07 [20:00:54] 15:00 ET | in play: TSLA, SHOP | market filter off (SPY 718.94 vs open 724.75 / VWAP 721.73) | trades today 0/2
+2026-12-07 [20:01:26] 15:01 ET | in play: TSLA, SHOP | market filter off (SPY 718.94 vs open 724.75 / VWAP 721.73) | trades today 0/2
+2026-12-07 [20:01:57] 15:01 ET | in play: TSLA, SHOP | market filter off (SPY 718.94 vs open 724.75 / VWAP 721.73) | trades today 0/2
+2026-12-07 [20:02:28] NEWS [ ] META: Meta Launches Muse AI Agent in the European Union
+2026-12-07 [20:02:29] 15:02 ET | in play: TSLA, SHOP | market filter off (SPY 718.94 vs open 724.75 / VWAP 721.73) | trades today 0/2
+2026-12-07 [20:03:01] 15:02 ET | in play: TSLA, SHOP | market filter off (SPY 718.94 vs open 724.75 / VWAP 721.73) | trades today 0/2
+2026-12-07 [20:03:33] 15:03 ET | in play: TSLA, SHOP | market filter off (SPY 718.94 vs open 724.75 / VWAP 721.73) | trades today 0/2
+2026-12-07 [20:04:04] 15:04 ET | in play: TSLA, SHOP | market filter off (SPY 718.94 vs open 724.75 / VWAP 721.73) | trades today 0/2
+2026-12-07 [20:04:36] 15:04 ET | in play: TSLA, SHOP | market filter off (SPY 718.94 vs open 724.75 / VWAP 721.73) | trades today 0/2
+2026-12-07 [20:05:08] 15:05 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:05:40] 15:05 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:06:11] 15:06 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:06:43] 15:06 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:07:15] 15:07 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:07:47] 15:07 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:08:19] 15:08 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:08:50] 15:08 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:09:22] 15:09 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:09:54] 15:09 ET | in play: TSLA, SHOP | market filter off (SPY 719.66 vs open 724.75 / VWAP 721.72) | trades today 0/2
+2026-12-07 [20:10:25] 15:10 ET | in play: TSLA, SHOP | market filter off (SPY 720.04 vs open 724.75 / VWAP 721.70) | trades today 0/2
+2026-12-07 [20:10:57] 15:10 ET | in play: TSLA, SHOP | market filter off (SPY 720.04 vs open 724.75 / VWAP 721.70) | trades today 0/2
+2026-12-07 [20:11:29] 15:11 ET | in play: TSLA, SHOP | market filter off (SPY 720.04 vs open 724.75 / VWAP 721.70) | trades today 0/2
+2026-12-07 [20:12:01] 15:11 ET | in play: TSLA, SHOP | market filter off (SPY 720.04 vs open 724.75 / VWAP 721.70) | trades today 0/2
+2026-12-07 [20:12:32] 15:12 ET | in play: TSLA, SHOP | market filter off (SPY 720.04 vs open 724.75 / VWAP 721.70) | trades today 0/2
+2026-12-07 [20:13:04] 15:13 ET | in play: TSLA, SHOP | market filter off (SPY 720.04 vs open 724.75 / VWAP 721.70) | trades today 0/2
+2026-12-07 [20:13:36] 15:13 ET | in play: TSLA, SHOP | market filter off (SPY 720.04 vs open 724.75 / VWAP 721.70) | trades today 0/2
+2026-12-07 [20:14:08] 15:14 ET | in play: TSLA, SHOP | market filter off (SPY 720.04 vs open 724.75 / VWAP 721.70) | trades today 0/2
+2026-12-07 [20:14:39] 15:14 ET | in play: TSLA, SHOP | market filter off (SPY 720.04 vs open 724.75 / VWAP 721.70) | trades today 0/2
+2026-12-07 [20:15:11] 15:15 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:15:43] 15:15 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:16:15] 15:16 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:16:47] 15:16 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:17:18] 15:17 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:17:50] 15:17 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:18:22] 15:18 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:18:53] 15:18 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:19:25] 15:19 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:19:57] 15:19 ET | in play: TSLA, SHOP | market filter off (SPY 720.22 vs open 724.75 / VWAP 721.68) | trades today 0/2
+2026-12-07 [20:20:29] 15:20 ET | in play: TSLA, SHOP | market filter off (SPY 720.07 vs open 724.75 / VWAP 721.67) | trades today 0/2
+2026-12-07 [20:21:00] 15:20 ET | in play: TSLA, SHOP | market filter off (SPY 720.07 vs open 724.75 / VWAP 721.67) | trades today 0/2
+2026-12-07 [20:21:32] 15:21 ET | in play: TSLA, SHOP | market filter off (SPY 720.07 vs open 724.75 / VWAP 721.67) | trades today 0/2
+2026-12-07 [20:22:04] 15:22 ET | in play: TSLA, SHOP | market filter off (SPY 720.07 vs open 724.75 / VWAP 721.67) | trades today 0/2
+2026-12-07 [20:22:36] 15:22 ET | in play: TSLA, SHOP | market filter off (SPY 720.07 vs open 724.75 / VWAP 721.67) | trades today 0/2
+2026-12-07 [20:23:07] 15:23 ET | in play: TSLA, SHOP | market filter off (SPY 720.07 vs open 724.75 / VWAP 721.67) | trades today 0/2
+2026-12-07 [20:23:39] 15:23 ET | in play: TSLA, SHOP | market filter off (SPY 720.07 vs open 724.75 / VWAP 721.67) | trades today 0/2
+2026-12-07 [20:24:11] 15:24 ET | in play: TSLA, SHOP | market filter off (SPY 720.07 vs open 724.75 / VWAP 721.67) | trades today 0/2
+2026-12-07 [20:24:43] 15:24 ET | in play: TSLA, SHOP | market filter off (SPY 720.07 vs open 724.75 / VWAP 721.67) | trades today 0/2
+2026-12-07 [20:25:15] 15:25 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:25:47] 15:25 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:26:19] 15:26 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:26:50] 15:26 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:27:22] 15:27 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:27:54] 15:27 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:28:26] 15:28 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:28:57] 15:28 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:29:29] 15:29 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:30:01] 15:29 ET | in play: TSLA, SHOP | market filter off (SPY 720.02 vs open 724.75 / VWAP 721.64) | trades today 0/2
+2026-12-07 [20:30:33] 15:30 ET | in play: TSLA, SHOP | market filter off (SPY 719.87 vs open 724.75 / VWAP 721.61) | trades today 0/2
+2026-12-07 [20:31:05] 15:31 ET | in play: TSLA, SHOP | market filter off (SPY 719.87 vs open 724.75 / VWAP 721.61) | trades today 0/2
+2026-12-07 [20:31:36] 15:31 ET | in play: TSLA, SHOP | market filter off (SPY 719.87 vs open 724.75 / VWAP 721.61) | trades today 0/2
+2026-12-07 [20:32:08] 15:32 ET | in play: TSLA, SHOP | market filter off (SPY 719.87 vs open 724.75 / VWAP 721.61) | trades today 0/2
+2026-12-07 [20:32:40] 15:32 ET | in play: TSLA, SHOP | market filter off (SPY 719.87 vs open 724.75 / VWAP 721.61) | trades today 0/2
+2026-12-07 [20:33:12] 15:33 ET | in play: TSLA, SHOP | market filter off (SPY 719.87 vs open 724.75 / VWAP 721.61) | trades today 0/2
+2026-12-07 [20:33:43] 15:33 ET | in play: TSLA, SHOP | market filter off (SPY 719.87 vs open 724.75 / VWAP 721.61) | trades today 0/2
+2026-12-07 [20:34:15] 15:34 ET | in play: TSLA, SHOP | market filter off (SPY 719.87 vs open 724.75 / VWAP 721.61) | trades today 0/2
+2026-12-07 [20:34:47] 15:34 ET | in play: TSLA, SHOP | market filter off (SPY 719.87 vs open 724.75 / VWAP 721.61) | trades today 0/2
+2026-12-07 [20:35:18] 15:35 ET | in play: TSLA, SHOP | market filter off (SPY 719.79 vs open 724.75 / VWAP 721.58) | trades today 0/2
+2026-12-07 [20:35:50] 15:35 ET | in play: TSLA, SHOP | market filter off (SPY 719.79 vs open 724.75 / VWAP 721.58) | trades today 0/2
+2026-12-07 [20:36:22] 15:36 ET | in play: TSLA, SHOP | market filter off (SPY 719.79 vs open 724.75 / VWAP 721.58) | trades today 0/2
+2026-12-07 [20:36:53] 15:36 ET | in play: TSLA, SHOP | market filter off (SPY 719.79 vs open 724.75 / VWAP 721.58) | trades today 0/2
+2026-12-07 [20:37:25] 15:37 ET | in play: TSLA, SHOP | market filter off (SPY 719.79 vs open 724.75 / VWAP 721.58) | trades today 0/2
+2026-12-07 [20:37:57] 15:37 ET | in play: TSLA, SHOP | market filter off (SPY 719.79 vs open 724.75 / VWAP 721.58) | trades today 0/2
+2026-12-07 [20:38:29] 15:38 ET | in play: TSLA, SHOP | market filter off (SPY 719.79 vs open 724.75 / VWAP 721.58) | trades today 0/2
+2026-12-07 [20:39:00] 15:38 ET | in play: TSLA, SHOP | market filter off (SPY 719.79 vs open 724.75 / VWAP 721.58) | trades today 0/2
+2026-12-07 [20:39:32] 15:39 ET | in play: TSLA, SHOP | market filter off (SPY 719.79 vs open 724.75 / VWAP 721.58) | trades today 0/2
+2026-12-07 [20:40:04] 15:40 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:40:36] 15:40 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:41:07] 15:41 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:41:39] 15:41 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:42:11] 15:42 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:42:43] 15:42 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:43:14] 15:43 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:43:46] 15:43 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:44:17] 15:44 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:44:49] 15:44 ET | in play: TSLA, SHOP | market filter off (SPY 720.48 vs open 724.75 / VWAP 721.56) | trades today 0/2
+2026-12-07 [20:45:21] 15:45 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
+2026-12-07 [20:45:52] 15:45 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
+2026-12-07 [20:46:24] 15:46 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
+2026-12-07 [20:46:56] 15:46 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
+2026-12-07 [20:47:27] 15:47 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
+2026-12-07 [20:47:59] 15:47 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
+2026-12-07 [20:48:31] 15:48 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
+2026-12-07 [20:49:03] 15:49 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
+2026-12-07 [20:49:34] 15:49 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
+2026-12-07 [21:00:20] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-07 [21:00:20] No more trading today. Shutting down until the next scheduled start.
