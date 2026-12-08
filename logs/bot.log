@@ -8127,3 +8127,504 @@ TimeoutError: The read operation timed out
 2026-12-07 [20:49:34] 15:49 ET | in play: TSLA, SHOP | market filter off (SPY 720.32 vs open 724.75 / VWAP 721.54) | trades today 0/2
 2026-12-07 [21:00:20] Market closed. Next open: 2026-12-08 09:30 ET
 2026-12-07 [21:00:20] No more trading today. Shutting down until the next scheduled start.
+2026-12-08 [12:06:20] Connected (strategy v2: stocks in play). Paper equity 100,186.08 | bot budget 10,000 | $50 risk per trade
+2026-12-08 [12:06:20] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:11:21] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:16:21] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:21:22] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:26:22] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:31:22] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:36:23] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:41:23] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:46:23] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:51:24] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [12:56:24] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:01:24] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:06:25] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:11:25] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:16:25] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:21:26] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:26:26] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:31:27] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:36:27] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:41:27] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:46:28] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:51:28] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [13:56:29] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [14:01:29] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [14:06:30] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [14:11:30] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [14:16:30] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [14:21:31] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [14:26:31] Market closed. Next open: 2026-12-08 09:30 ET
+2026-12-08 [14:30:01] NEWS [ ] SHOP: China Merchants Initiates Coverage on Shopify With Buy Rating
+2026-12-08 [14:30:01] NEWS [ ] MSFT: Microsoft Reportedly Ending NDAs with Local Officials for Data Center Projects
+2026-12-08 [14:30:01] NEWS [ ] AAPL: Apple Expands Operations in Germany with New Berlin Developer Center and Munich Investment
+2026-12-08 [14:30:01] NEWS [ ] MU: Analysts Adjust Price Targets for Micron Technology
+2026-12-08 [14:30:01] NEWS [ ] MU: Micron Exits 'Crucial' Consumer Business
+2026-12-08 [14:30:01] NEWS [-] TSLA: BNP Paribas Downgrades Tesla to Underperform
+2026-12-08 [14:30:01] NEWS [-] SMCI: Nvidia Reportedly Blocks Commercial Agreements with Supermicro
+2026-12-08 [14:30:01] NEWS [ ] AMD: AMD Expands into Physical AI with Robotec Deal
+2026-12-08 [14:30:01] NEWS [ ] ORCL: RBC Cuts Price Target on Oracle to $100 From $165
+2026-12-08 [14:30:01] NEWS [ ] AMZN: Amazon expands same-day fresh grocery delivery to over 3,000 US cities
+2026-12-08 [14:30:01] NEWS [ ] MSFT: Microsoft, Nvidia, and OpenAI Collaborate on AI Agent Data Interoperability
+2026-12-08 [14:30:01] NEWS [ ] CRM: Salesforce Collaborates with AICTE to Upskill Students
+2026-12-08 [14:30:01] NEWS [ ] CRM: Daiwa Securities Adjusts Price Target on Salesforce
+2026-12-08 [14:30:01] NEWS [ ] META: Meta Platforms Unveils 'Scam Alert' to Protect WhatsApp Users
+2026-12-08 [14:30:01] NEWS [ ] META: Meta Weighs India Launch for AI Agent Muse
+2026-12-08 [14:30:01] NEWS [ ] NVDA: NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement
+2026-12-08 [14:30:01] NEWS [-] UBER: MoffetNathanson Downgrades Uber Technologies to Neutral From Buy
+2026-12-08 [14:30:01] NEWS [ ] NFLX: Stifel Initiates Coverage of Netflix with 'Hold' Rating
+2026-12-08 [14:30:01] NEWS [ ] NFLX: Netflix Announces Season 3 of 'Culinary Class Wars'
+2026-12-08 [14:30:01] NEWS [ ] AMZN: Legal Proceedings Resume in Amazon Quebec Warehouse Closures Case
+2026-12-08 [14:30:01] NEWS [ ] AMZN: EU Designates Amazon Cloud Services as Gatekeeper Under Digital Markets Act
+2026-12-08 [14:30:01] NEWS [ ] ORCL: Citigroup Adjusts Oracle Price Target
+2026-12-08 [14:30:01] NEWS [ ] MSFT: European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act
+2026-12-08 [14:30:01] NEWS [ ] META: Meta to Implement New Online Safety Measures for Teenagers in the UK
+2026-12-08 [14:30:01] NEWS [ ] AAPL: Apple Releases Release Candidate Versions for iOS 27.3 and Related Software
+2026-12-08 [14:30:01] NEWS [ ] META: Meta Integrates Muse AI with ALL Accor Booking Platform
+2026-12-08 [14:30:01] NEWS [ ] CRM: Salesforce Confirms End of Sale for Legacy CPQ Product
+2026-12-08 [14:30:01] NEWS [ ] PLTR: Palantir Executive Participates in 2026 Army War College Industry Day
+2026-12-08 [14:30:01] NEWS [ ] SMCI: Taiwan and US Authorities Investigate Potential Illegal AI Server Transshipment to China
+2026-12-08 [14:30:01] NEWS [ ] AAPL: Morgan Stanley Adjusts Apple Price Target to $373
+2026-12-08 [14:30:01] NEWS [ ] ORCL: Myers-Holum Named 2026 Oracle NetSuite North America Alliance Partner of the Year
+2026-12-08 [14:30:01] NEWS [ ] NVDA: NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting
+2026-12-08 [14:30:01] NEWS [ ] META: Meta Launches Muse AI Agent in the European Union
+2026-12-08 [14:30:01] NEWS [ ] AVGO: StoneX Lowers Broadcom Price Target to $425
+2026-12-08 [14:30:01] NEWS [ ] PLTR: NinjaTrader Launches Single Stock Perpetual Futures Including Palantir
+2026-12-08 [14:30:01] NEWS [ ] META: Trivago Partners with Meta to Integrate Hotel Price Comparisons into Muse AI
+2026-12-08 [14:30:01] NEWS [ ] META: Meta Contributes Velox to the Linux Foundation to Launch Velox Foundation
+2026-12-08 [14:30:01] NEWS [ ] MSFT: Microsoft Graph API Found Unprepared for Post-Quantum Cryptography
+2026-12-08 [14:30:01] NEWS [+] UBER: Uber and Leap Form Partnership for On-Demand Retail Delivery
+2026-12-08 [14:30:01] NEWS [ ] ORCL: Oracle Announces Date for Second Quarter Fiscal Year 2027 Earnings Release
+2026-12-08 [14:30:01] NEWS [ ] LCID: Pennsylvania Court Rules in Favor of Lucid in Direct Sales Licensing Dispute
+2026-12-08 [14:30:01] NEWS [ ] DIS: Disney China Collaborates on Frozen-Themed Zone in Harbin
+2026-12-08 [14:30:01] NEWS [ ] JPM: Wells Fargo Adjusts Price Target on JPMorgan Chase to $385 From $390
+2026-12-08 [14:30:01] NEWS [ ] XOM: TotalEnergies Signs Long-Term LNG Supply Agreement for Papua LNG Project
+2026-12-08 [14:30:01] NEWS [ ] SNAP: UK Government Announces Social Media Ban for Children Under 16
+2026-12-08 [14:30:01] NEWS [ ] COST: Analyst Price Target Adjustments for Costco Wholesale Corporation
+2026-12-08 [14:30:01] NEWS [ ] BAC: Wells Fargo Adjusts Price Target on Bank of America to $58 From $64
+2026-12-08 [14:30:01] NEWS [+] HOOD: Rothschild & Co Redburn Upgrades Robinhood Markets to Neutral
+2026-12-08 [14:30:01] NEWS [ ] BA: Boeing Signs Landing Gear Services Agreement with Ameco
+2026-12-08 [14:30:01] NEWS [ ] WMT: Walmart Updates AI Shopping Strategy and Membership Bundling
+2026-12-08 [14:30:01] NEWS [ ] COST: Truist Securities Updates Costco Fiscal Q1 Sales Estimates
+2026-12-08 [14:30:01] NEWS [ ] HOOD: Robinhood Markets Insider Sells Shares
+2026-12-08 [14:30:01] NEWS [ ] MARA: CEO Frederick Thiel Sells Shares of MARA Holdings, Inc.
+2026-12-08 [14:30:01] NEWS [ ] JPM: JPMorgan Chase Elects Former Speaker Paul Ryan to Board of Directors
+2026-12-08 [14:30:01] NEWS [ ] BAC: Bank of America Awards $500,000 Grant to Agricultural Institute of Marin
+2026-12-08 [14:30:01] NEWS [ ] HOOD: Optimum Launches 'Signal' Low-Latency Data Product for Robinhood Chain
+2026-12-08 [14:30:01] NEWS [ ] CVX: Mike Wirth to Assume Role of National Petroleum Council Chair
+2026-12-08 [14:30:01] NEWS [ ] DIS: The Walt Disney Company and Blue Star Families Host Event at Camp Pendleton
+2026-12-08 [14:30:01] NEWS [ ] F: BlueOval SK Battery Park Receives National Design-Build Recognition
+2026-12-08 [14:30:01] NEWS [ ] JPM: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations
+2026-12-08 [14:30:01] NEWS [+] GM: Team Velocity Approved for General Motors' Dealer Website Choice Program
+2026-12-08 [14:30:01] NEWS [ ] GM: General Motors Impacted by Cyberattack on Battery Supplier LG Energy Solution
+2026-12-08 [14:30:01] NEWS [+] NKE: Nike and Qatar Olympic Committee Announce Long-Term Partnership
+2026-12-08 [14:30:01] NEWS [ ] JPM: J.P. Morgan Asset Management Releases 2027 Alternative Investments Outlook
+2026-12-08 [14:30:01] NEWS [ ] DIS: MoffettNathanson Raises Price Target on The Walt Disney Company
+2026-12-08 [14:30:01] NEWS [ ] JPM: JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses
+2026-12-08 [14:30:01] NEWS [ ] F: Ford Confirms Plug-in Hybrid Ranger Flex for Brazilian Market
+2026-12-08 [14:30:09] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-08 [14:30:10] 09:30 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:30:41] 09:30 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:31:12] 09:31 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:31:43] 09:31 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:32:13] NEWS [ ] NFLX: Netflix and Expedia Launch 'Going Places with Emily' Campaign
+2026-12-08 [14:32:13] NEWS [ ] CRM: SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce
+2026-12-08 [14:32:13] NEWS [+] TSLA: Tesla Receives Partial Regulatory Approval for Advanced Driver-Assistance Features in China
+2026-12-08 [14:32:13] NEWS [ ] MU: Micron Participates in Funding Round for Ceres
+2026-12-08 [14:32:13] NEWS [-] F: Ford Under Investigation Following Large-Scale Vehicle Recall and Sales Decline
+2026-12-08 [14:32:13] NEWS [+] NKE: LiftHER Announces Partnership with Nike Strength
+2026-12-08 [14:32:13] NEWS [ ] WMT: Fiserv Launches Real-Time Pay by Bank for Walmart Customers
+2026-12-08 [14:32:14] 09:32 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:32:45] 09:32 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:33:15] NEWS [-] COIN: Coinbase Participates in Collaborative Anti-Fraud Sprint with UK Law Enforcement and Financial Insti
+2026-12-08 [14:33:15] NEWS [ ] CVX: Chevron CEO Signals Potential Slowdown in Data Center Development
+2026-12-08 [14:33:16] 09:33 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:33:47] 09:33 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:34:18] 09:34 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:34:49] 09:34 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-08 [14:35:19] Scanner: today's stocks in play: META 2.9x, COST 2.5x
+2026-12-08 [14:35:20] 09:35 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:35:51] 09:35 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:36:21] 09:36 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:36:52] 09:36 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:37:23] 09:37 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:37:54] 09:37 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:38:25] 09:38 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:38:56] 09:38 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:39:27] 09:39 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:39:58] 09:39 ET | in play: META, COST | market filter ON (SPY 723.95 vs open 722.82 / VWAP 723.33) | trades today 0/2
+2026-12-08 [14:40:31] BUY 5 META @~665.32 stop 655.53 target 694.66 | 5 sh, risking $48.95 (0.49% of budget)
+2026-12-08 [14:40:32] BUY 8 COST @~1093.47 stop 1087.69 target 1110.8 | 8 sh, risking $46.24 (0.46% of budget)
+2026-12-08 [14:40:32] 09:40 ET | in play: META, COST | market filter ON (SPY 724.37 vs open 722.82 / VWAP 723.70) | trades today 0/2
+2026-12-08 [14:41:03] 09:41 ET | in play: META, COST | market filter ON (SPY 724.37 vs open 722.82 / VWAP 723.70) | trades today 2/2
+2026-12-08 [14:41:34] 09:41 ET | in play: META, COST | market filter ON (SPY 724.37 vs open 722.82 / VWAP 723.70) | trades today 2/2
+2026-12-08 [14:42:05] 09:42 ET | in play: META, COST | market filter ON (SPY 724.37 vs open 722.82 / VWAP 723.70) | trades today 2/2
+2026-12-08 [14:42:36] 09:42 ET | in play: META, COST | market filter ON (SPY 724.37 vs open 722.82 / VWAP 723.70) | trades today 2/2
+2026-12-08 [14:43:07] 09:43 ET | in play: META, COST | market filter ON (SPY 724.37 vs open 722.82 / VWAP 723.70) | trades today 2/2
+2026-12-08 [14:43:38] 09:43 ET | in play: META, COST | market filter ON (SPY 724.37 vs open 722.82 / VWAP 723.70) | trades today 2/2
+2026-12-08 [14:44:09] 09:44 ET | in play: META, COST | market filter ON (SPY 724.37 vs open 722.82 / VWAP 723.70) | trades today 2/2
+2026-12-08 [14:44:40] 09:44 ET | in play: META, COST | market filter ON (SPY 724.37 vs open 722.82 / VWAP 723.70) | trades today 2/2
+2026-12-08 [14:45:11] 09:45 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:45:42] 09:45 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:46:13] 09:46 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:46:44] 09:46 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:47:15] 09:47 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:47:46] 09:47 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:48:17] 09:48 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:48:48] 09:48 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:49:19] 09:49 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:49:50] 09:49 ET | in play: META, COST | market filter ON (SPY 724.28 vs open 722.82 / VWAP 723.79) | trades today 2/2
+2026-12-08 [14:50:20] 09:50 ET | in play: META, COST | market filter ON (SPY 725.00 vs open 722.82 / VWAP 724.03) | trades today 2/2
+2026-12-08 [14:50:52] 09:50 ET | in play: META, COST | market filter ON (SPY 725.00 vs open 722.82 / VWAP 724.03) | trades today 2/2
+2026-12-08 [14:51:24] 09:51 ET | in play: META, COST | market filter ON (SPY 725.00 vs open 722.82 / VWAP 724.03) | trades today 2/2
+2026-12-08 [14:51:55] 09:51 ET | in play: META, COST | market filter ON (SPY 725.00 vs open 722.82 / VWAP 724.03) | trades today 2/2
+2026-12-08 [14:52:26] 09:52 ET | in play: META, COST | market filter ON (SPY 725.00 vs open 722.82 / VWAP 724.03) | trades today 2/2
+2026-12-08 [14:52:57] 09:52 ET | in play: META, COST | market filter ON (SPY 725.00 vs open 722.82 / VWAP 724.03) | trades today 2/2
+2026-12-08 [14:53:28] 09:53 ET | in play: META, COST | market filter ON (SPY 725.00 vs open 722.82 / VWAP 724.03) | trades today 2/2
+2026-12-08 [14:53:59] 09:53 ET | in play: META, COST | market filter ON (SPY 725.00 vs open 722.82 / VWAP 724.03) | trades today 2/2
+2026-12-08 [14:54:30] 09:54 ET | in play: META, COST | market filter ON (SPY 725.00 vs open 722.82 / VWAP 724.03) | trades today 2/2
+2026-12-08 [14:55:01] 09:55 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [14:55:32] 09:55 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [14:56:03] 09:56 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [14:56:34] 09:56 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [14:57:05] 09:57 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [14:57:36] 09:57 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [14:58:07] 09:58 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [14:58:38] 09:58 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [14:59:09] 09:59 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [14:59:40] 09:59 ET | in play: META, COST | market filter ON (SPY 725.38 vs open 722.82 / VWAP 724.19) | trades today 2/2
+2026-12-08 [15:00:12] 10:00 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:00:43] 10:00 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:01:14] 10:01 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:01:45] 10:01 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:02:16] 10:02 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:02:47] 10:02 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:03:18] 10:03 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:03:49] 10:03 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:04:20] 10:04 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:04:51] 10:04 ET | in play: META, COST | market filter off (SPY 722.98 vs open 722.82 / VWAP 724.12) | trades today 2/2
+2026-12-08 [15:05:21] 10:05 ET | in play: META, COST | market filter off (SPY 722.71 vs open 722.82 / VWAP 723.83) | trades today 2/2
+2026-12-08 [15:05:52] 10:05 ET | in play: META, COST | market filter off (SPY 722.71 vs open 722.82 / VWAP 723.83) | trades today 2/2
+2026-12-08 [15:06:23] 10:06 ET | in play: META, COST | market filter off (SPY 722.71 vs open 722.82 / VWAP 723.83) | trades today 2/2
+2026-12-08 [15:06:54] 10:06 ET | in play: META, COST | market filter off (SPY 722.71 vs open 722.82 / VWAP 723.83) | trades today 2/2
+2026-12-08 [15:07:25] 10:07 ET | in play: META, COST | market filter off (SPY 722.71 vs open 722.82 / VWAP 723.83) | trades today 2/2
+2026-12-08 [15:07:56] 10:07 ET | in play: META, COST | market filter off (SPY 722.71 vs open 722.82 / VWAP 723.83) | trades today 2/2
+2026-12-08 [15:08:27] 10:08 ET | in play: META, COST | market filter off (SPY 722.71 vs open 722.82 / VWAP 723.83) | trades today 2/2
+2026-12-08 [15:08:58] 10:08 ET | in play: META, COST | market filter off (SPY 722.71 vs open 722.82 / VWAP 723.83) | trades today 2/2
+2026-12-08 [15:09:29] 10:09 ET | in play: META, COST | market filter off (SPY 722.71 vs open 722.82 / VWAP 723.83) | trades today 2/2
+2026-12-08 [15:10:01] 10:10 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:10:32] 10:10 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:11:03] 10:11 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:11:34] 10:11 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:12:05] 10:12 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:12:36] 10:12 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:13:07] 10:13 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:13:38] 10:13 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:14:09] 10:14 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:14:40] 10:14 ET | in play: META, COST | market filter off (SPY 722.95 vs open 722.82 / VWAP 723.73) | trades today 2/2
+2026-12-08 [15:15:11] 10:15 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:15:42] 10:15 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:16:13] 10:16 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:16:44] 10:16 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:17:15] 10:17 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:17:46] 10:17 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:18:17] 10:18 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:18:49] 10:18 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:19:20] 10:19 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:19:50] 10:19 ET | in play: META, COST | market filter off (SPY 722.05 vs open 722.82 / VWAP 723.62) | trades today 2/2
+2026-12-08 [15:20:22] 10:20 ET | in play: META, COST | market filter off (SPY 723.18 vs open 722.82 / VWAP 723.53) | trades today 2/2
+2026-12-08 [15:20:53] 10:20 ET | in play: META, COST | market filter off (SPY 723.18 vs open 722.82 / VWAP 723.53) | trades today 2/2
+2026-12-08 [15:21:24] 10:21 ET | in play: META, COST | market filter off (SPY 723.18 vs open 722.82 / VWAP 723.53) | trades today 2/2
+2026-12-08 [15:21:55] 10:21 ET | in play: META, COST | market filter off (SPY 723.18 vs open 722.82 / VWAP 723.53) | trades today 2/2
+2026-12-08 [15:22:26] 10:22 ET | in play: META, COST | market filter off (SPY 723.18 vs open 722.82 / VWAP 723.53) | trades today 2/2
+2026-12-08 [15:22:57] 10:22 ET | in play: META, COST | market filter off (SPY 723.18 vs open 722.82 / VWAP 723.53) | trades today 2/2
+2026-12-08 [15:23:28] 10:23 ET | in play: META, COST | market filter off (SPY 723.18 vs open 722.82 / VWAP 723.53) | trades today 2/2
+2026-12-08 [15:23:59] 10:23 ET | in play: META, COST | market filter off (SPY 723.18 vs open 722.82 / VWAP 723.53) | trades today 2/2
+2026-12-08 [15:24:30] 10:24 ET | in play: META, COST | market filter off (SPY 723.18 vs open 722.82 / VWAP 723.53) | trades today 2/2
+2026-12-08 [15:25:01] 10:25 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:25:32] 10:25 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:26:03] 10:26 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:26:34] 10:26 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:27:05] 10:27 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:27:36] 10:27 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:28:08] 10:28 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:28:39] 10:28 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:29:10] 10:29 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:29:41] 10:29 ET | in play: META, COST | market filter off (SPY 723.07 vs open 722.82 / VWAP 723.46) | trades today 2/2
+2026-12-08 [15:30:12] 10:30 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:30:43] 10:30 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:31:14] 10:31 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:31:45] 10:31 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:32:16] 10:32 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:32:47] 10:32 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:33:19] 10:33 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:33:50] 10:33 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:34:21] 10:34 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:34:52] 10:34 ET | in play: META, COST | market filter off (SPY 722.38 vs open 722.82 / VWAP 723.42) | trades today 2/2
+2026-12-08 [15:35:23] 10:35 ET | in play: META, COST | market filter off (SPY 722.54 vs open 722.82 / VWAP 723.38) | trades today 2/2
+2026-12-08 [15:35:54] 10:35 ET | in play: META, COST | market filter off (SPY 722.54 vs open 722.82 / VWAP 723.38) | trades today 2/2
+2026-12-08 [15:36:25] 10:36 ET | in play: META, COST | market filter off (SPY 722.54 vs open 722.82 / VWAP 723.38) | trades today 2/2
+2026-12-08 [15:36:56] 10:36 ET | in play: META, COST | market filter off (SPY 722.54 vs open 722.82 / VWAP 723.38) | trades today 2/2
+2026-12-08 [15:37:27] 10:37 ET | in play: META, COST | market filter off (SPY 722.54 vs open 722.82 / VWAP 723.38) | trades today 2/2
+2026-12-08 [15:37:58] 10:37 ET | in play: META, COST | market filter off (SPY 722.54 vs open 722.82 / VWAP 723.38) | trades today 2/2
+2026-12-08 [15:38:29] 10:38 ET | in play: META, COST | market filter off (SPY 722.54 vs open 722.82 / VWAP 723.38) | trades today 2/2
+2026-12-08 [15:39:00] 10:38 ET | in play: META, COST | market filter off (SPY 722.54 vs open 722.82 / VWAP 723.38) | trades today 2/2
+2026-12-08 [15:39:31] 10:39 ET | in play: META, COST | market filter off (SPY 722.54 vs open 722.82 / VWAP 723.38) | trades today 2/2
+2026-12-08 [15:40:02] 10:40 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:40:34] 10:40 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:41:05] 10:41 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:41:36] 10:41 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:42:07] 10:42 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:42:38] 10:42 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:43:10] 10:43 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:43:41] 10:43 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:44:12] 10:44 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:44:43] 10:44 ET | in play: META, COST | market filter off (SPY 721.45 vs open 722.82 / VWAP 723.25) | trades today 2/2
+2026-12-08 [15:45:14] 10:45 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:45:45] 10:45 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:46:16] 10:46 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:46:47] 10:46 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:47:18] 10:47 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:47:49] 10:47 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:48:20] 10:48 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:48:51] 10:48 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:49:23] 10:49 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:49:54] 10:49 ET | in play: META, COST | market filter off (SPY 720.10 vs open 722.82 / VWAP 722.98) | trades today 2/2
+2026-12-08 [15:50:25] 10:50 ET | in play: META, COST | market filter off (SPY 720.73 vs open 722.82 / VWAP 722.73) | trades today 2/2
+2026-12-08 [15:50:56] 10:50 ET | in play: META, COST | market filter off (SPY 720.73 vs open 722.82 / VWAP 722.73) | trades today 2/2
+2026-12-08 [15:51:27] 10:51 ET | in play: META, COST | market filter off (SPY 720.73 vs open 722.82 / VWAP 722.73) | trades today 2/2
+2026-12-08 [15:51:58] 10:51 ET | in play: META, COST | market filter off (SPY 720.73 vs open 722.82 / VWAP 722.73) | trades today 2/2
+2026-12-08 [15:52:29] 10:52 ET | in play: META, COST | market filter off (SPY 720.73 vs open 722.82 / VWAP 722.73) | trades today 2/2
+2026-12-08 [15:53:00] 10:52 ET | in play: META, COST | market filter off (SPY 720.73 vs open 722.82 / VWAP 722.73) | trades today 2/2
+2026-12-08 [15:53:31] 10:53 ET | in play: META, COST | market filter off (SPY 720.73 vs open 722.82 / VWAP 722.73) | trades today 2/2
+2026-12-08 [15:54:02] 10:54 ET | in play: META, COST | market filter off (SPY 720.73 vs open 722.82 / VWAP 722.73) | trades today 2/2
+2026-12-08 [15:54:33] 10:54 ET | in play: META, COST | market filter off (SPY 720.73 vs open 722.82 / VWAP 722.73) | trades today 2/2
+2026-12-08 [15:55:04] 10:55 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [15:55:35] 10:55 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [15:56:06] 10:56 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [15:56:37] 10:56 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [15:57:08] 10:57 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [15:57:39] 10:57 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [15:58:10] 10:58 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [15:58:41] 10:58 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [15:59:12] 10:59 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [15:59:44] 10:59 ET | in play: META, COST | market filter off (SPY 720.99 vs open 722.82 / VWAP 722.68) | trades today 2/2
+2026-12-08 [16:00:15] 11:00 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:00:46] 11:00 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:01:18] 11:01 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:01:49] 11:01 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:02:19] NEWS [ ] INTC: Duality Technologies Collaborates with Intel and Red Hat on Sovereign AI
+2026-12-08 [16:02:19] NEWS [ ] NVDA: Reco Announces Integration with NVIDIA OpenShell
+2026-12-08 [16:02:19] NEWS [ ] MSFT: Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027
+2026-12-08 [16:02:19] NEWS [ ] META: Meta to End Nondisclosure Agreements With Government Officials for Data Center Projects
+2026-12-08 [16:02:19] NEWS [ ] BA: AerCap and Korean Air Sign Lease Agreements for Two Boeing 777-300ERSF Freighters
+2026-12-08 [16:02:19] NEWS [+] BAC: 2026 Bank of America Chicago Marathon Sets New Charity Record
+2026-12-08 [16:02:19] NEWS [ ] WMT: Loacker Launches Strawberry Quadratini at Walmart
+2026-12-08 [16:02:20] 11:02 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:02:51] 11:02 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:03:21] NEWS [ ] NKE: BofA Reports Nike Facing Fiscal Q2 Sales Slump in China
+2026-12-08 [16:03:21] NEWS [+] CVX: SLB Awarded Contracts to Support Chevron Joint Ventures' Drilling Program in Venezuela
+2026-12-08 [16:03:22] 11:03 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:03:53] 11:03 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:04:24] NEWS [ ] HOOD: BofA Adjusts Price Target on Robinhood Markets
+2026-12-08 [16:04:24] 11:04 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:04:55] 11:04 ET | in play: META, COST | market filter off (SPY 720.04 vs open 722.82 / VWAP 722.56) | trades today 2/2
+2026-12-08 [16:05:27] 11:05 ET | in play: META, COST | market filter off (SPY 719.48 vs open 722.82 / VWAP 722.46) | trades today 2/2
+2026-12-08 [16:05:58] 11:05 ET | in play: META, COST | market filter off (SPY 719.48 vs open 722.82 / VWAP 722.46) | trades today 2/2
+2026-12-08 [16:06:29] 11:06 ET | in play: META, COST | market filter off (SPY 719.48 vs open 722.82 / VWAP 722.46) | trades today 2/2
+2026-12-08 [16:07:00] 11:06 ET | in play: META, COST | market filter off (SPY 719.48 vs open 722.82 / VWAP 722.46) | trades today 2/2
+2026-12-08 [16:07:31] 11:07 ET | in play: META, COST | market filter off (SPY 719.48 vs open 722.82 / VWAP 722.46) | trades today 2/2
+2026-12-08 [16:08:02] 11:08 ET | in play: META, COST | market filter off (SPY 719.48 vs open 722.82 / VWAP 722.46) | trades today 2/2
+2026-12-08 [16:08:33] 11:08 ET | in play: META, COST | market filter off (SPY 719.48 vs open 722.82 / VWAP 722.46) | trades today 2/2
+2026-12-08 [16:09:04] 11:09 ET | in play: META, COST | market filter off (SPY 719.48 vs open 722.82 / VWAP 722.46) | trades today 2/2
+2026-12-08 [16:09:35] 11:09 ET | in play: META, COST | market filter off (SPY 719.48 vs open 722.82 / VWAP 722.46) | trades today 2/2
+2026-12-08 [16:10:06] 11:10 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:10:37] 11:10 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:11:08] 11:11 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:11:39] 11:11 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:12:10] 11:12 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:12:42] 11:12 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:13:13] 11:13 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:13:44] 11:13 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:14:15] 11:14 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:14:46] 11:14 ET | in play: META, COST | market filter off (SPY 720.48 vs open 722.82 / VWAP 722.36) | trades today 2/2
+2026-12-08 [16:15:17] 11:15 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:15:48] 11:15 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:16:19] 11:16 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:16:50] 11:16 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:17:21] 11:17 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:17:52] 11:17 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:18:24] 11:18 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:18:55] 11:18 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:19:26] 11:19 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:19:57] 11:19 ET | in play: META, COST | market filter off (SPY 720.44 vs open 722.82 / VWAP 722.28) | trades today 2/2
+2026-12-08 [16:20:28] 11:20 ET | in play: META, COST | market filter off (SPY 720.40 vs open 722.82 / VWAP 722.22) | trades today 2/2
+2026-12-08 [16:20:59] 11:20 ET | in play: META, COST | market filter off (SPY 720.40 vs open 722.82 / VWAP 722.22) | trades today 2/2
+2026-12-08 [16:21:31] 11:21 ET | in play: META, COST | market filter off (SPY 720.40 vs open 722.82 / VWAP 722.22) | trades today 2/2
+2026-12-08 [16:22:02] 11:22 ET | in play: META, COST | market filter off (SPY 720.40 vs open 722.82 / VWAP 722.22) | trades today 2/2
+2026-12-08 [16:22:33] 11:22 ET | in play: META, COST | market filter off (SPY 720.40 vs open 722.82 / VWAP 722.22) | trades today 2/2
+2026-12-08 [16:23:04] 11:23 ET | in play: META, COST | market filter off (SPY 720.40 vs open 722.82 / VWAP 722.22) | trades today 2/2
+2026-12-08 [16:23:35] 11:23 ET | in play: META, COST | market filter off (SPY 720.40 vs open 722.82 / VWAP 722.22) | trades today 2/2
+2026-12-08 [16:24:06] 11:24 ET | in play: META, COST | market filter off (SPY 720.40 vs open 722.82 / VWAP 722.22) | trades today 2/2
+2026-12-08 [16:24:37] 11:24 ET | in play: META, COST | market filter off (SPY 720.40 vs open 722.82 / VWAP 722.22) | trades today 2/2
+2026-12-08 [16:25:08] 11:25 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:25:39] 11:25 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:26:10] 11:26 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:26:41] 11:26 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:27:12] 11:27 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:27:43] 11:27 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:28:14] 11:28 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:28:45] 11:28 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:29:16] 11:29 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:29:47] 11:29 ET | in play: META, COST | market filter off (SPY 720.32 vs open 722.82 / VWAP 722.20) | trades today 2/2
+2026-12-08 [16:30:19] 11:30 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:30:50] 11:30 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:31:22] 11:31 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:31:53] 11:31 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:32:24] 11:32 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:32:55] 11:32 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:33:26] 11:33 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:33:57] 11:33 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:34:28] 11:34 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:34:59] 11:34 ET | in play: META, COST | market filter off (SPY 720.20 vs open 722.82 / VWAP 722.16) | trades today 2/2
+2026-12-08 [16:35:31] 11:35 ET | in play: META, COST | market filter off (SPY 719.76 vs open 722.82 / VWAP 722.13) | trades today 2/2
+2026-12-08 [16:36:02] 11:36 ET | in play: META, COST | market filter off (SPY 719.76 vs open 722.82 / VWAP 722.13) | trades today 2/2
+2026-12-08 [16:36:33] 11:36 ET | in play: META, COST | market filter off (SPY 719.76 vs open 722.82 / VWAP 722.13) | trades today 2/2
+2026-12-08 [16:37:04] 11:37 ET | in play: META, COST | market filter off (SPY 719.76 vs open 722.82 / VWAP 722.13) | trades today 2/2
+2026-12-08 [16:37:35] 11:37 ET | in play: META, COST | market filter off (SPY 719.76 vs open 722.82 / VWAP 722.13) | trades today 2/2
+2026-12-08 [16:38:06] 11:38 ET | in play: META, COST | market filter off (SPY 719.76 vs open 722.82 / VWAP 722.13) | trades today 2/2
+2026-12-08 [16:38:37] 11:38 ET | in play: META, COST | market filter off (SPY 719.76 vs open 722.82 / VWAP 722.13) | trades today 2/2
+2026-12-08 [16:39:08] 11:39 ET | in play: META, COST | market filter off (SPY 719.76 vs open 722.82 / VWAP 722.13) | trades today 2/2
+2026-12-08 [16:39:39] 11:39 ET | in play: META, COST | market filter off (SPY 719.76 vs open 722.82 / VWAP 722.13) | trades today 2/2
+2026-12-08 [16:40:10] 11:40 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:40:41] 11:40 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:41:12] 11:41 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:41:44] 11:41 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:42:15] 11:42 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:42:46] 11:42 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:43:17] 11:43 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:43:48] 11:43 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:44:19] 11:44 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:44:50] 11:44 ET | in play: META, COST | market filter off (SPY 720.50 vs open 722.82 / VWAP 722.09) | trades today 2/2
+2026-12-08 [16:45:21] 11:45 ET | in play: META, COST | market filter off (SPY 720.78 vs open 722.82 / VWAP 722.08) | trades today 2/2
+2026-12-08 [16:45:52] 11:45 ET | in play: META, COST | market filter off (SPY 720.78 vs open 722.82 / VWAP 722.08) | trades today 2/2
+2026-12-08 [16:46:24] 11:46 ET | in play: META, COST | market filter off (SPY 720.78 vs open 722.82 / VWAP 722.08) | trades today 2/2
+2026-12-08 [16:46:55] 11:46 ET | in play: META, COST | market filter off (SPY 720.78 vs open 722.82 / VWAP 722.08) | trades today 2/2
+2026-12-08 [16:47:26] 11:47 ET | in play: META, COST | market filter off (SPY 720.78 vs open 722.82 / VWAP 722.08) | trades today 2/2
+2026-12-08 [16:47:57] 11:47 ET | in play: META, COST | market filter off (SPY 720.78 vs open 722.82 / VWAP 722.08) | trades today 2/2
+2026-12-08 [16:48:28] 11:48 ET | in play: META, COST | market filter off (SPY 720.78 vs open 722.82 / VWAP 722.08) | trades today 2/2
+2026-12-08 [16:48:59] 11:48 ET | in play: META, COST | market filter off (SPY 720.78 vs open 722.82 / VWAP 722.08) | trades today 2/2
+2026-12-08 [16:49:30] 11:49 ET | in play: META, COST | market filter off (SPY 720.78 vs open 722.82 / VWAP 722.08) | trades today 2/2
+2026-12-08 [16:50:01] 11:50 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:50:32] 11:50 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:51:03] 11:51 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:51:34] 11:51 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:52:06] 11:52 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:52:37] 11:52 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:53:08] 11:53 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:53:39] 11:53 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:54:10] 11:54 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:54:41] 11:54 ET | in play: META, COST | market filter off (SPY 721.00 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [16:55:13] 11:55 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [16:55:44] 11:55 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [16:56:15] 11:56 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [16:56:46] 11:56 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [16:57:17] 11:57 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [16:57:48] 11:57 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [16:58:19] 11:58 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [16:58:50] 11:58 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [16:59:21] 11:59 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [16:59:52] 11:59 ET | in play: META, COST | market filter off (SPY 721.95 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:00:24] 12:00 ET | in play: META, COST | market filter off (SPY 721.81 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:00:55] 12:00 ET | in play: META, COST | market filter off (SPY 721.81 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:01:26] 12:01 ET | in play: META, COST | market filter off (SPY 721.81 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:01:57] 12:01 ET | in play: META, COST | market filter off (SPY 721.81 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:02:28] 12:02 ET | in play: META, COST | market filter off (SPY 721.81 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:02:59] 12:02 ET | in play: META, COST | market filter off (SPY 721.81 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:03:30] 12:03 ET | in play: META, COST | market filter off (SPY 721.81 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:04:01] 12:04 ET | in play: META, COST | market filter off (SPY 721.81 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:04:33] 12:04 ET | in play: META, COST | market filter off (SPY 721.81 vs open 722.82 / VWAP 722.02) | trades today 2/2
+2026-12-08 [17:05:04] 12:05 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:05:35] 12:05 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:06:06] 12:06 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:06:37] 12:06 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:07:08] 12:07 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:07:39] 12:07 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:08:10] 12:08 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:08:47] 12:08 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:09:18] 12:09 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:09:49] 12:09 ET | in play: META, COST | market filter off (SPY 722.06 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:10:21] 12:10 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:10:52] 12:10 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:11:23] 12:11 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:11:54] 12:11 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:12:25] 12:12 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:12:56] 12:12 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:13:28] 12:13 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:13:59] 12:13 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:14:30] 12:14 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:15:01] 12:15 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:15:32] 12:15 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:16:04] 12:16 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:16:35] 12:16 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:17:06] 12:17 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:17:37] 12:17 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:18:08] 12:18 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:18:39] 12:18 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:19:11] 12:19 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:19:42] 12:19 ET | in play: META, COST | market filter off (SPY 722.32 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:20:13] 12:20 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:20:44] 12:20 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:21:16] 12:21 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:21:47] 12:21 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:22:18] 12:22 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:22:49] 12:22 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:23:20] 12:23 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:23:52] 12:23 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:24:23] 12:24 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:24:54] 12:24 ET | in play: META, COST | market filter off (SPY 722.28 vs open 722.82 / VWAP 722.03) | trades today 2/2
+2026-12-08 [17:25:25] 12:25 ET | in play: META, COST | market filter off (SPY 722.26 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:25:57] 12:25 ET | in play: META, COST | market filter off (SPY 722.26 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:26:28] 12:26 ET | in play: META, COST | market filter off (SPY 722.26 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:26:59] 12:26 ET | in play: META, COST | market filter off (SPY 722.26 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:27:30] 12:27 ET | in play: META, COST | market filter off (SPY 722.26 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:28:01] 12:28 ET | in play: META, COST | market filter off (SPY 722.26 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:28:32] 12:28 ET | in play: META, COST | market filter off (SPY 722.26 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:29:04] 12:29 ET | in play: META, COST | market filter off (SPY 722.26 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:29:35] 12:29 ET | in play: META, COST | market filter off (SPY 722.26 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:30:06] 12:30 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:30:37] 12:30 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:31:09] 12:31 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:31:40] 12:31 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:32:11] 12:32 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:32:42] 12:32 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:33:13] 12:33 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:33:44] 12:33 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:34:16] 12:34 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:34:47] 12:34 ET | in play: META, COST | market filter off (SPY 721.93 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:35:18] 12:35 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:35:49] 12:35 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:36:20] 12:36 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:36:51] 12:36 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:37:23] 12:37 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:37:54] 12:37 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:38:25] 12:38 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:38:56] 12:38 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:39:27] 12:39 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:39:58] 12:39 ET | in play: META, COST | market filter off (SPY 722.10 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:40:29] 12:40 ET | in play: META, COST | market filter off (SPY 722.45 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:41:01] 12:40 ET | in play: META, COST | market filter off (SPY 722.45 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:41:32] 12:41 ET | in play: META, COST | market filter off (SPY 722.45 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:42:03] 12:42 ET | in play: META, COST | market filter off (SPY 722.45 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:42:34] 12:42 ET | in play: META, COST | market filter off (SPY 722.45 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:43:05] 12:43 ET | in play: META, COST | market filter off (SPY 722.45 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:43:36] 12:43 ET | in play: META, COST | market filter off (SPY 722.45 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:44:07] 12:44 ET | in play: META, COST | market filter off (SPY 722.45 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:44:39] 12:44 ET | in play: META, COST | market filter off (SPY 722.45 vs open 722.82 / VWAP 722.04) | trades today 2/2
+2026-12-08 [17:45:10] 12:45 ET | in play: META, COST | market filter off (SPY 722.64 vs open 722.82 / VWAP 722.05) | trades today 2/2
+2026-12-08 [17:45:42] 12:45 ET | in play: META, COST | market filter off (SPY 722.64 vs open 722.82 / VWAP 722.05) | trades today 2/2
+2026-12-08 [17:46:13] 12:46 ET | in play: META, COST | market filter off (SPY 722.64 vs open 722.82 / VWAP 722.05) | trades today 2/2
+2026-12-08 [17:46:43] Reached the 340-minute run limit.
+2026-12-08 [17:46:45] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
