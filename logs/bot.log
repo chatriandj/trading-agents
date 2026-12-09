@@ -9087,3 +9087,591 @@ TimeoutError: The read operation timed out
 2026-12-08 [20:50:54] Risk manager: closing all positions before the bell.
 2026-12-08 [21:00:05] Market closed. Next open: 2026-12-09 09:30 ET
 2026-12-08 [21:00:05] No more trading today. Shutting down until the next scheduled start.
+2026-12-09 [12:40:52] Connected (strategy v2: stocks in play). Paper equity 100,107.88 | bot budget 10,000 | $50 risk per trade
+2026-12-09 [12:40:53] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [12:45:53] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [12:50:53] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [12:55:53] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:00:53] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:05:53] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:10:53] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:15:53] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:20:54] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:25:54] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:30:54] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:35:54] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:40:54] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:45:54] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:50:54] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [13:55:55] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [14:00:55] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [14:05:55] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [14:10:55] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [14:15:55] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [14:20:55] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [14:25:56] Market closed. Next open: 2026-12-09 09:30 ET
+2026-12-09 [14:30:02] NEWS [+] ORCL: Oracle Commodity Holding Corp. Receives TSX Venture Exchange Approval for Amended Royalty Agreement
+2026-12-09 [14:30:02] NEWS [ ] TSLA: Arete Initiates Coverage on Tesla with Neutral Rating
+2026-12-09 [14:30:02] NEWS [ ] NVDA: NVIDIA and Nokia Advance Distributed Intelligence Networks
+2026-12-09 [14:30:02] NEWS [ ] META: Meta Launches New Instagram Parental Alerts to Combat Sextortion
+2026-12-09 [14:30:02] NEWS [+] MU: RBC Cuts Price Target on Micron Technology to $1,000 From $1,500
+2026-12-09 [14:30:02] NEWS [ ] MSFT: Nvidia, OpenAI, and Microsoft Form Consortium for AI Agents
+2026-12-09 [14:30:02] NEWS [ ] NVDA: Nokia and SK Telecom Advance AI-RAN Collaboration Using NVIDIA Technology
+2026-12-09 [14:30:02] NEWS [+] UBER: Uber Eats and Roots Announce On-Demand Delivery Partnership
+2026-12-09 [14:30:02] NEWS [-] UBER: Arete Research Downgrades Uber Technologies to Sell
+2026-12-09 [14:30:02] NEWS [ ] UBER: Uber Releases 'Uber Atlas 2026' Report for Germany
+2026-12-09 [14:30:02] NEWS [ ] AMZN: Stifel Initiates Coverage on Amazon with Buy Rating
+2026-12-09 [14:30:02] NEWS [ ] META: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising
+2026-12-09 [14:30:02] NEWS [ ] ORCL: Truist Initiates Oracle at Buy With $150 Price Target
+2026-12-09 [14:30:02] NEWS [ ] AAPL: Apple Restores Services Following Brief Outage
+2026-12-09 [14:30:02] NEWS [ ] AAPL: Apple Challenges EU's $2 Billion Antitrust Fine
+2026-12-09 [14:30:02] NEWS [ ] MU: Micron Appoints Lu Donghui as Senior Vice President of Global Manufacturing Expansion
+2026-12-09 [14:30:02] NEWS [ ] TSLA: Tesla CFO Vaibhav Taneja Sells Shares
+2026-12-09 [14:30:02] NEWS [ ] META: Meta Board Updates Officer Designation for CTO Andrew Bosworth
+2026-12-09 [14:30:02] NEWS [ ] CRM: Salesforce Reports Third-Quarter Fiscal 2027 Financial Results
+2026-12-09 [14:30:02] NEWS [ ] SHOP: Maestra.io and Dataships Launch Integration for Shopify Merchants
+2026-12-09 [14:30:02] NEWS [ ] AAPL: Apple Developing Robotic Smart Display Device
+2026-12-09 [14:30:02] NEWS [+] AMZN: Amazon Tests New Delivery Robots in Austin, Texas
+2026-12-09 [14:30:02] NEWS [ ] TSLA: Tesla Announces 2026 Holiday Update Featuring FSD v15 and Grok Integration
+2026-12-09 [14:30:02] NEWS [ ] META: Meta Introduces Muse Ember 1.1 AI Model
+2026-12-09 [14:30:02] NEWS [-] NVDA: NVIDIA Cooperating with Law Enforcement and US Government
+2026-12-09 [14:30:02] NEWS [ ] AMD: AMD Announces Executive Appointments and Organizational Changes
+2026-12-09 [14:30:02] NEWS [ ] TSLA: Tesla Reputation Shows Recovery in Western Europe
+2026-12-09 [14:30:02] NEWS [ ] ORCL: Oracle Co-CEO Discusses AI Strategy and Political Climate
+2026-12-09 [14:30:02] NEWS [+] PLTR: Palantir Secures $300 Million AI Software Contract with Poland
+2026-12-09 [14:30:02] NEWS [ ] AAPL: Apple Launches Managed Financing for iPhone in South Africa
+2026-12-09 [14:30:02] NEWS [+] COIN: Oppenheimer Adjusts Price Target on Coinbase Global
+2026-12-09 [14:30:02] NEWS [ ] SMCI: Justice Department Charges Executive in Illegal China Trade Conspiracy
+2026-12-09 [14:30:02] NEWS [ ] NVDA: DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China
+2026-12-09 [14:30:02] NEWS [+] UBER: CVS Pharmacy and Uber Eats Launch Rewards Partnership
+2026-12-09 [14:30:02] NEWS [ ] UBER: Uber Invests in Brazilian Motorcycle Rental Platform Mottu
+2026-12-09 [14:30:02] NEWS [ ] ORCL: Stellar Cyber Joins Oracle Cloud Infrastructure (OCI) Security Solution Alliance
+2026-12-09 [14:30:02] NEWS [ ] TSLA: Tesla Shanghai Gigafactory Reaches 5 Million Vehicle Production Milestone
+2026-12-09 [14:30:02] NEWS [ ] TSLA: Departure of Tesla's Battery Production Chief
+2026-12-09 [14:30:02] NEWS [ ] AAPL: Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware
+2026-12-09 [14:30:02] NEWS [ ] INTC: Duality Technologies Collaborates with Intel and Red Hat on Sovereign AI
+2026-12-09 [14:30:02] NEWS [ ] NVDA: Reco Announces Integration with NVIDIA OpenShell
+2026-12-09 [14:30:02] NEWS [ ] MSFT: Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027
+2026-12-09 [14:30:02] NEWS [ ] META: Meta to End Nondisclosure Agreements With Government Officials for Data Center Projects
+2026-12-09 [14:30:02] NEWS [-] COIN: Coinbase Participates in Collaborative Anti-Fraud Sprint with UK Law Enforcement and Financial Insti
+2026-12-09 [14:30:02] NEWS [ ] NFLX: Netflix and Expedia Launch 'Going Places with Emily' Campaign
+2026-12-09 [14:30:02] NEWS [ ] CRM: SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce
+2026-12-09 [14:30:02] NEWS [+] TSLA: Tesla Receives Partial Regulatory Approval for Advanced Driver-Assistance Features in China
+2026-12-09 [14:30:02] NEWS [ ] MU: Micron Participates in Funding Round for Ceres
+2026-12-09 [14:30:02] NEWS [ ] BAC: BacTech Environmental Corporation Signs Letter of Intent with Taurus Metals for Potential Offtake of
+2026-12-09 [14:30:02] NEWS [ ] NKE: JPMorgan Adjusts Price Target on Nike to $35
+2026-12-09 [14:30:02] NEWS [ ] HOOD: Piper Sandler Adjusts Price Target on Robinhood Markets
+2026-12-09 [14:30:02] NEWS [ ] GM: General Motors Opens First Official Cadillac Dealership in Brazil
+2026-12-09 [14:30:02] NEWS [ ] WMT: Walmart-Backed PhonePe Reports First Consolidated Net Profit
+2026-12-09 [14:30:02] NEWS [ ] CVX: Chevron Commences Second 3D Seismic Campaign Offshore Uruguay
+2026-12-09 [14:30:02] NEWS [+] BAC: Bank of America Upgrades Neste to 'Buy'
+2026-12-09 [14:30:02] NEWS [ ] DIS: Distil plc Classified as AIM Rule 15 Cash Shell Following Subsidiary Administration
+2026-12-09 [14:30:02] NEWS [ ] GM: General Motors CEO Mary Barra Confirms No Immediate Retirement Plans
+2026-12-09 [14:30:02] NEWS [ ] HOOD: Robinhood Launches 'Private Client' Service for High-Net-Worth Investors
+2026-12-09 [14:30:02] NEWS [ ] XOM: ExxonMobil Assumes Control of Roraima Block Offshore Guyana
+2026-12-09 [14:30:02] NEWS [ ] DIS: Yogi Launches Disney-Inspired Tea Collection
+2026-12-09 [14:30:02] NEWS [ ] DIS: Swissôtel The Stamford Launches Disney-Themed High Tea
+2026-12-09 [14:30:02] NEWS [ ] SNAP: Insta360 Launches Snap Inspo Remote Bundle
+2026-12-09 [14:30:02] NEWS [-] PYPL: PayPal Participates in UK Collaborative Sprint to Combat Money Mule Activity
+2026-12-09 [14:30:02] NEWS [ ] JPM: JPMorgan Chase Declares Quarterly Dividend
+2026-12-09 [14:30:02] NEWS [ ] LCID: Lucid Reveals Next-Generation Midsize Vehicle Architecture and Atlas Drive Unit
+2026-12-09 [14:30:02] NEWS [-] BAC: Bank of America to Expand Scam and Fraud Education Program in 2027
+2026-12-09 [14:30:02] NEWS [ ] XOM: Fortinet to Host Investor Webcast on OT Security with ExxonMobil
+2026-12-09 [14:30:02] NEWS [ ] NKE: BofA Securities Maintains Sell Rating on Nike
+2026-12-09 [14:30:02] NEWS [ ] NKE: UBS Maintains Neutral Rating on Nike, Lowers Price Target to $33
+2026-12-09 [14:30:02] NEWS [ ] WMT: Walmart Reports Increased Conversion Rates from AI Shopping Agents
+2026-12-09 [14:30:02] NEWS [ ] GM: General Motors Battery Supplier Resumes Production Following Cyberattack
+2026-12-09 [14:30:02] NEWS [ ] BAC: Banks Under Regulatory Scrutiny Over AI Agent Liability
+2026-12-09 [14:30:02] NEWS [ ] F: Ford and Ford Philanthropy Achieve 'Mission Leader' Status with American Red Cross
+2026-12-09 [14:30:02] NEWS [-] F: McCune Law Group Files Class Action Against Ford Over Carbon Monoxide Risk
+2026-12-09 [14:30:02] NEWS [ ] RIVN: Rivian Announces Upcoming 'Point to Point' Hands-Free Navigation Feature
+2026-12-09 [14:30:02] NEWS [ ] JPM: JPMorgan Chase Investigates Alleged Dark Web Data Leak
+2026-12-09 [14:30:02] NEWS [-] PYPL: PayPal Files Counterclaim Against Tongtuo Technology in Singapore High Court
+2026-12-09 [14:30:02] NEWS [ ] CVX: Chevron CEO Discusses U.S. Shale Outlook and Data Center Construction
+2026-12-09 [14:30:02] NEWS [ ] BA: Boeing Reports November 2026 Delivery and Order Figures
+2026-12-09 [14:30:02] NEWS [ ] COST: My Arcade Launches NAMCO LEGENDARY Micro Player Max Exclusively at Costco
+2026-12-09 [14:30:02] NEWS [ ] HOOD: BofA Adjusts Price Target on Robinhood Markets
+2026-12-09 [14:30:02] NEWS [ ] NKE: BofA Reports Nike Facing Fiscal Q2 Sales Slump in China
+2026-12-09 [14:30:02] NEWS [+] CVX: SLB Awarded Contracts to Support Chevron Joint Ventures' Drilling Program in Venezuela
+2026-12-09 [14:30:02] NEWS [ ] BA: AerCap and Korean Air Sign Lease Agreements for Two Boeing 777-300ERSF Freighters
+2026-12-09 [14:30:02] NEWS [+] BAC: 2026 Bank of America Chicago Marathon Sets New Charity Record
+2026-12-09 [14:30:02] NEWS [ ] WMT: Loacker Launches Strawberry Quadratini at Walmart
+2026-12-09 [14:30:02] NEWS [ ] CVX: Chevron CEO Signals Potential Slowdown in Data Center Development
+2026-12-09 [14:30:02] NEWS [-] F: Ford Under Investigation Following Large-Scale Vehicle Recall and Sales Decline
+2026-12-09 [14:30:02] NEWS [+] NKE: LiftHER Announces Partnership with Nike Strength
+2026-12-09 [14:30:02] NEWS [ ] WMT: Fiserv Launches Real-Time Pay by Bank for Walmart Customers
+2026-12-09 [14:30:05] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-09 [14:30:07] 09:30 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:30:38] 09:30 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:31:09] 09:31 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:31:39] 09:31 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:32:09] NEWS [ ] COIN: Coinbase Joins Tempo's Post-Quantum Readiness Group
+2026-12-09 [14:32:09] NEWS [ ] UBER: Uber Appoints Martin Essl as General Manager for Austria and Switzerland
+2026-12-09 [14:32:09] NEWS [ ] RIVN: Rivian Hosts Annual Autonomy & AI Day
+2026-12-09 [14:32:09] NEWS [ ] HOOD: Bruce Markets Launches Continuous Weekend U.S. Equities Trading with Robinhood Support
+2026-12-09 [14:32:09] NEWS [ ] PYPL: Tutorela Partners with PayPal to Streamline Payment Processing for Tutors
+2026-12-09 [14:32:09] NEWS [ ] WMT: M&M'S POP'd Brownie Crunch Launch at Walmart
+2026-12-09 [14:32:10] 09:32 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:32:40] 09:32 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:33:10] 09:33 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:33:41] 09:33 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:34:11] NEWS [+] ORCL: Oppenheimer Adjusts Price Target on Oracle to $225
+2026-12-09 [14:34:11] 09:34 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:34:41] 09:34 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-09 [14:35:11] Scanner: today's stocks in play: RIVN 5.5x, MU 2.7x
+2026-12-09 [14:35:12] 09:35 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:35:42] 09:35 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:36:12] 09:36 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:36:42] 09:36 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:37:12] 09:37 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:37:43] 09:37 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:38:13] 09:38 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:38:43] 09:38 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:39:13] 09:39 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:39:44] 09:39 ET | in play: RIVN, MU | market filter ON (SPY 724.22 vs open 722.53 / VWAP 723.55) | trades today 0/2
+2026-12-09 [14:40:16] BUY 1 MU @~700.51 stop 664.23 target 809.37 | 1 sh, risking $36.28 (0.36% of budget)
+2026-12-09 [14:40:16] 09:40 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 0/2
+2026-12-09 [14:40:46] 09:40 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 1/2
+2026-12-09 [14:41:16] 09:41 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 1/2
+2026-12-09 [14:41:47] 09:41 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 1/2
+2026-12-09 [14:42:18] 09:42 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 1/2
+2026-12-09 [14:42:48] 09:42 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 1/2
+2026-12-09 [14:43:18] 09:43 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 1/2
+2026-12-09 [14:43:49] 09:43 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 1/2
+2026-12-09 [14:44:19] 09:44 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 1/2
+2026-12-09 [14:44:49] 09:44 ET | in play: RIVN, MU | market filter ON (SPY 724.66 vs open 722.53 / VWAP 723.92) | trades today 1/2
+2026-12-09 [14:45:21] 09:45 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:45:51] 09:45 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:46:21] 09:46 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:46:52] 09:46 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:47:22] 09:47 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:47:52] 09:47 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:48:22] 09:48 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:48:53] 09:48 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:49:23] 09:49 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:49:53] 09:49 ET | in play: RIVN, MU | market filter ON (SPY 726.00 vs open 722.53 / VWAP 724.55) | trades today 1/2
+2026-12-09 [14:50:23] 09:50 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:50:54] 09:50 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:51:24] 09:51 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:51:54] 09:51 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:52:24] 09:52 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:52:55] 09:52 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:53:25] 09:53 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:53:55] 09:53 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:54:25] 09:54 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:54:56] 09:54 ET | in play: RIVN, MU | market filter ON (SPY 726.72 vs open 722.53 / VWAP 725.25) | trades today 1/2
+2026-12-09 [14:55:26] 09:55 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [14:55:56] 09:55 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [14:56:26] 09:56 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [14:56:57] 09:56 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [14:57:27] 09:57 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [14:57:57] 09:57 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [14:58:27] 09:58 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [14:58:58] 09:58 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [14:59:28] 09:59 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [14:59:58] 09:59 ET | in play: RIVN, MU | market filter ON (SPY 727.08 vs open 722.53 / VWAP 725.44) | trades today 1/2
+2026-12-09 [15:00:29] 10:00 ET | in play: RIVN, MU | market filter ON (SPY 727.14 vs open 722.53 / VWAP 725.55) | trades today 1/2
+2026-12-09 [15:01:02] 10:00 ET | in play: RIVN, MU | market filter ON (SPY 727.14 vs open 722.53 / VWAP 725.55) | trades today 1/2
+2026-12-09 [15:01:32] 10:01 ET | in play: RIVN, MU | market filter ON (SPY 727.14 vs open 722.53 / VWAP 725.55) | trades today 1/2
+2026-12-09 [15:02:03] 10:02 ET | in play: RIVN, MU | market filter ON (SPY 727.14 vs open 722.53 / VWAP 725.55) | trades today 1/2
+2026-12-09 [15:02:33] 10:02 ET | in play: RIVN, MU | market filter ON (SPY 727.14 vs open 722.53 / VWAP 725.55) | trades today 1/2
+2026-12-09 [15:03:04] 10:03 ET | in play: RIVN, MU | market filter ON (SPY 727.14 vs open 722.53 / VWAP 725.55) | trades today 1/2
+2026-12-09 [15:03:34] 10:03 ET | in play: RIVN, MU | market filter ON (SPY 727.14 vs open 722.53 / VWAP 725.55) | trades today 1/2
+2026-12-09 [15:04:05] 10:04 ET | in play: RIVN, MU | market filter ON (SPY 727.14 vs open 722.53 / VWAP 725.55) | trades today 1/2
+2026-12-09 [15:04:35] 10:04 ET | in play: RIVN, MU | market filter ON (SPY 727.14 vs open 722.53 / VWAP 725.55) | trades today 1/2
+2026-12-09 [15:05:06] 10:05 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:05:36] 10:05 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:06:07] 10:06 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:06:37] 10:06 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:07:07] 10:07 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:07:38] 10:07 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:08:08] 10:08 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:08:39] 10:08 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:09:09] 10:09 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:09:39] 10:09 ET | in play: RIVN, MU | market filter ON (SPY 726.58 vs open 722.53 / VWAP 725.64) | trades today 1/2
+2026-12-09 [15:10:10] 10:10 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:10:40] 10:10 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:11:11] 10:11 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:11:41] 10:11 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:12:11] 10:12 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:12:42] 10:12 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:13:12] 10:13 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:13:42] 10:13 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:14:13] 10:14 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:14:43] 10:14 ET | in play: RIVN, MU | market filter ON (SPY 727.47 vs open 722.53 / VWAP 725.71) | trades today 1/2
+2026-12-09 [15:15:15] 10:15 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:15:45] 10:15 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:16:15] 10:16 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:16:46] 10:16 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:17:16] 10:17 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:17:46] 10:17 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:18:16] 10:18 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:18:47] 10:18 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:19:17] 10:19 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:19:47] 10:19 ET | in play: RIVN, MU | market filter ON (SPY 726.99 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:20:17] 10:20 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:20:48] 10:20 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:21:18] 10:21 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:21:48] 10:21 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:22:19] 10:22 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:22:49] 10:22 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:23:19] 10:23 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:23:50] 10:23 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:24:20] 10:24 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:24:50] 10:24 ET | in play: RIVN, MU | market filter ON (SPY 725.89 vs open 722.53 / VWAP 725.87) | trades today 1/2
+2026-12-09 [15:25:20] 10:25 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:25:51] 10:25 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:26:21] 10:26 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:26:51] 10:26 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:27:21] 10:27 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:27:52] 10:27 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:28:23] 10:28 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:28:53] 10:28 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:29:24] 10:29 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:29:54] 10:29 ET | in play: RIVN, MU | market filter off (SPY 725.59 vs open 722.53 / VWAP 725.86) | trades today 1/2
+2026-12-09 [15:30:25] 10:30 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:30:56] 10:30 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:31:26] 10:31 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:31:56] 10:31 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:32:27] 10:32 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:32:57] 10:32 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:33:27] 10:33 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:33:58] 10:33 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:34:28] 10:34 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:34:59] 10:34 ET | in play: RIVN, MU | market filter off (SPY 724.70 vs open 722.53 / VWAP 725.79) | trades today 1/2
+2026-12-09 [15:35:30] 10:35 ET | in play: RIVN, MU | market filter off (SPY 723.85 vs open 722.53 / VWAP 725.66) | trades today 1/2
+2026-12-09 [15:36:01] 10:36 ET | in play: RIVN, MU | market filter off (SPY 723.85 vs open 722.53 / VWAP 725.66) | trades today 1/2
+2026-12-09 [15:36:31] 10:36 ET | in play: RIVN, MU | market filter off (SPY 723.85 vs open 722.53 / VWAP 725.66) | trades today 1/2
+2026-12-09 [15:37:02] 10:37 ET | in play: RIVN, MU | market filter off (SPY 723.85 vs open 722.53 / VWAP 725.66) | trades today 1/2
+2026-12-09 [15:37:33] 10:37 ET | in play: RIVN, MU | market filter off (SPY 723.85 vs open 722.53 / VWAP 725.66) | trades today 1/2
+2026-12-09 [15:38:03] 10:38 ET | in play: RIVN, MU | market filter off (SPY 723.85 vs open 722.53 / VWAP 725.66) | trades today 1/2
+2026-12-09 [15:38:34] 10:38 ET | in play: RIVN, MU | market filter off (SPY 723.85 vs open 722.53 / VWAP 725.66) | trades today 1/2
+2026-12-09 [15:39:04] 10:39 ET | in play: RIVN, MU | market filter off (SPY 723.85 vs open 722.53 / VWAP 725.66) | trades today 1/2
+2026-12-09 [15:39:35] 10:39 ET | in play: RIVN, MU | market filter off (SPY 723.85 vs open 722.53 / VWAP 725.66) | trades today 1/2
+2026-12-09 [15:40:05] 10:40 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:40:35] 10:40 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:41:06] 10:41 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:41:36] 10:41 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:42:07] 10:42 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:42:37] 10:42 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:43:07] 10:43 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:43:38] 10:43 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:44:09] 10:44 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:44:39] 10:44 ET | in play: RIVN, MU | market filter off (SPY 725.24 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:45:09] 10:45 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:45:40] 10:45 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:46:10] 10:46 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:46:40] 10:46 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:47:11] 10:47 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:47:41] 10:47 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:48:11] 10:48 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:48:42] 10:48 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:49:12] 10:49 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:49:43] 10:49 ET | in play: RIVN, MU | market filter off (SPY 725.35 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:50:13] 10:50 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:50:43] 10:50 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:51:14] 10:51 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:51:45] 10:51 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:52:15] 10:52 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:52:45] 10:52 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:53:15] 10:53 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:53:46] 10:53 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:54:16] 10:54 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:54:46] 10:54 ET | in play: RIVN, MU | market filter ON (SPY 725.74 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [15:55:17] 10:55 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:55:47] 10:55 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:56:18] 10:56 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:56:48] 10:56 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:57:18] 10:57 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:57:49] 10:57 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:58:19] 10:58 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:58:49] 10:58 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:59:20] 10:59 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [15:59:50] 10:59 ET | in play: RIVN, MU | market filter ON (SPY 725.68 vs open 722.53 / VWAP 725.60) | trades today 1/2
+2026-12-09 [16:00:21] 11:00 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:00:51] 11:00 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:01:22] 11:01 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:01:52] 11:01 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:02:22] NEWS [ ] AMZN: IBM and Amazon Web Services Announce IBM AWS Transformation Group
+2026-12-09 [16:02:22] NEWS [ ] JPM: JPMorgan Chase Reduces Voting Interest in Irish Residential Properties REIT
+2026-12-09 [16:02:23] 11:02 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:02:53] 11:02 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:03:23] NEWS [-] META: UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access
+2026-12-09 [16:03:23] NEWS [ ] META: Simply Launches 'Simply Sing' App for Meta Ray-Ban Smart Glasses
+2026-12-09 [16:03:23] NEWS [ ] HOOD: Piper Sandler Adjusts Robinhood Markets Price Target
+2026-12-09 [16:03:23] 11:03 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:03:54] 11:03 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:04:24] NEWS [ ] BA: Boeing to Distribute Layoff Notices Amid 737 Production Challenges
+2026-12-09 [16:04:24] 11:04 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:04:54] 11:04 ET | in play: RIVN, MU | market filter off (SPY 725.09 vs open 722.53 / VWAP 725.59) | trades today 1/2
+2026-12-09 [16:05:24] 11:05 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:05:55] 11:05 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:06:25] 11:06 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:06:55] 11:06 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:07:26] 11:07 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:07:56] 11:07 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:08:26] 11:08 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:08:57] 11:08 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:09:27] 11:09 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:09:57] 11:09 ET | in play: RIVN, MU | market filter off (SPY 725.31 vs open 722.53 / VWAP 725.58) | trades today 1/2
+2026-12-09 [16:10:27] 11:10 ET | in play: RIVN, MU | market filter off (SPY 725.13 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:10:58] 11:10 ET | in play: RIVN, MU | market filter off (SPY 725.13 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:11:28] 11:11 ET | in play: RIVN, MU | market filter off (SPY 725.13 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:11:58] 11:11 ET | in play: RIVN, MU | market filter off (SPY 725.13 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:12:28] 11:12 ET | in play: RIVN, MU | market filter off (SPY 725.13 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:12:59] 11:12 ET | in play: RIVN, MU | market filter off (SPY 725.13 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:13:29] 11:13 ET | in play: RIVN, MU | market filter off (SPY 725.13 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:14:00] 11:13 ET | in play: RIVN, MU | market filter off (SPY 725.13 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:14:30] 11:14 ET | in play: RIVN, MU | market filter off (SPY 725.13 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:15:01] 11:15 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:15:31] 11:15 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:16:02] 11:16 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:16:32] 11:16 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:17:02] 11:17 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:17:33] 11:17 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:18:03] 11:18 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:18:33] 11:18 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:19:04] 11:19 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:19:34] 11:19 ET | in play: RIVN, MU | market filter off (SPY 725.05 vs open 722.53 / VWAP 725.57) | trades today 1/2
+2026-12-09 [16:20:06] 11:20 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:20:36] 11:20 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:21:06] 11:21 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:21:37] 11:21 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:22:07] 11:22 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:22:38] 11:22 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:23:08] 11:23 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:23:38] 11:23 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:24:08] 11:24 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:24:39] 11:24 ET | in play: RIVN, MU | market filter off (SPY 725.04 vs open 722.53 / VWAP 725.54) | trades today 1/2
+2026-12-09 [16:25:09] 11:25 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:25:39] 11:25 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:26:10] 11:26 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:26:40] 11:26 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:27:10] 11:27 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:27:40] 11:27 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:28:11] 11:28 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:28:41] 11:28 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:29:11] 11:29 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:29:41] 11:29 ET | in play: RIVN, MU | market filter off (SPY 725.02 vs open 722.53 / VWAP 725.52) | trades today 1/2
+2026-12-09 [16:30:13] 11:30 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:30:43] 11:30 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:31:14] 11:31 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:31:44] 11:31 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:32:15] 11:32 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:32:45] 11:32 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:33:15] 11:33 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:33:46] 11:33 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:34:16] 11:34 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:34:46] 11:34 ET | in play: RIVN, MU | market filter off (SPY 724.37 vs open 722.53 / VWAP 725.50) | trades today 1/2
+2026-12-09 [16:35:16] 11:35 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:35:47] 11:35 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:36:17] 11:36 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:36:48] 11:36 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:37:18] 11:37 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:37:48] 11:37 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:38:19] 11:38 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:38:49] 11:38 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:39:20] 11:39 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:39:50] 11:39 ET | in play: RIVN, MU | market filter off (SPY 724.51 vs open 722.53 / VWAP 725.49) | trades today 1/2
+2026-12-09 [16:40:20] 11:40 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:40:50] 11:40 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:41:21] 11:41 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:41:51] 11:41 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:42:22] 11:42 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:42:52] 11:42 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:43:22] 11:43 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:43:52] 11:43 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:44:22] 11:44 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:44:53] 11:44 ET | in play: RIVN, MU | market filter off (SPY 724.65 vs open 722.53 / VWAP 725.47) | trades today 1/2
+2026-12-09 [16:45:23] 11:45 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:45:54] 11:45 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:46:24] 11:46 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:46:54] 11:46 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:47:24] 11:47 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:47:55] 11:47 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:48:25] 11:48 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:48:56] 11:48 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:49:26] 11:49 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:49:56] 11:49 ET | in play: RIVN, MU | market filter off (SPY 724.27 vs open 722.53 / VWAP 725.45) | trades today 1/2
+2026-12-09 [16:50:27] 11:50 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:50:57] 11:50 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:51:27] 11:51 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:51:58] 11:51 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:52:28] 11:52 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:52:58] 11:52 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:53:28] 11:53 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:53:59] 11:53 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:54:29] 11:54 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:54:59] 11:54 ET | in play: RIVN, MU | market filter off (SPY 723.93 vs open 722.53 / VWAP 725.42) | trades today 1/2
+2026-12-09 [16:55:29] 11:55 ET | in play: RIVN, MU | market filter off (SPY 723.63 vs open 722.53 / VWAP 725.38) | trades today 1/2
+2026-12-09 [16:56:00] 11:55 ET | in play: RIVN, MU | market filter off (SPY 723.63 vs open 722.53 / VWAP 725.38) | trades today 1/2
+2026-12-09 [16:56:30] 11:56 ET | in play: RIVN, MU | market filter off (SPY 723.63 vs open 722.53 / VWAP 725.38) | trades today 1/2
+2026-12-09 [16:57:00] 11:57 ET | in play: RIVN, MU | market filter off (SPY 723.63 vs open 722.53 / VWAP 725.38) | trades today 1/2
+2026-12-09 [16:57:31] 11:57 ET | in play: RIVN, MU | market filter off (SPY 723.63 vs open 722.53 / VWAP 725.38) | trades today 1/2
+2026-12-09 [16:58:01] 11:58 ET | in play: RIVN, MU | market filter off (SPY 723.63 vs open 722.53 / VWAP 725.38) | trades today 1/2
+2026-12-09 [16:58:31] 11:58 ET | in play: RIVN, MU | market filter off (SPY 723.63 vs open 722.53 / VWAP 725.38) | trades today 1/2
+2026-12-09 [16:59:02] 11:59 ET | in play: RIVN, MU | market filter off (SPY 723.63 vs open 722.53 / VWAP 725.38) | trades today 1/2
+2026-12-09 [16:59:32] 11:59 ET | in play: RIVN, MU | market filter off (SPY 723.63 vs open 722.53 / VWAP 725.38) | trades today 1/2
+2026-12-09 [17:00:04] 12:00 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:00:35] 12:00 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:01:06] 12:01 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:01:36] 12:01 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:02:06] 12:02 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:02:36] 12:02 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:03:07] 12:03 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:03:37] 12:03 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:04:08] 12:04 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:04:38] 12:04 ET | in play: RIVN, MU | market filter off (SPY 722.60 vs open 722.53 / VWAP 725.30) | trades today 1/2
+2026-12-09 [17:05:09] 12:05 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:05:39] 12:05 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:06:09] 12:06 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:06:39] 12:06 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:07:10] 12:07 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:07:40] 12:07 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:08:10] 12:08 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:08:41] 12:08 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:09:11] 12:09 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:09:41] 12:09 ET | in play: RIVN, MU | market filter off (SPY 722.93 vs open 722.53 / VWAP 725.22) | trades today 1/2
+2026-12-09 [17:10:12] 12:10 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:10:42] 12:10 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:11:12] 12:11 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:11:42] 12:11 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:12:13] 12:12 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:12:43] 12:12 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:13:14] 12:13 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:13:44] 12:13 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:14:14] 12:14 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:14:44] 12:14 ET | in play: RIVN, MU | market filter off (SPY 722.63 vs open 722.53 / VWAP 725.19) | trades today 1/2
+2026-12-09 [17:15:15] 12:15 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:15:45] 12:15 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:16:15] 12:16 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:16:46] 12:16 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:17:16] 12:17 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:17:46] 12:17 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:18:16] 12:18 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:18:47] 12:18 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:19:17] 12:19 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:19:47] 12:19 ET | in play: RIVN, MU | market filter off (SPY 722.78 vs open 722.53 / VWAP 725.12) | trades today 1/2
+2026-12-09 [17:20:18] 12:20 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:20:48] 12:20 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:21:19] 12:21 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:21:49] 12:21 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:22:19] 12:22 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:22:50] 12:22 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:23:20] 12:23 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:23:50] 12:23 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:24:21] 12:24 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:24:51] 12:24 ET | in play: RIVN, MU | market filter off (SPY 722.74 vs open 722.53 / VWAP 725.08) | trades today 1/2
+2026-12-09 [17:25:22] 12:25 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:25:52] 12:25 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:26:22] 12:26 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:26:53] 12:26 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:27:23] 12:27 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:27:53] 12:27 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:28:24] 12:28 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:28:54] 12:28 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:29:24] 12:29 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:29:55] 12:29 ET | in play: RIVN, MU | market filter off (SPY 723.61 vs open 722.53 / VWAP 725.03) | trades today 1/2
+2026-12-09 [17:30:26] 12:30 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:30:56] 12:30 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:31:26] 12:31 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:31:57] 12:31 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:32:27] NEWS [ ] COST: Costain Appoints Jonathan Wareham as Rail Sector Director
+2026-12-09 [17:32:27] 12:32 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:32:57] 12:32 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:33:28] 12:33 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:33:58] 12:33 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:34:28] 12:34 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:34:58] 12:34 ET | in play: RIVN, MU | market filter off (SPY 723.20 vs open 722.53 / VWAP 725.02) | trades today 1/2
+2026-12-09 [17:35:29] 12:35 ET | in play: RIVN, MU | market filter off (SPY 722.98 vs open 722.53 / VWAP 725.00) | trades today 1/2
+2026-12-09 [17:35:59] 12:35 ET | in play: RIVN, MU | market filter off (SPY 722.98 vs open 722.53 / VWAP 725.00) | trades today 1/2
+2026-12-09 [17:36:30] 12:36 ET | in play: RIVN, MU | market filter off (SPY 722.98 vs open 722.53 / VWAP 725.00) | trades today 1/2
+2026-12-09 [17:37:00] 12:37 ET | in play: RIVN, MU | market filter off (SPY 722.98 vs open 722.53 / VWAP 725.00) | trades today 1/2
+2026-12-09 [17:37:30] 12:37 ET | in play: RIVN, MU | market filter off (SPY 722.98 vs open 722.53 / VWAP 725.00) | trades today 1/2
+2026-12-09 [17:38:01] 12:38 ET | in play: RIVN, MU | market filter off (SPY 722.98 vs open 722.53 / VWAP 725.00) | trades today 1/2
+2026-12-09 [17:38:31] 12:38 ET | in play: RIVN, MU | market filter off (SPY 722.98 vs open 722.53 / VWAP 725.00) | trades today 1/2
+2026-12-09 [17:39:01] 12:39 ET | in play: RIVN, MU | market filter off (SPY 722.98 vs open 722.53 / VWAP 725.00) | trades today 1/2
+2026-12-09 [17:39:32] 12:39 ET | in play: RIVN, MU | market filter off (SPY 722.98 vs open 722.53 / VWAP 725.00) | trades today 1/2
+2026-12-09 [17:40:03] 12:40 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:40:33] 12:40 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:41:04] 12:41 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:41:34] 12:41 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:42:04] 12:42 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:42:34] 12:42 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:43:05] 12:43 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:43:35] 12:43 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:44:05] 12:44 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:44:36] 12:44 ET | in play: RIVN, MU | market filter off (SPY 722.97 vs open 722.53 / VWAP 724.97) | trades today 1/2
+2026-12-09 [17:45:07] 12:45 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:45:37] 12:45 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:46:08] 12:46 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:46:38] 12:46 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:47:08] 12:47 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:47:38] 12:47 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:48:09] 12:48 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:48:39] 12:48 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:49:09] 12:49 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:49:39] 12:49 ET | in play: RIVN, MU | market filter off (SPY 723.15 vs open 722.53 / VWAP 724.94) | trades today 1/2
+2026-12-09 [17:50:10] 12:50 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:50:40] 12:50 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:51:11] 12:51 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:51:41] 12:51 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:52:11] 12:52 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:52:42] 12:52 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:53:12] 12:53 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:53:42] 12:53 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:54:13] 12:54 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:54:44] 12:54 ET | in play: RIVN, MU | market filter off (SPY 723.05 vs open 722.53 / VWAP 724.93) | trades today 1/2
+2026-12-09 [17:55:14] 12:55 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [17:55:44] 12:55 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [17:56:15] 12:56 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [17:56:45] 12:56 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [17:57:15] 12:57 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [17:57:45] 12:57 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [17:58:16] 12:58 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [17:58:46] 12:58 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [17:59:16] 12:59 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [17:59:47] 12:59 ET | in play: RIVN, MU | market filter off (SPY 722.67 vs open 722.53 / VWAP 724.89) | trades today 1/2
+2026-12-09 [18:00:18] 13:00 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:00:49] 13:00 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:01:19] 13:01 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:01:50] 13:01 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:02:20] 13:02 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:02:51] 13:02 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:03:21] 13:03 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:03:51] 13:03 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:04:21] 13:04 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:04:52] 13:04 ET | in play: RIVN, MU | market filter off (SPY 722.21 vs open 722.53 / VWAP 724.87) | trades today 1/2
+2026-12-09 [18:05:22] 13:05 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:05:52] 13:05 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:06:23] 13:06 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:06:53] 13:06 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:07:24] 13:07 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:07:54] 13:07 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:08:24] 13:08 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:08:54] 13:08 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:09:25] 13:09 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:09:55] 13:09 ET | in play: RIVN, MU | market filter off (SPY 722.84 vs open 722.53 / VWAP 724.83) | trades today 1/2
+2026-12-09 [18:10:25] 13:10 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:10:55] 13:10 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:11:26] 13:11 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:11:56] 13:11 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:12:26] 13:12 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:12:56] 13:12 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:13:27] 13:13 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:13:57] 13:13 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:14:27] 13:14 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:14:58] 13:14 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.81) | trades today 1/2
+2026-12-09 [18:15:28] 13:15 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.73) | trades today 1/2
+2026-12-09 [18:15:59] 13:15 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.73) | trades today 1/2
+2026-12-09 [18:16:29] 13:16 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.73) | trades today 1/2
+2026-12-09 [18:16:59] 13:16 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.73) | trades today 1/2
+2026-12-09 [18:17:30] 13:17 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.73) | trades today 1/2
+2026-12-09 [18:18:00] 13:18 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.73) | trades today 1/2
+2026-12-09 [18:18:30] 13:18 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.73) | trades today 1/2
+2026-12-09 [18:19:01] 13:19 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.73) | trades today 1/2
+2026-12-09 [18:19:31] 13:19 ET | in play: RIVN, MU | market filter off (SPY 722.71 vs open 722.53 / VWAP 724.73) | trades today 1/2
+2026-12-09 [18:20:02] 13:20 ET | in play: RIVN, MU | market filter off (SPY 722.79 vs open 722.53 / VWAP 724.71) | trades today 1/2
+2026-12-09 [18:20:32] 13:20 ET | in play: RIVN, MU | market filter off (SPY 722.79 vs open 722.53 / VWAP 724.71) | trades today 1/2
+2026-12-09 [18:21:02] Reached the 340-minute run limit.
+2026-12-09 [18:21:04] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
