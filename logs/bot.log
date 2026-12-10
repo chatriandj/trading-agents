@@ -10615,3 +10615,390 @@ TimeoutError: The read operation timed out
 2026-12-10 [18:16:46] 13:16 ET | in play: SOFI, AVGO | market filter off (SPY 706.44 vs open 718.06 / VWAP 715.28) | trades today 2/2
 2026-12-10 [18:17:16] Reached the 340-minute run limit.
 2026-12-10 [18:17:18] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
+2026-12-10 [18:17:30] Connected (strategy v2: stocks in play). Paper equity 100,034.53 | bot budget 10,000 | $50 risk per trade
+2026-12-10 [18:17:30] NEWS [-] ORCL: Brilliant Integrates Hiring Intelligence with Oracle Fusion Cloud Recruiting
+2026-12-10 [18:17:30] NEWS [ ] AAPL: Apple Pay Support Returns to Walmart App and Website
+2026-12-10 [18:17:30] NEWS [ ] AMZN: BillingPlatform Launches AI-Native Billing Solution on AWS Marketplace
+2026-12-10 [18:17:30] NEWS [-] MSFT: Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability
+2026-12-10 [18:17:30] NEWS [ ] TSLA: Matthews International and Tesla Resolve Legal Dispute Over Battery Technology
+2026-12-10 [18:17:30] NEWS [ ] CRM: Salesforce Invests in Pulse Platform LLC
+2026-12-10 [18:17:30] NEWS [ ] UBER: Electrify America Launches 'Charge with Uber' Program
+2026-12-10 [18:17:30] NEWS [ ] NVDA: NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement
+2026-12-10 [18:17:30] NEWS [ ] AMZN: Displai Integrates POS-Powered Menu Boards with Amazon Signage Devices
+2026-12-10 [18:17:30] NEWS [ ] ORCL: Oracle Named a Leader in 2026 Gartner Magic Quadrant for CSP AI-Enabled Marketing and Sales Solution
+2026-12-10 [18:17:30] NEWS [ ] NVDA: NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks
+2026-12-10 [18:17:30] NEWS [ ] PLTR: Palantir Technologies Adds Thinking Machines Products to AI Platform
+2026-12-10 [18:17:30] NEWS [ ] ORCL: WEKA Validates AI Inference Performance on Oracle Cloud Infrastructure
+2026-12-10 [18:17:30] NEWS [ ] NVDA: NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia
+2026-12-10 [18:17:30] NEWS [+] SOFI: BofA Securities Upgrades SoFi Technologies to Neutral From Outperform
+2026-12-10 [18:17:30] NEWS [ ] INTC: Citigroup Adjusts Intel Price Target to $90
+2026-12-10 [18:17:30] NEWS [ ] MU: Citigroup Adjusts Price Target on Micron Technology
+2026-12-10 [18:17:30] NEWS [-] SMCI: Whistleblower Lawsuit and Export Control Scrutiny Involving Supermicro
+2026-12-10 [18:17:30] NEWS [ ] AMD: Citigroup Adjusts Price Target on Advanced Micro Devices to $720
+2026-12-10 [18:17:30] NEWS [ ] MSFT: Microsoft President Brad Smith Calls for Stricter AI Safety Regulations
+2026-12-10 [18:17:30] NEWS [+] AMZN: Teamsters Union Urges New York City Council to Pass Delivery Protection Act
+2026-12-10 [18:17:30] NEWS [ ] AMZN: Amazon Reportedly Scaling Back Kindle Ebook Business in India
+2026-12-10 [18:17:30] NEWS [-] META: EU Top Court Rejects Meta's Appeals Over Information Requests in Facebook Investigations
+2026-12-10 [18:17:30] NEWS [ ] NFLX: Netflix Renews 'Black Doves' for Season Three
+2026-12-10 [18:17:30] NEWS [ ] ORCL: SolarWinds Expands Database Monitoring for Oracle Cloud Infrastructure
+2026-12-10 [18:17:30] NEWS [ ] MSFT: Microsoft Joins Net Zero Innovation Hub for Data Centers
+2026-12-10 [18:17:30] NEWS [ ] NFLX: Alden Ehrenreich Cast in Netflix Adaptation of 'The Corrections'
+2026-12-10 [18:17:30] NEWS [ ] NFLX: Netflix Confirms Release Date and Production Details for 'The One Piece' Anime Remake
+2026-12-10 [18:17:30] NEWS [ ] AMD: Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist
+2026-12-10 [18:17:30] NEWS [ ] MU: RBC Capital Markets Analyst Highlights DRAM Upcycle Durability for Micron
+2026-12-10 [18:17:30] NEWS [+] INTC: Intel Warns of Prolonged PC Industry Downturn
+2026-12-10 [18:17:30] NEWS [ ] NVDA: NVIDIA Files Quarterly Report with New Disclosures on Governance and Controls
+2026-12-10 [18:17:30] NEWS [+] AVGO: Broadcom Reports Fiscal Fourth-Quarter 2026 Financial Results and Announces $20 Billion Buyback Auth
+2026-12-10 [18:17:30] NEWS [ ] AVGO: Broadcom Reports Fiscal Q4 2026 Financial Results and Increases Dividend
+2026-12-10 [18:17:30] NEWS [ ] AMZN: FINTECH.TV Launches Programming on Amazon Fire TV
+2026-12-10 [18:17:30] NEWS [ ] AMZN: University of Arizona Signs Multiyear Broadcasting Agreement with Amazon
+2026-12-10 [18:17:30] NEWS [+] TSLA: German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System
+2026-12-10 [18:17:30] NEWS [ ] CRM: Salesforce Releases Seventh Edition of Small and Medium Business Trends Report
+2026-12-10 [18:17:30] NEWS [ ] ORCL: Oracle Collaborates with NATO DIANA on AI-Enabled Defense Innovation
+2026-12-10 [18:17:30] NEWS [ ] SMCI: Supermicro Clarifies Position Regarding DOJ Superseding Indictment
+2026-12-10 [18:17:30] NEWS [+] MU: Micron Technology Share Repurchase Restrictions Expire
+2026-12-10 [18:17:30] NEWS [+] CRM: Google Cloud and Salesforce Announce 'Geminiforce' Strategic Partnership
+2026-12-10 [18:17:30] NEWS [ ] PLTR: Oracle and Palantir Collaborate on NATO AI Defense Solutions
+2026-12-10 [18:17:30] NEWS [ ] COIN: Coinbase Expands Coinbase One Credit Card Rewards Program
+2026-12-10 [18:17:30] NEWS [ ] UBER: Uber Launches Reusable Line of Credit for Eligible US Drivers and Couriers
+2026-12-10 [18:17:30] NEWS [ ] SHOP: Zamp Named as a Shopify Preferred Partner for Fully Managed Sales Tax
+2026-12-10 [18:17:30] NEWS [ ] MSFT: Optimizely Integrates Microsoft AI Model to Enhance Marketing Workflows
+2026-12-10 [18:17:30] NEWS [ ] DIS: Disney+ Content to be Preserved in BFI National Archive
+2026-12-10 [18:17:30] NEWS [ ] DIS: Tigress Financial Raises Price Target on The Walt Disney Company
+2026-12-10 [18:17:30] NEWS [ ] DIS: Disney+ Announces Calvin Klein Docuseries
+2026-12-10 [18:17:30] NEWS [ ] JPM: JPMorgan Chase to Construct New London Headquarters in Canary Wharf
+2026-12-10 [18:17:30] NEWS [ ] NKE: Barclays Maintains Buy Rating and $42 Price Target for Nike
+2026-12-10 [18:17:30] NEWS [ ] CVX: Chevron Announces Refreshed Delo® Heavy-Duty Engine Oil Lineup
+2026-12-10 [18:17:30] NEWS [ ] PYPL: PayPal Commits to Publishing Quantum Security Roadmap
+2026-12-10 [18:17:30] NEWS [ ] JPM: JPMorgan Chase & Co. Increases Stake in GB Group PLC
+2026-12-10 [18:17:30] NEWS [ ] NKE: Nike Partners with Virgil Abloh Foundation for 'Virgil Abloh: the codes' Exhibition
+2026-12-10 [18:17:30] NEWS [ ] GM: General Motors Joins UMTRI's SAFETI Program for Intersection Safety
+2026-12-10 [18:17:30] NEWS [-] BA: Boeing Reassures 737 Max Production Targets Amid Layoffs
+2026-12-10 [18:17:30] NEWS [ ] JPM: JPMorgan Chase Forecasts 2027 Expenses
+2026-12-10 [18:17:30] NEWS [ ] JPM: JPMorgan Chase Reaches 400,000 Clients in Germany
+2026-12-10 [18:17:30] NEWS [+] BAC: Bank of America Participates in Acquisition of GM3 High-Yield Bond
+2026-12-10 [18:17:30] NEWS [ ] JPM: JPMorgan CEO Jamie Dimon Discusses Infrastructure Protection with President-Elect Trump
+2026-12-10 [18:17:30] NEWS [ ] WMT: Base Power Announces $500 Million Tax Equity Investment With Walmart
+2026-12-10 [18:17:30] NEWS [ ] JPM: JPMorgan Chase Reduces Stake in Nextdc
+2026-12-10 [18:17:30] NEWS [ ] MARA: Long Ridge Energy LLC Announces Third Quarter 2026 Investor Call
+2026-12-10 [18:17:30] NEWS [ ] BAC: Bank of America Facilitates $200 Million Refinancing for Allegiant Stadium
+2026-12-10 [18:17:30] NEWS [ ] SNAP: Guggenheim Maintains Hold Rating on Snap Inc.
+2026-12-10 [18:17:30] NEWS [ ] RIVN: Rivian Reveals Robotaxi SUV for Uber Network
+2026-12-10 [18:17:30] NEWS [ ] RIVN: Rivian Announces New Autonomous Driving and Vehicle Technology at 2026 Autonomy & AI Day
+2026-12-10 [18:17:30] NEWS [ ] COST: Hypershell Launches AI-Powered Exoskeletons at Costco
+2026-12-10 [18:17:30] NEWS [+] DIS: Disney+ and Record Cancel Second Season of Reality Show 'Casa do Patrão'
+2026-12-10 [18:17:33] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-10 [18:17:33] Scanner: today's stocks in play: SOFI 5.8x, AVGO 2.6x
+2026-12-10 [18:17:33] 13:17 ET | in play: SOFI, AVGO | market filter off (SPY 706.44 vs open 718.06 / VWAP 715.28) | trades today 2/2
+2026-12-10 [18:18:04] 13:18 ET | in play: SOFI, AVGO | market filter off (SPY 706.44 vs open 718.06 / VWAP 715.28) | trades today 2/2
+2026-12-10 [18:18:34] 13:18 ET | in play: SOFI, AVGO | market filter off (SPY 706.44 vs open 718.06 / VWAP 715.28) | trades today 2/2
+2026-12-10 [18:19:04] 13:19 ET | in play: SOFI, AVGO | market filter off (SPY 706.44 vs open 718.06 / VWAP 715.28) | trades today 2/2
+2026-12-10 [18:19:34] 13:19 ET | in play: SOFI, AVGO | market filter off (SPY 706.44 vs open 718.06 / VWAP 715.28) | trades today 2/2
+2026-12-10 [18:20:06] 13:20 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:20:36] 13:20 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:21:06] 13:21 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:21:37] 13:21 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:22:08] 13:22 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:22:38] 13:22 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:23:08] 13:23 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:23:38] 13:23 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:24:09] 13:24 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:24:39] 13:24 ET | in play: SOFI, AVGO | market filter off (SPY 707.20 vs open 718.06 / VWAP 715.19) | trades today 2/2
+2026-12-10 [18:25:09] 13:25 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:25:40] 13:25 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:26:10] 13:26 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:26:40] 13:26 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:27:11] 13:27 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:27:41] 13:27 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:28:11] 13:28 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:28:41] 13:28 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:29:12] 13:29 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:29:42] 13:29 ET | in play: SOFI, AVGO | market filter off (SPY 706.72 vs open 718.06 / VWAP 715.10) | trades today 2/2
+2026-12-10 [18:30:14] 13:30 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:30:44] 13:30 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:31:15] 13:31 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:31:45] 13:31 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:32:15] 13:32 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:32:46] 13:32 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:33:16] 13:33 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:33:46] 13:33 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:34:17] 13:34 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:34:47] 13:34 ET | in play: SOFI, AVGO | market filter off (SPY 705.87 vs open 718.06 / VWAP 714.95) | trades today 2/2
+2026-12-10 [18:35:18] 13:35 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:35:48] 13:35 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:36:18] 13:36 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:36:48] 13:36 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:37:19] 13:37 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:37:50] 13:37 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:38:20] 13:38 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:38:51] 13:38 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:39:21] 13:39 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:39:52] 13:39 ET | in play: SOFI, AVGO | market filter off (SPY 705.32 vs open 718.06 / VWAP 714.77) | trades today 2/2
+2026-12-10 [18:40:22] 13:40 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:40:52] 13:40 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:41:23] 13:41 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:41:53] 13:41 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:42:23] 13:42 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:42:54] 13:42 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:43:24] 13:43 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:43:54] 13:43 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:44:25] 13:44 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:44:55] 13:44 ET | in play: SOFI, AVGO | market filter off (SPY 705.46 vs open 718.06 / VWAP 714.61) | trades today 2/2
+2026-12-10 [18:45:25] 13:45 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:45:56] 13:45 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:46:26] 13:46 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:46:56] 13:46 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:47:27] 13:47 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:47:57] 13:47 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:48:27] 13:48 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:48:57] 13:48 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:49:28] 13:49 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:49:58] 13:49 ET | in play: SOFI, AVGO | market filter off (SPY 705.85 vs open 718.06 / VWAP 714.47) | trades today 2/2
+2026-12-10 [18:50:28] 13:50 ET | in play: SOFI, AVGO | market filter off (SPY 706.05 vs open 718.06 / VWAP 714.33) | trades today 2/2
+2026-12-10 [18:50:59] 13:50 ET | in play: SOFI, AVGO | market filter off (SPY 706.05 vs open 718.06 / VWAP 714.33) | trades today 2/2
+2026-12-10 [18:51:29] 13:51 ET | in play: SOFI, AVGO | market filter off (SPY 706.05 vs open 718.06 / VWAP 714.33) | trades today 2/2
+2026-12-10 [18:52:00] 13:51 ET | in play: SOFI, AVGO | market filter off (SPY 706.05 vs open 718.06 / VWAP 714.33) | trades today 2/2
+2026-12-10 [18:52:30] 13:52 ET | in play: SOFI, AVGO | market filter off (SPY 706.05 vs open 718.06 / VWAP 714.33) | trades today 2/2
+2026-12-10 [18:53:00] 13:53 ET | in play: SOFI, AVGO | market filter off (SPY 706.05 vs open 718.06 / VWAP 714.33) | trades today 2/2
+2026-12-10 [18:53:31] 13:53 ET | in play: SOFI, AVGO | market filter off (SPY 706.05 vs open 718.06 / VWAP 714.33) | trades today 2/2
+2026-12-10 [18:54:01] 13:54 ET | in play: SOFI, AVGO | market filter off (SPY 706.05 vs open 718.06 / VWAP 714.33) | trades today 2/2
+2026-12-10 [18:54:32] 13:54 ET | in play: SOFI, AVGO | market filter off (SPY 706.05 vs open 718.06 / VWAP 714.33) | trades today 2/2
+2026-12-10 [18:55:02] 13:55 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [18:55:33] 13:55 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [18:56:04] 13:56 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [18:56:34] 13:56 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [18:57:04] 13:57 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [18:57:35] 13:57 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [18:58:05] 13:58 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [18:58:35] 13:58 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [18:59:06] 13:59 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [18:59:36] 13:59 ET | in play: SOFI, AVGO | market filter off (SPY 706.53 vs open 718.06 / VWAP 714.21) | trades today 2/2
+2026-12-10 [19:00:08] 14:00 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:00:39] 14:00 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:01:09] 14:01 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:01:39] 14:01 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:02:10] NEWS [ ] AMZN: New York City Council to Vote on Delivery Protection Act Affecting Amazon
+2026-12-10 [19:02:10] NEWS [-] GM: General Motors Announces Retooling Layoffs at Lansing Facilities
+2026-12-10 [19:02:10] NEWS [ ] WMT: Walmart and Walmart Foundation Commit $500,000 for Storm Response
+2026-12-10 [19:02:10] 14:02 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:02:40] 14:02 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:03:10] NEWS [ ] COIN: Coinbase Initiates Quantum-Resistant Migration for Custodial Assets
+2026-12-10 [19:03:10] NEWS [ ] F: Ford Expands Middle East Everest SUV Line-up
+2026-12-10 [19:03:10] NEWS [ ] JPM: Infleqtion and JPMorgan Chase Test Quantum Computing for Mortgage Pooling
+2026-12-10 [19:03:10] NEWS [ ] DIS: ESPN Appoints Rosalyn Durant to New Head of Sports Integration, Optimization and Innovation Role
+2026-12-10 [19:03:11] 14:03 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:03:41] 14:03 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:04:11] 14:04 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:04:42] 14:04 ET | in play: SOFI, AVGO | market filter off (SPY 706.37 vs open 718.06 / VWAP 714.10) | trades today 2/2
+2026-12-10 [19:05:12] 14:05 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:05:43] 14:05 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:06:13] 14:06 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:06:43] 14:06 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:07:14] 14:07 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:07:44] 14:07 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:08:15] 14:08 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:08:45] 14:08 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:09:15] 14:09 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:09:46] 14:09 ET | in play: SOFI, AVGO | market filter off (SPY 705.86 vs open 718.06 / VWAP 714.01) | trades today 2/2
+2026-12-10 [19:10:17] 14:10 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:10:47] 14:10 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:11:18] 14:11 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:11:48] 14:11 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:12:19] 14:12 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:12:49] 14:12 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:13:19] 14:13 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:13:50] 14:13 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:14:20] 14:14 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:14:50] 14:14 ET | in play: SOFI, AVGO | market filter off (SPY 706.04 vs open 718.06 / VWAP 713.90) | trades today 2/2
+2026-12-10 [19:15:21] 14:15 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:15:51] 14:15 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:16:22] 14:16 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:16:52] 14:16 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:17:22] 14:17 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:17:53] 14:17 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:18:23] 14:18 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:18:53] 14:18 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:19:24] 14:19 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:19:54] 14:19 ET | in play: SOFI, AVGO | market filter off (SPY 705.21 vs open 718.06 / VWAP 713.81) | trades today 2/2
+2026-12-10 [19:20:25] 14:20 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:20:55] 14:20 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:21:25] 14:21 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:21:56] 14:21 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:22:26] 14:22 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:22:56] 14:22 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:23:27] 14:23 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:23:57] 14:23 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:24:27] 14:24 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:24:58] 14:24 ET | in play: SOFI, AVGO | market filter off (SPY 705.39 vs open 718.06 / VWAP 713.75) | trades today 2/2
+2026-12-10 [19:25:28] 14:25 ET | in play: SOFI, AVGO | market filter off (SPY 706.61 vs open 718.06 / VWAP 713.70) | trades today 2/2
+2026-12-10 [19:25:58] 14:25 ET | in play: SOFI, AVGO | market filter off (SPY 706.61 vs open 718.06 / VWAP 713.70) | trades today 2/2
+2026-12-10 [19:26:29] 14:26 ET | in play: SOFI, AVGO | market filter off (SPY 706.61 vs open 718.06 / VWAP 713.70) | trades today 2/2
+2026-12-10 [19:26:59] 14:26 ET | in play: SOFI, AVGO | market filter off (SPY 706.61 vs open 718.06 / VWAP 713.70) | trades today 2/2
+2026-12-10 [19:27:29] 14:27 ET | in play: SOFI, AVGO | market filter off (SPY 706.61 vs open 718.06 / VWAP 713.70) | trades today 2/2
+2026-12-10 [19:28:00] 14:27 ET | in play: SOFI, AVGO | market filter off (SPY 706.61 vs open 718.06 / VWAP 713.70) | trades today 2/2
+2026-12-10 [19:28:30] 14:28 ET | in play: SOFI, AVGO | market filter off (SPY 706.61 vs open 718.06 / VWAP 713.70) | trades today 2/2
+2026-12-10 [19:29:01] 14:29 ET | in play: SOFI, AVGO | market filter off (SPY 706.61 vs open 718.06 / VWAP 713.70) | trades today 2/2
+2026-12-10 [19:29:31] 14:29 ET | in play: SOFI, AVGO | market filter off (SPY 706.61 vs open 718.06 / VWAP 713.70) | trades today 2/2
+2026-12-10 [19:30:03] 14:30 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:30:34] 14:30 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:31:04] 14:31 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:31:35] 14:31 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:32:05] 14:32 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:32:36] 14:32 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:33:06] 14:33 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:33:36] 14:33 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:34:07] 14:34 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:34:37] 14:34 ET | in play: SOFI, AVGO | market filter off (SPY 706.69 vs open 718.06 / VWAP 713.62) | trades today 2/2
+2026-12-10 [19:35:08] 14:35 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:35:38] 14:35 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:36:08] 14:36 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:36:39] 14:36 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:37:09] 14:37 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:37:39] 14:37 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:38:10] 14:38 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:38:40] 14:38 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:39:11] 14:39 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:39:41] 14:39 ET | in play: SOFI, AVGO | market filter off (SPY 707.50 vs open 718.06 / VWAP 713.54) | trades today 2/2
+2026-12-10 [19:40:12] 14:40 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:40:42] 14:40 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:41:13] 14:41 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:41:43] 14:41 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:42:13] 14:42 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:42:44] 14:42 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:43:14] 14:43 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:43:44] 14:43 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:44:15] 14:44 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:44:45] 14:44 ET | in play: SOFI, AVGO | market filter off (SPY 707.10 vs open 718.06 / VWAP 713.46) | trades today 2/2
+2026-12-10 [19:45:15] 14:45 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:45:46] 14:45 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:46:16] 14:46 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:46:47] 14:46 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:47:17] 14:47 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:47:47] 14:47 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:48:18] 14:48 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:48:48] 14:48 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:49:18] 14:49 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:49:49] 14:49 ET | in play: SOFI, AVGO | market filter off (SPY 706.01 vs open 718.06 / VWAP 713.30) | trades today 2/2
+2026-12-10 [19:50:19] 14:50 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:50:49] 14:50 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:51:20] 14:51 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:51:50] 14:51 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:52:21] 14:52 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:52:51] 14:52 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:53:21] 14:53 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:53:51] 14:53 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:54:22] 14:54 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:54:52] 14:54 ET | in play: SOFI, AVGO | market filter off (SPY 706.12 vs open 718.06 / VWAP 713.24) | trades today 2/2
+2026-12-10 [19:55:23] 14:55 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [19:55:53] 14:55 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [19:56:24] 14:56 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [19:56:54] 14:56 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [19:57:24] 14:57 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [19:57:54] 14:57 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [19:58:25] 14:58 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [19:58:55] 14:58 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [19:59:26] 14:59 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [19:59:56] 14:59 ET | in play: SOFI, AVGO | market filter off (SPY 706.14 vs open 718.06 / VWAP 713.17) | trades today 2/2
+2026-12-10 [20:00:27] 15:00 ET | in play: SOFI, AVGO | market filter off (SPY 705.38 vs open 718.06 / VWAP 713.09) | trades today 2/2
+2026-12-10 [20:00:57] 15:00 ET | in play: SOFI, AVGO | market filter off (SPY 705.38 vs open 718.06 / VWAP 713.09) | trades today 2/2
+2026-12-10 [20:01:27] 15:01 ET | in play: SOFI, AVGO | market filter off (SPY 705.38 vs open 718.06 / VWAP 713.09) | trades today 2/2
+2026-12-10 [20:01:58] 15:01 ET | in play: SOFI, AVGO | market filter off (SPY 705.38 vs open 718.06 / VWAP 713.09) | trades today 2/2
+2026-12-10 [20:02:28] NEWS [ ] AMZN: Unifor Files Unfair Labour Practice Complaint Against Amazon in Toronto
+2026-12-10 [20:02:28] NEWS [ ] NVDA: Aleria Adopts NVIDIA OpenShell Reference Architecture for AI Agent Security
+2026-12-10 [20:02:28] 15:02 ET | in play: SOFI, AVGO | market filter off (SPY 705.38 vs open 718.06 / VWAP 713.09) | trades today 2/2
+2026-12-10 [20:02:59] 15:02 ET | in play: SOFI, AVGO | market filter off (SPY 705.38 vs open 718.06 / VWAP 713.09) | trades today 2/2
+2026-12-10 [20:03:29] NEWS [ ] COST: Costco Wholesale Corporation Scheduled to Release First-Quarter Earnings
+2026-12-10 [20:03:30] 15:03 ET | in play: SOFI, AVGO | market filter off (SPY 705.38 vs open 718.06 / VWAP 713.09) | trades today 2/2
+2026-12-10 [20:04:00] 15:04 ET | in play: SOFI, AVGO | market filter off (SPY 705.38 vs open 718.06 / VWAP 713.09) | trades today 2/2
+2026-12-10 [20:04:30] 15:04 ET | in play: SOFI, AVGO | market filter off (SPY 705.38 vs open 718.06 / VWAP 713.09) | trades today 2/2
+2026-12-10 [20:05:01] 15:05 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:05:32] 15:05 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:06:03] 15:06 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:06:33] 15:06 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:07:04] 15:07 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:07:35] 15:07 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:08:05] 15:08 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:08:35] 15:08 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:09:06] 15:09 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:09:36] 15:09 ET | in play: SOFI, AVGO | market filter off (SPY 705.33 vs open 718.06 / VWAP 713.04) | trades today 2/2
+2026-12-10 [20:10:07] 15:10 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:10:37] 15:10 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:11:08] 15:11 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:11:38] 15:11 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:12:09] 15:12 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:12:39] 15:12 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:13:10] 15:13 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:13:40] 15:13 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:14:10] 15:14 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:14:41] 15:14 ET | in play: SOFI, AVGO | market filter off (SPY 705.24 vs open 718.06 / VWAP 713.00) | trades today 2/2
+2026-12-10 [20:15:11] 15:15 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:15:42] 15:15 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:16:12] 15:16 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:16:43] 15:16 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:17:13] 15:17 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:17:43] 15:17 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:18:14] 15:18 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:18:44] 15:18 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:19:14] 15:19 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:19:44] 15:19 ET | in play: SOFI, AVGO | market filter off (SPY 705.04 vs open 718.06 / VWAP 712.91) | trades today 2/2
+2026-12-10 [20:20:15] 15:20 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:20:46] 15:20 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:21:16] 15:21 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:21:46] 15:21 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:22:17] 15:22 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:22:47] 15:22 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:23:18] 15:23 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:23:48] 15:23 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:24:19] 15:24 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:24:49] 15:24 ET | in play: SOFI, AVGO | market filter off (SPY 705.14 vs open 718.06 / VWAP 712.83) | trades today 2/2
+2026-12-10 [20:25:20] 15:25 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:25:50] 15:25 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:26:21] 15:26 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:26:51] 15:26 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:27:22] 15:27 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:27:52] 15:27 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:28:23] 15:28 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:28:53] 15:28 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:29:23] 15:29 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:29:54] 15:29 ET | in play: SOFI, AVGO | market filter off (SPY 704.44 vs open 718.06 / VWAP 712.67) | trades today 2/2
+2026-12-10 [20:30:24] 15:30 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:30:55] 15:30 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:31:25] 15:31 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:31:56] 15:31 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:32:26] 15:32 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:32:56] 15:32 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:33:27] 15:33 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:33:57] 15:33 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:34:27] 15:34 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:34:58] 15:34 ET | in play: SOFI, AVGO | market filter off (SPY 704.65 vs open 718.06 / VWAP 712.52) | trades today 2/2
+2026-12-10 [20:35:28] 15:35 ET | in play: SOFI, AVGO | market filter off (SPY 705.82 vs open 718.06 / VWAP 712.31) | trades today 2/2
+2026-12-10 [20:35:58] 15:35 ET | in play: SOFI, AVGO | market filter off (SPY 705.82 vs open 718.06 / VWAP 712.31) | trades today 2/2
+2026-12-10 [20:36:29] 15:36 ET | in play: SOFI, AVGO | market filter off (SPY 705.82 vs open 718.06 / VWAP 712.31) | trades today 2/2
+2026-12-10 [20:36:59] 15:36 ET | in play: SOFI, AVGO | market filter off (SPY 705.82 vs open 718.06 / VWAP 712.31) | trades today 2/2
+2026-12-10 [20:37:30] 15:37 ET | in play: SOFI, AVGO | market filter off (SPY 705.82 vs open 718.06 / VWAP 712.31) | trades today 2/2
+2026-12-10 [20:38:00] 15:38 ET | in play: SOFI, AVGO | market filter off (SPY 705.82 vs open 718.06 / VWAP 712.31) | trades today 2/2
+2026-12-10 [20:38:30] 15:38 ET | in play: SOFI, AVGO | market filter off (SPY 705.82 vs open 718.06 / VWAP 712.31) | trades today 2/2
+2026-12-10 [20:39:01] 15:39 ET | in play: SOFI, AVGO | market filter off (SPY 705.82 vs open 718.06 / VWAP 712.31) | trades today 2/2
+2026-12-10 [20:39:31] 15:39 ET | in play: SOFI, AVGO | market filter off (SPY 705.82 vs open 718.06 / VWAP 712.31) | trades today 2/2
+2026-12-10 [20:40:02] 15:40 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:40:33] 15:40 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:41:03] 15:41 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:41:33] 15:41 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:42:04] 15:42 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:42:34] 15:42 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:43:05] 15:43 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:43:35] 15:43 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:44:06] 15:44 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:44:36] 15:44 ET | in play: SOFI, AVGO | market filter off (SPY 706.03 vs open 718.06 / VWAP 712.10) | trades today 2/2
+2026-12-10 [20:45:08] 15:45 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [20:45:39] 15:45 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [20:46:09] 15:46 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [20:46:39] 15:46 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [20:47:10] 15:47 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [20:47:40] 15:47 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [20:48:11] 15:48 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [20:48:41] 15:48 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [20:49:12] 15:49 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [20:49:42] 15:49 ET | in play: SOFI, AVGO | market filter off (SPY 705.80 vs open 718.06 / VWAP 711.98) | trades today 2/2
+2026-12-10 [21:00:16] Market closed. Next open: 2026-12-11 09:30 ET
+2026-12-10 [21:00:16] No more trading today. Shutting down until the next scheduled start.
