@@ -14146,3 +14146,490 @@ TimeoutError: The read operation timed out
 2026-12-16 [17:27:00] 12:27 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 690.72) | trades today 0/2
 2026-12-16 [17:27:30] Reached the 340-minute run limit.
 2026-12-16 [17:27:32] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
+2026-12-16 [17:27:56] Connected (strategy v2: stocks in play). Paper equity 99,986.42 | bot budget 10,000 | $50 risk per trade
+2026-12-16 [17:27:57] NEWS [ ] META: Meta Introduces Scroll Break Reminders and Algorithm Controls for Teens in the US
+2026-12-16 [17:27:57] NEWS [ ] NFLX: ScribeUp Data Indicates Netflix Maintains Lowest Subscriber Churn Rate Among Major Streamers
+2026-12-16 [17:27:57] NEWS [ ] AMD: Deloitte and AMD Announce Strategic Relationship
+2026-12-16 [17:27:57] NEWS [ ] AMZN: Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart
+2026-12-16 [17:27:57] NEWS [ ] MSFT: Microsoft Discloses Security Incidents Involving Azure AI Agents
+2026-12-16 [17:27:57] NEWS [+] AAPL: Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory
+2026-12-16 [17:27:57] NEWS [ ] NVDA: NVIDIA and HERE Technologies Collaborate on Automotive AI Stack
+2026-12-16 [17:27:57] NEWS [ ] NVDA: Rapid7 Integrates NVIDIA Garak into Metasploit Framework
+2026-12-16 [17:27:57] NEWS [ ] NVDA: Tech Investor Dan Niles Liquidates NVIDIA Position
+2026-12-16 [17:27:57] NEWS [ ] ORCL: Oracle Collaborates with ObvioHealth for Clinical Trial Solutions
+2026-12-16 [17:27:57] NEWS [ ] ORCL: Oracle Advances Financial Transparency for the City of Bettendorf
+2026-12-16 [17:27:57] NEWS [+] MU: Micron and Apple Expand Strategic Partnership with $8.5 Billion Commitment
+2026-12-16 [17:27:57] NEWS [+] MSFT: Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories
+2026-12-16 [17:27:57] NEWS [ ] AMZN: AWS Partners with CelcomDigi to Launch AI Assistant in Malaysia
+2026-12-16 [17:27:57] NEWS [ ] AAPL: Apple Expands Siri AI Capabilities and Language Support
+2026-12-16 [17:27:57] NEWS [ ] NVDA: Fontana Police Recover Over $200 Million in Stolen NVIDIA Chips
+2026-12-16 [17:27:57] NEWS [ ] SMCI: Supermicro Denies Relationship with Shanghai Chengxin Following Chip Diversion Reports
+2026-12-16 [17:27:57] NEWS [ ] PLTR: Mizuho Adjusts Palantir Price Target to $230
+2026-12-16 [17:27:57] NEWS [ ] AMZN: Amazon Reportedly Negotiates Extended Payment Terms for Nvidia AI Chips
+2026-12-16 [17:27:57] NEWS [ ] MSFT: Microsoft 365 users targeted by 'Hostile Harbor' phishing campaign
+2026-12-16 [17:27:57] NEWS [ ] INTC: Cantor Fitzgerald Lowers Intel Price Target to $60.00
+2026-12-16 [17:27:57] NEWS [ ] META: Meta Platforms Launches Muse AI in India
+2026-12-16 [17:27:57] NEWS [ ] META: Nvidia Grants Meta 90-Day Payment Terms for AI Chips
+2026-12-16 [17:27:57] NEWS [ ] MSFT: Oracle Leases AI Chips Previously Used by Microsoft at a Premium
+2026-12-16 [17:27:57] NEWS [-] CRM: KeyBanc Downgrades Salesforce to Underweight
+2026-12-16 [17:27:57] NEWS [-] NVDA: NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings
+2026-12-16 [17:27:57] NEWS [ ] NVDA: EU Court Annuls Commission Review of NVIDIA's Run:ai Acquisition
+2026-12-16 [17:27:57] NEWS [-] ORCL: Oracle Releases VirtualBox Security Update Amid Reported Layoffs
+2026-12-16 [17:27:57] NEWS [ ] ORCL: Oracle and Microsoft Deploy Oracle Database@Azure for MBRHE
+2026-12-16 [17:27:57] NEWS [ ] ORCL: Nvidia Extends Favorable Financing Terms to Oracle
+2026-12-16 [17:27:57] NEWS [ ] AVGO: Broadcom Invests $5 Million in Photonic Chip Startup Hyperlight
+2026-12-16 [17:27:57] NEWS [+] AMZN: Amazon Web Services signs multi-billion dollar optical technology contract with STMicroelectronics
+2026-12-16 [17:27:57] NEWS [+] AMZN: Amazon signs contract with Relativity Space for 70+ satellite launches
+2026-12-16 [17:27:57] NEWS [ ] MSFT: Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure
+2026-12-16 [17:27:57] NEWS [ ] AMD: AMD Officer Forrest E. Norrod Files Notice of Proposed Sale of Securities
+2026-12-16 [17:27:57] NEWS [ ] MSFT: Microsoft Releases Security Update for Internet Information Services (IIS)
+2026-12-16 [17:27:57] NEWS [ ] AMZN: Teamsters Union Conducts Coordinated Walkouts at Amazon Facilities
+2026-12-16 [17:27:57] NEWS [ ] COIN: Deutsche Bank Adjusts Coinbase Global Price Target
+2026-12-16 [17:27:57] NEWS [ ] NFLX: Nearly 21 Million Viewers Watch Anthony Joshua vs. Tyson Fury on Netflix
+2026-12-16 [17:27:57] NEWS [-] INTC: Intel Faces Expanded Securities Class Action Lawsuit
+2026-12-16 [17:27:57] NEWS [ ] COIN: Coinbase Global Launches 57 Stock Perpetual Futures in the US
+2026-12-16 [17:27:57] NEWS [ ] UBER: Blackhawk Network Powers Uber's Gift Card Shop
+2026-12-16 [17:27:57] NEWS [ ] AAPL: UK Regulator Finds Apple Effectively Executing App Store Commitments
+2026-12-16 [17:27:57] NEWS [ ] AMZN: Amazon Expands Ultra-Fast Delivery Service to Over 300 Communities
+2026-12-16 [17:27:57] NEWS [ ] MSFT: Hyperquake Completes Experience Design for Microsoft Experience Center One
+2026-12-16 [17:27:57] NEWS [ ] AVGO: Bernstein Names Broadcom Its Top Chip Pick
+2026-12-16 [17:27:57] NEWS [ ] COST: Like Air® Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions
+2026-12-16 [17:27:57] NEWS [ ] BAC: Bank of America Corporation Discloses Change in Vistry Group Holding
+2026-12-16 [17:27:57] NEWS [ ] DIS: The Walt Disney Company Ranked No. 1 Global Licensor for 28th Consecutive Year
+2026-12-16 [17:27:57] NEWS [ ] GM: General Motors to Support 17 Affordable Housing Developments with $210 Million Investment
+2026-12-16 [17:27:57] NEWS [ ] JPM: JPMorgan Chase Leads $4 Billion Funding Round for Databricks
+2026-12-16 [17:27:57] NEWS [ ] JPM: JPMorgan Chase Updates Analyst Rating for EssilorLuxottica
+2026-12-16 [17:27:57] NEWS [ ] BA: Morgan Stanley Adjusts Boeing Price Target to $185
+2026-12-16 [17:27:57] NEWS [ ] BAC: Bank of America Announces New Rewards Partnership with Shell
+2026-12-16 [17:27:57] NEWS [ ] DIS: Disney+ Subject to New UK Content and Accessibility Regulations
+2026-12-16 [17:27:57] NEWS [ ] DIS: Hong Kong Disneyland Resort Launches New Pass for Hong Kong Sevens
+2026-12-16 [17:27:57] NEWS [ ] F: Ford Youth Academy Expands Technical Training Program in Italy
+2026-12-16 [17:27:57] NEWS [+] GM: HSBC Upgrades General Motors to Buy
+2026-12-16 [17:27:57] NEWS [ ] BAC: Bank of America Raises Estimates for Oracle
+2026-12-16 [17:27:57] NEWS [ ] DIS: Disney, Kinepolis, and CJ 4DPLEX Announce Immersive SCREENX Takeovers for 'Avengers: Doomsday'
+2026-12-16 [17:27:57] NEWS [ ] JPM: JPMorgan Chase Reports Growth in Latin American Wealth Management Assets
+2026-12-16 [17:27:57] NEWS [ ] HOOD: Robinhood Markets Insider Sold Shares Worth $4.88 Million
+2026-12-16 [17:27:57] NEWS [ ] NKE: Oppenheimer Projects Nike Fiscal Second-Quarter Results May Miss Analyst Expectations
+2026-12-16 [17:27:57] NEWS [ ] BAC: Bank of America Names Savannah Technical College 2026 Neighborhood Builders Awardee
+2026-12-16 [17:27:57] NEWS [ ] WMT: Walmart's Myntra Secures Court Relief in India Foreign Investment Case
+2026-12-16 [17:27:57] NEWS [ ] HOOD: JonesTrading Initiates Coverage of Robinhood Markets With Buy Rating
+2026-12-16 [17:27:57] NEWS [ ] JPM: JPMorgan Chase Declares Preferred Stock Dividends
+2026-12-16 [17:27:57] NEWS [ ] JPM: JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate
+2026-12-16 [17:27:57] NEWS [ ] CVX: Scotiabank Initiates Coverage on Chevron with Sector Perform Rating
+2026-12-16 [17:27:57] NEWS [ ] PYPL: PayPal Appoints Meron Colbeci as Chief Product Officer
+2026-12-16 [17:27:57] NEWS [ ] JPM: Chase Announces Q1 2027 Rewards Categories for Freedom Credit Cards
+2026-12-16 [17:27:59] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-16 [17:27:59] Scanner: today's stocks in play: DIS 3.8x, SHOP 2.8x
+2026-12-16 [17:27:59] 12:27 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 690.72) | trades today 0/2
+2026-12-16 [17:28:29] 12:28 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 690.72) | trades today 0/2
+2026-12-16 [17:29:00] 12:28 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 690.72) | trades today 0/2
+2026-12-16 [17:29:30] 12:29 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 690.72) | trades today 0/2
+2026-12-16 [17:30:01] 12:30 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:30:32] 12:30 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:31:03] 12:31 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:31:33] 12:31 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:32:04] 12:32 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:32:34] 12:32 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:33:05] 12:33 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:33:35] 12:33 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:34:06] 12:34 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:34:36] 12:34 ET | in play: DIS, SHOP | market filter ON (SPY 692.03 vs open 691.97 / VWAP 690.73) | trades today 0/2
+2026-12-16 [17:35:08] 12:35 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:35:38] 12:35 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:36:09] 12:36 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:36:39] 12:36 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:37:09] 12:37 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:37:40] 12:37 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:38:10] 12:38 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:38:40] 12:38 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:39:11] 12:39 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:39:41] 12:39 ET | in play: DIS, SHOP | market filter ON (SPY 692.39 vs open 691.97 / VWAP 690.75) | trades today 0/2
+2026-12-16 [17:40:12] 12:40 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:40:42] 12:40 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:41:12] 12:41 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:41:43] 12:41 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:42:13] 12:42 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:42:43] 12:42 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:43:14] 12:43 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:43:44] 12:43 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:44:14] 12:44 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:44:44] 12:44 ET | in play: DIS, SHOP | market filter ON (SPY 693.08 vs open 691.97 / VWAP 690.76) | trades today 0/2
+2026-12-16 [17:45:17] 12:45 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:45:48] 12:45 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:46:18] 12:46 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:46:49] 12:46 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:47:19] 12:47 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:47:49] 12:47 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:48:19] 12:48 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:48:50] 12:48 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:49:20] 12:49 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:49:50] 12:49 ET | in play: DIS, SHOP | market filter ON (SPY 693.95 vs open 691.97 / VWAP 690.79) | trades today 0/2
+2026-12-16 [17:50:21] 12:50 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:50:51] 12:50 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:51:22] 12:51 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:51:52] 12:51 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:52:22] 12:52 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:52:52] 12:52 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:53:23] 12:53 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:53:53] 12:53 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:54:23] 12:54 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:54:54] 12:54 ET | in play: DIS, SHOP | market filter ON (SPY 694.02 vs open 691.97 / VWAP 690.86) | trades today 0/2
+2026-12-16 [17:55:24] 12:55 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [17:55:54] 12:55 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [17:56:24] 12:56 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [17:56:55] 12:56 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [17:57:25] 12:57 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [17:57:55] 12:57 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [17:58:25] 12:58 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [17:58:56] 12:58 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [17:59:26] 12:59 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [17:59:57] 12:59 ET | in play: DIS, SHOP | market filter ON (SPY 693.88 vs open 691.97 / VWAP 690.89) | trades today 0/2
+2026-12-16 [18:00:29] 13:00 ET | in play: DIS, SHOP | market filter ON (SPY 693.61 vs open 691.97 / VWAP 690.92) | trades today 0/2
+2026-12-16 [18:01:00] 13:00 ET | in play: DIS, SHOP | market filter ON (SPY 693.61 vs open 691.97 / VWAP 690.92) | trades today 0/2
+2026-12-16 [18:01:30] 13:01 ET | in play: DIS, SHOP | market filter ON (SPY 693.61 vs open 691.97 / VWAP 690.92) | trades today 0/2
+2026-12-16 [18:02:01] 13:02 ET | in play: DIS, SHOP | market filter ON (SPY 693.61 vs open 691.97 / VWAP 690.92) | trades today 0/2
+2026-12-16 [18:02:31] 13:02 ET | in play: DIS, SHOP | market filter ON (SPY 693.61 vs open 691.97 / VWAP 690.92) | trades today 0/2
+2026-12-16 [18:03:03] 13:03 ET | in play: DIS, SHOP | market filter ON (SPY 693.61 vs open 691.97 / VWAP 690.92) | trades today 0/2
+2026-12-16 [18:03:33] 13:03 ET | in play: DIS, SHOP | market filter ON (SPY 693.61 vs open 691.97 / VWAP 690.92) | trades today 0/2
+2026-12-16 [18:04:04] 13:04 ET | in play: DIS, SHOP | market filter ON (SPY 693.61 vs open 691.97 / VWAP 690.92) | trades today 0/2
+2026-12-16 [18:04:34] 13:04 ET | in play: DIS, SHOP | market filter ON (SPY 693.61 vs open 691.97 / VWAP 690.92) | trades today 0/2
+2026-12-16 [18:05:05] 13:05 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:05:35] 13:05 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:06:06] 13:06 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:06:36] 13:06 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:07:07] 13:07 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:07:37] 13:07 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:08:07] 13:08 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:08:37] 13:08 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:09:08] 13:09 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:09:38] 13:09 ET | in play: DIS, SHOP | market filter ON (SPY 692.86 vs open 691.97 / VWAP 690.95) | trades today 0/2
+2026-12-16 [18:10:10] 13:10 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:10:40] 13:10 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:11:10] 13:11 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:11:41] 13:11 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:12:11] 13:12 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:12:42] 13:12 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:13:12] 13:13 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:13:42] 13:13 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:14:13] 13:14 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:14:43] 13:14 ET | in play: DIS, SHOP | market filter ON (SPY 693.04 vs open 691.97 / VWAP 691.00) | trades today 0/2
+2026-12-16 [18:15:15] 13:15 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:15:47] 13:15 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:16:17] 13:16 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:16:47] 13:16 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:17:18] 13:17 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:17:48] 13:17 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:18:18] 13:18 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:18:48] 13:18 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:19:19] 13:19 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:19:49] 13:19 ET | in play: DIS, SHOP | market filter ON (SPY 693.20 vs open 691.97 / VWAP 691.02) | trades today 0/2
+2026-12-16 [18:20:19] 13:20 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:20:50] 13:20 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:21:20] 13:21 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:21:50] 13:21 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:22:21] 13:22 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:22:51] 13:22 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:23:21] 13:23 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:23:51] 13:23 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:24:22] 13:24 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:24:52] 13:24 ET | in play: DIS, SHOP | market filter ON (SPY 692.54 vs open 691.97 / VWAP 691.04) | trades today 0/2
+2026-12-16 [18:25:22] 13:25 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:25:52] 13:25 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:26:23] 13:26 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:26:53] 13:26 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:27:23] 13:27 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:27:53] 13:27 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:28:24] 13:28 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:28:54] 13:28 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:29:24] 13:29 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:29:54] 13:29 ET | in play: DIS, SHOP | market filter ON (SPY 692.94 vs open 691.97 / VWAP 691.06) | trades today 0/2
+2026-12-16 [18:30:26] 13:30 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:30:56] 13:30 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:31:26] 13:31 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:31:57] 13:31 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:32:27] 13:32 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:32:57] 13:32 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:33:27] 13:33 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:33:58] 13:33 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:34:28] 13:34 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:34:58] 13:34 ET | in play: DIS, SHOP | market filter ON (SPY 692.79 vs open 691.97 / VWAP 691.08) | trades today 0/2
+2026-12-16 [18:35:28] 13:35 ET | in play: DIS, SHOP | market filter ON (SPY 692.95 vs open 691.97 / VWAP 691.10) | trades today 0/2
+2026-12-16 [18:35:59] 13:35 ET | in play: DIS, SHOP | market filter ON (SPY 692.95 vs open 691.97 / VWAP 691.10) | trades today 0/2
+2026-12-16 [18:36:29] 13:36 ET | in play: DIS, SHOP | market filter ON (SPY 692.95 vs open 691.97 / VWAP 691.10) | trades today 0/2
+2026-12-16 [18:36:59] 13:36 ET | in play: DIS, SHOP | market filter ON (SPY 692.95 vs open 691.97 / VWAP 691.10) | trades today 0/2
+2026-12-16 [18:37:30] 13:37 ET | in play: DIS, SHOP | market filter ON (SPY 692.95 vs open 691.97 / VWAP 691.10) | trades today 0/2
+2026-12-16 [18:38:00] 13:38 ET | in play: DIS, SHOP | market filter ON (SPY 692.95 vs open 691.97 / VWAP 691.10) | trades today 0/2
+2026-12-16 [18:38:30] 13:38 ET | in play: DIS, SHOP | market filter ON (SPY 692.95 vs open 691.97 / VWAP 691.10) | trades today 0/2
+2026-12-16 [18:39:00] 13:39 ET | in play: DIS, SHOP | market filter ON (SPY 692.95 vs open 691.97 / VWAP 691.10) | trades today 0/2
+2026-12-16 [18:39:31] 13:39 ET | in play: DIS, SHOP | market filter ON (SPY 692.95 vs open 691.97 / VWAP 691.10) | trades today 0/2
+2026-12-16 [18:40:02] 13:40 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:40:32] 13:40 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:41:03] 13:41 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:41:33] 13:41 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:42:04] 13:42 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:42:34] 13:42 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:43:05] 13:43 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:43:35] 13:43 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:44:05] 13:44 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:44:35] 13:44 ET | in play: DIS, SHOP | market filter ON (SPY 694.58 vs open 691.97 / VWAP 691.16) | trades today 0/2
+2026-12-16 [18:45:07] 13:45 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:45:37] 13:45 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:46:08] 13:46 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:46:38] 13:46 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:47:08] 13:47 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:47:39] 13:47 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:48:09] 13:48 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:48:40] 13:48 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:49:10] 13:49 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:49:40] 13:49 ET | in play: DIS, SHOP | market filter ON (SPY 694.41 vs open 691.97 / VWAP 691.20) | trades today 0/2
+2026-12-16 [18:50:12] 13:50 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:50:42] 13:50 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:51:12] 13:51 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:51:42] 13:51 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:52:13] 13:52 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:52:43] 13:52 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:53:14] 13:53 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:53:44] 13:53 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:54:14] 13:54 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:54:44] 13:54 ET | in play: DIS, SHOP | market filter ON (SPY 697.07 vs open 691.97 / VWAP 691.36) | trades today 0/2
+2026-12-16 [18:55:15] 13:55 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [18:55:45] 13:55 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [18:56:16] 13:56 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [18:56:46] 13:56 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [18:57:16] 13:57 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [18:57:47] 13:57 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [18:58:17] 13:58 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [18:58:47] 13:58 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [18:59:18] 13:59 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [18:59:48] 13:59 ET | in play: DIS, SHOP | market filter ON (SPY 696.68 vs open 691.97 / VWAP 691.52) | trades today 0/2
+2026-12-16 [19:00:20] 14:00 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:00:51] 14:00 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:01:21] 14:01 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:01:51] 14:01 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:02:21] NEWS [ ] MU: Micron Commits $90 Million to Accelerate Boise Roadway Projects
+2026-12-16 [19:02:21] NEWS [ ] AMZN: ButterflyMX Integrates with Amazon Key for Secure Property Access
+2026-12-16 [19:02:21] NEWS [ ] AVGO: Broadcom Announces New Continuous Security Capabilities for TrueSource Data Services
+2026-12-16 [19:02:21] NEWS [ ] ORCL: Oracle to Refund $13.3 Billion in Customer Prepayments Following Regulatory Changes
+2026-12-16 [19:02:21] NEWS [ ] WMT: Wet Brush and Goody Launch Limited-Edition Hair Collection Exclusively at Walmart
+2026-12-16 [19:02:22] 14:02 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:02:52] 14:02 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:03:22] NEWS [ ] TSLA: Tesla Applies for California Permit to Test Driverless Vehicles
+2026-12-16 [19:03:22] NEWS [+] UBER: Rivian Achieves Second Milestone in Autonomous Vehicle Partnership with Uber
+2026-12-16 [19:03:22] NEWS [ ] SHOP: OpenAI and Shopify Discussing AI Agent Checkout Confirmation Mechanism
+2026-12-16 [19:03:22] NEWS [ ] INTC: Intel Selects Bechtel to Complete Fab 62 Facility in Arizona
+2026-12-16 [19:03:22] NEWS [ ] CVX: Chevron Advances Energy Projects in Iraq
+2026-12-16 [19:03:22] NEWS [ ] CVX: Chevron and Joulent Receive Texas Air Permits for Kilby Power Plant
+2026-12-16 [19:03:22] 14:03 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:03:53] 14:03 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:04:23] 14:04 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:04:53] 14:04 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.60) | trades today 0/2
+2026-12-16 [19:05:25] 14:05 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:05:55] 14:05 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:06:25] 14:06 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:06:56] 14:06 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:07:26] 14:07 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:07:56] 14:07 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:08:27] 14:08 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:08:57] 14:08 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:09:27] 14:09 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:09:58] 14:09 ET | in play: DIS, SHOP | market filter ON (SPY 696.78 vs open 691.97 / VWAP 691.73) | trades today 0/2
+2026-12-16 [19:10:28] 14:10 ET | in play: DIS, SHOP | market filter ON (SPY 697.56 vs open 691.97 / VWAP 691.79) | trades today 0/2
+2026-12-16 [19:10:59] 14:10 ET | in play: DIS, SHOP | market filter ON (SPY 697.56 vs open 691.97 / VWAP 691.79) | trades today 0/2
+2026-12-16 [19:11:29] 14:11 ET | in play: DIS, SHOP | market filter ON (SPY 697.56 vs open 691.97 / VWAP 691.79) | trades today 0/2
+2026-12-16 [19:11:59] 14:11 ET | in play: DIS, SHOP | market filter ON (SPY 697.56 vs open 691.97 / VWAP 691.79) | trades today 0/2
+2026-12-16 [19:12:30] 14:12 ET | in play: DIS, SHOP | market filter ON (SPY 697.56 vs open 691.97 / VWAP 691.79) | trades today 0/2
+2026-12-16 [19:13:00] 14:13 ET | in play: DIS, SHOP | market filter ON (SPY 697.56 vs open 691.97 / VWAP 691.79) | trades today 0/2
+2026-12-16 [19:13:30] 14:13 ET | in play: DIS, SHOP | market filter ON (SPY 697.56 vs open 691.97 / VWAP 691.79) | trades today 0/2
+2026-12-16 [19:14:01] 14:14 ET | in play: DIS, SHOP | market filter ON (SPY 697.56 vs open 691.97 / VWAP 691.79) | trades today 0/2
+2026-12-16 [19:14:31] 14:14 ET | in play: DIS, SHOP | market filter ON (SPY 697.56 vs open 691.97 / VWAP 691.79) | trades today 0/2
+2026-12-16 [19:15:04] 14:15 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:15:35] 14:15 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:16:05] 14:16 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:16:35] 14:16 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:17:06] 14:17 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:17:37] 14:17 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:18:07] 14:18 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:18:38] 14:18 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:19:08] 14:19 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:19:39] 14:19 ET | in play: DIS, SHOP | market filter ON (SPY 697.47 vs open 691.97 / VWAP 691.89) | trades today 0/2
+2026-12-16 [19:20:10] 14:20 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:20:40] 14:20 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:21:11] 14:21 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:21:41] 14:21 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:22:11] 14:22 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:22:42] 14:22 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:23:12] 14:23 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:23:42] 14:23 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:24:13] 14:24 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:24:43] 14:24 ET | in play: DIS, SHOP | market filter ON (SPY 697.34 vs open 691.97 / VWAP 691.96) | trades today 0/2
+2026-12-16 [19:25:14] 14:25 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:25:44] 14:25 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:26:14] 14:26 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:26:45] 14:26 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:27:15] 14:27 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:27:46] 14:27 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:28:16] 14:28 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:28:46] 14:28 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:29:17] 14:29 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:29:47] 14:29 ET | in play: DIS, SHOP | market filter ON (SPY 697.20 vs open 691.97 / VWAP 692.01) | trades today 0/2
+2026-12-16 [19:30:18] 14:30 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:30:49] 14:30 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:31:19] 14:31 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:31:49] 14:31 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:32:20] 14:32 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:32:50] 14:32 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:33:20] 14:33 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:33:51] 14:33 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:34:21] 14:34 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:34:51] 14:34 ET | in play: DIS, SHOP | market filter ON (SPY 697.41 vs open 691.97 / VWAP 692.08) | trades today 0/2
+2026-12-16 [19:35:22] 14:35 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:35:52] 14:35 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:36:22] 14:36 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:36:53] 14:36 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:37:23] 14:37 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:37:54] 14:37 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:38:24] 14:38 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:38:54] 14:38 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:39:25] 14:39 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:39:55] 14:39 ET | in play: DIS, SHOP | market filter ON (SPY 697.30 vs open 691.97 / VWAP 692.12) | trades today 0/2
+2026-12-16 [19:40:25] 14:40 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:40:56] 14:40 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:41:26] 14:41 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:41:56] 14:41 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:42:27] 14:42 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:42:57] 14:42 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:43:27] 14:43 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:43:57] 14:43 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:44:28] 14:44 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:44:58] 14:44 ET | in play: DIS, SHOP | market filter ON (SPY 696.72 vs open 691.97 / VWAP 692.17) | trades today 0/2
+2026-12-16 [19:45:29] 14:45 ET | in play: DIS, SHOP | market filter ON (SPY 696.26 vs open 691.97 / VWAP 692.22) | trades today 0/2
+2026-12-16 [19:45:59] 14:45 ET | in play: DIS, SHOP | market filter ON (SPY 696.26 vs open 691.97 / VWAP 692.22) | trades today 0/2
+2026-12-16 [19:46:29] 14:46 ET | in play: DIS, SHOP | market filter ON (SPY 696.26 vs open 691.97 / VWAP 692.22) | trades today 0/2
+2026-12-16 [19:47:00] 14:46 ET | in play: DIS, SHOP | market filter ON (SPY 696.26 vs open 691.97 / VWAP 692.22) | trades today 0/2
+2026-12-16 [19:47:30] 14:47 ET | in play: DIS, SHOP | market filter ON (SPY 696.26 vs open 691.97 / VWAP 692.22) | trades today 0/2
+2026-12-16 [19:48:01] 14:48 ET | in play: DIS, SHOP | market filter ON (SPY 696.26 vs open 691.97 / VWAP 692.22) | trades today 0/2
+2026-12-16 [19:48:31] 14:48 ET | in play: DIS, SHOP | market filter ON (SPY 696.26 vs open 691.97 / VWAP 692.22) | trades today 0/2
+2026-12-16 [19:49:01] 14:49 ET | in play: DIS, SHOP | market filter ON (SPY 696.26 vs open 691.97 / VWAP 692.22) | trades today 0/2
+2026-12-16 [19:49:32] 14:49 ET | in play: DIS, SHOP | market filter ON (SPY 696.26 vs open 691.97 / VWAP 692.22) | trades today 0/2
+2026-12-16 [19:50:04] 14:50 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:50:34] 14:50 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:51:05] 14:51 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:51:35] 14:51 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:52:05] 14:52 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:52:35] 14:52 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:53:06] 14:53 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:53:36] 14:53 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:54:07] 14:54 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:54:37] 14:54 ET | in play: DIS, SHOP | market filter ON (SPY 696.65 vs open 691.97 / VWAP 692.28) | trades today 0/2
+2026-12-16 [19:55:08] 14:55 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [19:55:38] 14:55 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [19:56:09] 14:56 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [19:56:39] 14:56 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [19:57:09] 14:57 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [19:57:40] 14:57 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [19:58:10] 14:58 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [19:58:40] 14:58 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [19:59:11] 14:59 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [19:59:41] 14:59 ET | in play: DIS, SHOP | market filter ON (SPY 696.58 vs open 691.97 / VWAP 692.32) | trades today 0/2
+2026-12-16 [20:00:13] 15:00 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:00:44] 15:00 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:01:14] 15:01 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:01:45] 15:01 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:02:15] NEWS [+] UBER: Uber and Illumia Announce Partnership for Campus Dining and Mobility
+2026-12-16 [20:02:15] NEWS [ ] BAC: Bank of America Announces $500,000 Grant to The Milwaukee Public Museum
+2026-12-16 [20:02:15] 15:02 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:02:46] 15:02 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:03:16] 15:03 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:03:47] 15:03 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:04:17] 15:04 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:04:47] 15:04 ET | in play: DIS, SHOP | market filter ON (SPY 697.66 vs open 691.97 / VWAP 692.38) | trades today 0/2
+2026-12-16 [20:05:18] 15:05 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:05:48] 15:05 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:06:19] 15:06 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:06:49] 15:06 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:07:19] 15:07 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:07:50] 15:07 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:08:20] 15:08 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:08:50] 15:08 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:09:21] 15:09 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:09:51] 15:09 ET | in play: DIS, SHOP | market filter ON (SPY 697.88 vs open 691.97 / VWAP 692.52) | trades today 0/2
+2026-12-16 [20:10:22] 15:10 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:10:52] 15:10 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:11:23] 15:11 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:11:53] 15:11 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:12:23] 15:12 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:12:54] 15:12 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:13:24] 15:13 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:13:54] 15:13 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:14:25] 15:14 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:14:55] 15:14 ET | in play: DIS, SHOP | market filter ON (SPY 697.53 vs open 691.97 / VWAP 692.58) | trades today 0/2
+2026-12-16 [20:15:25] 15:15 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:15:56] 15:15 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:16:26] 15:16 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:16:57] 15:16 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:17:27] 15:17 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:17:57] 15:17 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:18:28] 15:18 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:18:58] 15:18 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:19:28] 15:19 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:19:59] 15:19 ET | in play: DIS, SHOP | market filter ON (SPY 697.55 vs open 691.97 / VWAP 692.63) | trades today 0/2
+2026-12-16 [20:20:29] 15:20 ET | in play: DIS, SHOP | market filter ON (SPY 698.10 vs open 691.97 / VWAP 692.72) | trades today 0/2
+2026-12-16 [20:20:59] 15:20 ET | in play: DIS, SHOP | market filter ON (SPY 698.10 vs open 691.97 / VWAP 692.72) | trades today 0/2
+2026-12-16 [20:21:30] 15:21 ET | in play: DIS, SHOP | market filter ON (SPY 698.10 vs open 691.97 / VWAP 692.72) | trades today 0/2
+2026-12-16 [20:22:01] 15:22 ET | in play: DIS, SHOP | market filter ON (SPY 698.10 vs open 691.97 / VWAP 692.72) | trades today 0/2
+2026-12-16 [20:22:31] 15:22 ET | in play: DIS, SHOP | market filter ON (SPY 698.10 vs open 691.97 / VWAP 692.72) | trades today 0/2
+2026-12-16 [20:23:02] 15:23 ET | in play: DIS, SHOP | market filter ON (SPY 698.10 vs open 691.97 / VWAP 692.72) | trades today 0/2
+2026-12-16 [20:23:32] 15:23 ET | in play: DIS, SHOP | market filter ON (SPY 698.10 vs open 691.97 / VWAP 692.72) | trades today 0/2
+2026-12-16 [20:24:03] 15:24 ET | in play: DIS, SHOP | market filter ON (SPY 698.10 vs open 691.97 / VWAP 692.72) | trades today 0/2
+2026-12-16 [20:24:33] 15:24 ET | in play: DIS, SHOP | market filter ON (SPY 698.10 vs open 691.97 / VWAP 692.72) | trades today 0/2
+2026-12-16 [20:25:05] 15:25 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:25:35] 15:25 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:26:05] 15:26 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:26:36] 15:26 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:27:06] 15:27 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:27:37] 15:27 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:28:07] 15:28 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:28:49] 15:28 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:29:19] 15:29 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:29:49] 15:29 ET | in play: DIS, SHOP | market filter ON (SPY 697.83 vs open 691.97 / VWAP 692.90) | trades today 0/2
+2026-12-16 [20:30:21] 15:30 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:30:51] 15:30 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:31:22] 15:31 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:31:52] 15:31 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:32:23] 15:32 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:32:53] 15:32 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:33:23] 15:33 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:33:54] 15:33 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:34:24] 15:34 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:34:54] 15:34 ET | in play: DIS, SHOP | market filter ON (SPY 698.11 vs open 691.97 / VWAP 693.00) | trades today 0/2
+2026-12-16 [20:35:25] 15:35 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:35:55] 15:35 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:36:26] 15:36 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:36:56] 15:36 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:37:27] 15:37 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:37:57] 15:37 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:38:27] 15:38 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:38:58] 15:38 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:39:28] 15:39 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:39:58] 15:39 ET | in play: DIS, SHOP | market filter ON (SPY 697.27 vs open 691.97 / VWAP 693.10) | trades today 0/2
+2026-12-16 [20:40:29] 15:40 ET | in play: DIS, SHOP | market filter ON (SPY 697.74 vs open 691.97 / VWAP 693.21) | trades today 0/2
+2026-12-16 [20:40:59] 15:40 ET | in play: DIS, SHOP | market filter ON (SPY 697.74 vs open 691.97 / VWAP 693.21) | trades today 0/2
+2026-12-16 [20:41:30] 15:41 ET | in play: DIS, SHOP | market filter ON (SPY 697.74 vs open 691.97 / VWAP 693.21) | trades today 0/2
+2026-12-16 [20:42:00] 15:42 ET | in play: DIS, SHOP | market filter ON (SPY 697.74 vs open 691.97 / VWAP 693.21) | trades today 0/2
+2026-12-16 [20:42:30] 15:42 ET | in play: DIS, SHOP | market filter ON (SPY 697.74 vs open 691.97 / VWAP 693.21) | trades today 0/2
+2026-12-16 [20:43:01] 15:43 ET | in play: DIS, SHOP | market filter ON (SPY 697.74 vs open 691.97 / VWAP 693.21) | trades today 0/2
+2026-12-16 [20:43:31] 15:43 ET | in play: DIS, SHOP | market filter ON (SPY 697.74 vs open 691.97 / VWAP 693.21) | trades today 0/2
+2026-12-16 [20:44:02] 15:44 ET | in play: DIS, SHOP | market filter ON (SPY 697.74 vs open 691.97 / VWAP 693.21) | trades today 0/2
+2026-12-16 [20:44:32] 15:44 ET | in play: DIS, SHOP | market filter ON (SPY 697.74 vs open 691.97 / VWAP 693.21) | trades today 0/2
+2026-12-16 [20:45:04] 15:45 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [20:45:35] 15:45 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [20:46:06] 15:46 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [20:46:36] 15:46 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [20:47:07] 15:47 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [20:47:37] 15:47 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [20:48:08] 15:48 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [20:48:38] 15:48 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [20:49:09] 15:49 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [20:49:39] 15:49 ET | in play: DIS, SHOP | market filter ON (SPY 697.12 vs open 691.97 / VWAP 693.27) | trades today 0/2
+2026-12-16 [21:00:14] Market closed. Next open: 2026-12-17 09:30 ET
+2026-12-16 [21:00:14] No more trading today. Shutting down until the next scheduled start.
