@@ -15107,3 +15107,490 @@ TimeoutError: The read operation timed out
 2026-12-17 [17:20:30] 12:20 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 714.94 vs open 704.89 / VWAP 711.97) | trades today 2/2
 2026-12-17 [17:21:00] Reached the 340-minute run limit.
 2026-12-17 [17:21:02] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
+2026-12-17 [17:21:13] Connected (strategy v2: stocks in play). Paper equity 100,010.11 | bot budget 10,000 | $50 risk per trade
+2026-12-17 [17:21:14] NEWS [ ] CRM: Morgan Stanley Adjusts Salesforce Price Target
+2026-12-17 [17:21:14] NEWS [ ] SHOP: Piper Sandler Raises Shopify Price Target
+2026-12-17 [17:21:14] NEWS [ ] MU: Micron Announces $25 Billion Investment in New York Advanced Packaging Facility
+2026-12-17 [17:21:14] NEWS [ ] META: Meta to Implement Monthly AI Token Budgets for Employees
+2026-12-17 [17:21:14] NEWS [ ] AMZN: Amazon Opposes New York City Legislative Ordinance
+2026-12-17 [17:21:14] NEWS [ ] SMCI: Supermicro Launches 20PB Petascale All-Flash Storage Server
+2026-12-17 [17:21:14] NEWS [ ] NVDA: Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls
+2026-12-17 [17:21:14] NEWS [+] MSFT: Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit
+2026-12-17 [17:21:14] NEWS [ ] AMD: AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China
+2026-12-17 [17:21:14] NEWS [ ] NVDA: Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan
+2026-12-17 [17:21:14] NEWS [ ] INTC: Wells Fargo Adjusts Price Target on Intel
+2026-12-17 [17:21:14] NEWS [-] MU: Wells Fargo Downgrades Micron Technology to Equalweight
+2026-12-17 [17:21:14] NEWS [ ] TSLA: Tesla Cybercab Robotaxi Involved in Navigation Incident in Miami Beach
+2026-12-17 [17:21:14] NEWS [ ] TSLA: Tesla Senior Vice President Sells $12 Million in Shares
+2026-12-17 [17:21:14] NEWS [ ] UBER: Uber Partners with Marvel Studios for 'Avengers: Doomsday' Movie Night Bundle
+2026-12-17 [17:21:14] NEWS [+] AVGO: Reports of SpaceX-Broadcom AI Chip Partnership Denied
+2026-12-17 [17:21:14] NEWS [ ] CRM: Salesforce Announces Significant Investment in Swiss Operations
+2026-12-17 [17:21:14] NEWS [-] NVDA: House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation
+2026-12-17 [17:21:14] NEWS [ ] COIN: FreeCast Integrates Coinbase Debit Cards for MediaPay Streaming Payments
+2026-12-17 [17:21:14] NEWS [ ] AMZN: New York City Council Members and Amazon Teamsters Hold Event
+2026-12-17 [17:21:14] NEWS [ ] AAPL: Researchers Identify New iOS Malware Targeting Keychain and Apple Notes
+2026-12-17 [17:21:14] NEWS [ ] META: Meta Platforms Expands Muse AI Capabilities
+2026-12-17 [17:21:14] NEWS [ ] META: Meta Implements New Safety and Usage Restrictions for Teen Users
+2026-12-17 [17:21:14] NEWS [ ] AVGO: SpaceX Developing AI Chip With Broadcom
+2026-12-17 [17:21:14] NEWS [ ] UBER: Goldman Sachs Names Uber Among Top Three Internet Stock Picks for 2027
+2026-12-17 [17:21:14] NEWS [ ] TSLA: Tesla China Launches Limited-Time FSD Transfer Program
+2026-12-17 [17:21:14] NEWS [-] PLTR: Reports of New York Attorney General Investigation into Palantir
+2026-12-17 [17:21:14] NEWS [ ] META: Meta Begins Rolling Out Personal AI Agent 'Muse' on Smart Glasses
+2026-12-17 [17:21:14] NEWS [ ] SHOP: Mizuho Securities Maintains Shopify Buy Rating and Raises Price Target
+2026-12-17 [17:21:14] NEWS [ ] SOFI: SoFi Market Strategist Comments on AI-Linked Stock Volatility
+2026-12-17 [17:21:14] NEWS [ ] UBER: Uber Reportedly Considering New Credit Card for Uber One Members
+2026-12-17 [17:21:14] NEWS [-] META: Four US States File Lawsuit Against Meta and Other AI Firms
+2026-12-17 [17:21:14] NEWS [ ] NFLX: JPMorgan Maintains Overweight Rating on Netflix
+2026-12-17 [17:21:14] NEWS [ ] ORCL: City of Bettendorf Expands Use of Oracle NetSuite for Government
+2026-12-17 [17:21:14] NEWS [+] UBER: Uber and Illumia Announce Partnership for Campus Dining and Mobility
+2026-12-17 [17:21:14] NEWS [ ] TSLA: Tesla Applies for California Permit to Test Driverless Vehicles
+2026-12-17 [17:21:14] NEWS [+] UBER: Rivian Achieves Second Milestone in Autonomous Vehicle Partnership with Uber
+2026-12-17 [17:21:14] NEWS [ ] SHOP: OpenAI and Shopify Discussing AI Agent Checkout Confirmation Mechanism
+2026-12-17 [17:21:14] NEWS [ ] INTC: Intel Selects Bechtel to Complete Fab 62 Facility in Arizona
+2026-12-17 [17:21:14] NEWS [ ] MU: Micron Commits $90 Million to Accelerate Boise Roadway Projects
+2026-12-17 [17:21:14] NEWS [ ] AMZN: ButterflyMX Integrates with Amazon Key for Secure Property Access
+2026-12-17 [17:21:14] NEWS [ ] AVGO: Broadcom Announces New Continuous Security Capabilities for TrueSource Data Services
+2026-12-17 [17:21:14] NEWS [ ] ORCL: Oracle to Refund $13.3 Billion in Customer Prepayments Following Regulatory Changes
+2026-12-17 [17:21:14] NEWS [ ] BA: UPS Orders 20 Boeing 777 and 777-8 Freighters
+2026-12-17 [17:21:14] NEWS [ ] JPM: JPMorgan Chase Increases Stake in Vistry Group
+2026-12-17 [17:21:14] NEWS [ ] BAC: JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50
+2026-12-17 [17:21:14] NEWS [ ] PYPL: Autonomous Research Adjusts PayPal Price Target to $46 From $51
+2026-12-17 [17:21:14] NEWS [ ] COST: Costco Executive Vice President Sells $2.06 Million in Shares
+2026-12-17 [17:21:14] NEWS [ ] SNAP: Snapchat Launches 'The Real Christmas by Snapchat' UK Campaign
+2026-12-17 [17:21:14] NEWS [ ] DIS: Disney x Blockbuster Collectibles Launch at CVS
+2026-12-17 [17:21:14] NEWS [ ] CVX: Chevron CEO Mike Wirth to Participate in Goldman Sachs Energy, CleanTech & Utilities Conference 2027
+2026-12-17 [17:21:14] NEWS [-] BAC: Bank of America Cited in DOJ Debanking Investigation
+2026-12-17 [17:21:14] NEWS [-] DIS: Public Power Corporation (DEI) Partners with Disney+ in Greece
+2026-12-17 [17:21:14] NEWS [-] JPM: US Attorney Report Concludes Banks, Including JPMorgan Chase, Did Not Violate Federal Law in Debanki
+2026-12-17 [17:21:14] NEWS [ ] DIS: Disney and Marvel Collaborate with Phoenix Malls for Festive Activations in India
+2026-12-17 [17:21:14] NEWS [ ] JPM: JPMorgan Chase Withdraws Sell Rating for Smartsheet Inc.
+2026-12-17 [17:21:14] NEWS [-] JPM: JPMorgan Chase Issues Sell Rating on M&T Bank Corporation
+2026-12-17 [17:21:14] NEWS [ ] JPM: JPMorgan Chase Discloses Reduction in Ashtead Technology Holdings Stake
+2026-12-17 [17:21:14] NEWS [ ] COST: Costco Principal Accounting Officer Sells Shares
+2026-12-17 [17:21:14] NEWS [ ] COST: TRUBAR Launches Dessert-Inspired Protein Bars at Costco
+2026-12-17 [17:21:14] NEWS [ ] XOM: ExxonMobil and Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project
+2026-12-17 [17:21:14] NEWS [+] CVX: Carvolix Advances DRY Pivotal Study of ARTUS® and Expands into Western Europe
+2026-12-17 [17:21:14] NEWS [+] RIVN: Rivian Unveils D2 Rideshare Vehicle and Announces Strategic Technology Milestones
+2026-12-17 [17:21:14] NEWS [ ] PYPL: Wells Fargo Maintains PayPal Hold Rating and Raises Price Target to $61
+2026-12-17 [17:21:14] NEWS [ ] WMT: Research Highlights Walmart's AI Agent Strategy
+2026-12-17 [17:21:14] NEWS [ ] XOM: ExxonMobil and Chevron Sign Preliminary Agreements to Reestablish Operations in Iraq
+2026-12-17 [17:21:14] NEWS [ ] BAC: Bank of America Declares Preferred Stock Dividends
+2026-12-17 [17:21:14] NEWS [ ] BAC: Bank of America and JPMorgan to Finance GlobalFoundries Plants in New York
+2026-12-17 [17:21:14] NEWS [ ] HOOD: Robinhood Markets Seeks US Trust Bank Charter for Crypto Custody
+2026-12-17 [17:21:14] NEWS [+] GM: General Motors and Hyundai Deny Partnership Termination
+2026-12-17 [17:21:14] NEWS [ ] BAC: Bank of America Announces $500,000 Grant to The Milwaukee Public Museum
+2026-12-17 [17:21:14] NEWS [ ] CVX: Chevron Advances Energy Projects in Iraq
+2026-12-17 [17:21:14] NEWS [ ] CVX: Chevron and Joulent Receive Texas Air Permits for Kilby Power Plant
+2026-12-17 [17:21:14] NEWS [ ] WMT: Wet Brush and Goody Launch Limited-Edition Hair Collection Exclusively at Walmart
+2026-12-17 [17:21:24] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-17 [17:21:24] Scanner: today's stocks in play: SHOP 5.3x, UBER 3.0x, SMCI 2.8x, NKE 2.5x
+2026-12-17 [17:21:25] SHOP: first breakout already happened earlier today, not chasing it.
+2026-12-17 [17:21:25] UBER: first breakout already happened earlier today, not chasing it.
+2026-12-17 [17:21:25] SMCI: first breakout already happened earlier today, not chasing it.
+2026-12-17 [17:21:25] 12:21 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 714.94 vs open 704.89 / VWAP 711.97) | trades today 2/2
+2026-12-17 [17:21:57] 12:21 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 714.94 vs open 704.89 / VWAP 711.97) | trades today 2/2
+2026-12-17 [17:22:29] 12:22 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 714.94 vs open 704.89 / VWAP 711.97) | trades today 2/2
+2026-12-17 [17:23:00] 12:22 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 714.94 vs open 704.89 / VWAP 711.97) | trades today 2/2
+2026-12-17 [17:23:32] 12:23 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 714.94 vs open 704.89 / VWAP 711.97) | trades today 2/2
+2026-12-17 [17:24:04] 12:24 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 714.94 vs open 704.89 / VWAP 711.97) | trades today 2/2
+2026-12-17 [17:24:36] 12:24 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 714.94 vs open 704.89 / VWAP 711.97) | trades today 2/2
+2026-12-17 [17:25:08] 12:25 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:25:40] 12:25 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:26:12] 12:26 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:26:44] 12:26 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:27:16] 12:27 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:27:48] 12:27 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:28:20] 12:28 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:28:51] 12:28 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:29:23] 12:29 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:29:55] 12:29 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.28 vs open 704.89 / VWAP 712.04) | trades today 2/2
+2026-12-17 [17:30:29] 12:30 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.35 vs open 704.89 / VWAP 712.10) | trades today 2/2
+2026-12-17 [17:31:01] 12:30 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.35 vs open 704.89 / VWAP 712.10) | trades today 2/2
+2026-12-17 [17:31:33] 12:31 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.35 vs open 704.89 / VWAP 712.10) | trades today 2/2
+2026-12-17 [17:32:06] 12:32 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.35 vs open 704.89 / VWAP 712.10) | trades today 2/2
+2026-12-17 [17:32:38] 12:32 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.35 vs open 704.89 / VWAP 712.10) | trades today 2/2
+2026-12-17 [17:33:10] 12:33 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.35 vs open 704.89 / VWAP 712.10) | trades today 2/2
+2026-12-17 [17:33:41] 12:33 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.35 vs open 704.89 / VWAP 712.10) | trades today 2/2
+2026-12-17 [17:34:13] 12:34 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.35 vs open 704.89 / VWAP 712.10) | trades today 2/2
+2026-12-17 [17:34:45] 12:34 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.35 vs open 704.89 / VWAP 712.10) | trades today 2/2
+2026-12-17 [17:35:17] 12:35 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.10 vs open 704.89 / VWAP 712.19) | trades today 2/2
+2026-12-17 [17:35:49] 12:35 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.10 vs open 704.89 / VWAP 712.19) | trades today 2/2
+2026-12-17 [17:36:21] 12:36 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.10 vs open 704.89 / VWAP 712.19) | trades today 2/2
+2026-12-17 [17:36:53] 12:36 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.10 vs open 704.89 / VWAP 712.19) | trades today 2/2
+2026-12-17 [17:37:25] 12:37 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.10 vs open 704.89 / VWAP 712.19) | trades today 2/2
+2026-12-17 [17:37:56] 12:37 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.10 vs open 704.89 / VWAP 712.19) | trades today 2/2
+2026-12-17 [17:38:28] 12:38 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.10 vs open 704.89 / VWAP 712.19) | trades today 2/2
+2026-12-17 [17:39:00] 12:38 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.10 vs open 704.89 / VWAP 712.19) | trades today 2/2
+2026-12-17 [17:39:32] 12:39 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.10 vs open 704.89 / VWAP 712.19) | trades today 2/2
+2026-12-17 [17:40:06] 12:40 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:40:38] 12:40 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:41:11] 12:41 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:41:43] 12:41 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:42:15] 12:42 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:42:47] 12:42 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:43:18] 12:43 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:43:51] 12:43 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:44:23] 12:44 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:44:55] 12:44 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 715.96 vs open 704.89 / VWAP 712.22) | trades today 2/2
+2026-12-17 [17:45:27] 12:45 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.11 vs open 704.89 / VWAP 712.29) | trades today 2/2
+2026-12-17 [17:45:59] 12:45 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.11 vs open 704.89 / VWAP 712.29) | trades today 2/2
+2026-12-17 [17:46:31] 12:46 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.11 vs open 704.89 / VWAP 712.29) | trades today 2/2
+2026-12-17 [17:47:03] 12:47 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.11 vs open 704.89 / VWAP 712.29) | trades today 2/2
+2026-12-17 [17:47:35] 12:47 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.11 vs open 704.89 / VWAP 712.29) | trades today 2/2
+2026-12-17 [17:48:07] 12:48 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.11 vs open 704.89 / VWAP 712.29) | trades today 2/2
+2026-12-17 [17:48:39] 12:48 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.11 vs open 704.89 / VWAP 712.29) | trades today 2/2
+2026-12-17 [17:49:11] 12:49 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.11 vs open 704.89 / VWAP 712.29) | trades today 2/2
+2026-12-17 [17:49:43] 12:49 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.11 vs open 704.89 / VWAP 712.29) | trades today 2/2
+2026-12-17 [17:50:15] 12:50 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.83 vs open 704.89 / VWAP 712.38) | trades today 2/2
+2026-12-17 [17:50:47] 12:50 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.83 vs open 704.89 / VWAP 712.38) | trades today 2/2
+2026-12-17 [17:51:19] 12:51 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.83 vs open 704.89 / VWAP 712.38) | trades today 2/2
+2026-12-17 [17:51:51] 12:51 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.83 vs open 704.89 / VWAP 712.38) | trades today 2/2
+2026-12-17 [17:52:23] 12:52 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.83 vs open 704.89 / VWAP 712.38) | trades today 2/2
+2026-12-17 [17:52:56] 12:52 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.83 vs open 704.89 / VWAP 712.38) | trades today 2/2
+2026-12-17 [17:53:27] 12:53 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.83 vs open 704.89 / VWAP 712.38) | trades today 2/2
+2026-12-17 [17:53:59] 12:53 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.83 vs open 704.89 / VWAP 712.38) | trades today 2/2
+2026-12-17 [17:54:31] 12:54 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.83 vs open 704.89 / VWAP 712.38) | trades today 2/2
+2026-12-17 [17:55:04] 12:55 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [17:55:35] 12:55 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [17:56:08] 12:56 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [17:56:40] 12:56 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [17:57:12] 12:57 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [17:57:44] 12:57 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [17:58:16] 12:58 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [17:58:48] 12:58 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [17:59:19] 12:59 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [17:59:51] 12:59 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.75 vs open 704.89 / VWAP 712.45) | trades today 2/2
+2026-12-17 [18:00:25] 13:00 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.62 vs open 704.89 / VWAP 712.52) | trades today 2/2
+2026-12-17 [18:00:57] 13:00 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.62 vs open 704.89 / VWAP 712.52) | trades today 2/2
+2026-12-17 [18:01:29] 13:01 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.62 vs open 704.89 / VWAP 712.52) | trades today 2/2
+2026-12-17 [18:02:02] 13:01 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.62 vs open 704.89 / VWAP 712.52) | trades today 2/2
+2026-12-17 [18:02:33] 13:02 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.62 vs open 704.89 / VWAP 712.52) | trades today 2/2
+2026-12-17 [18:03:06] 13:03 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.62 vs open 704.89 / VWAP 712.52) | trades today 2/2
+2026-12-17 [18:03:37] 13:03 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.62 vs open 704.89 / VWAP 712.52) | trades today 2/2
+2026-12-17 [18:04:09] 13:04 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.62 vs open 704.89 / VWAP 712.52) | trades today 2/2
+2026-12-17 [18:04:41] 13:04 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.62 vs open 704.89 / VWAP 712.52) | trades today 2/2
+2026-12-17 [18:05:14] 13:05 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:05:46] 13:05 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:06:17] 13:06 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:06:49] 13:06 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:07:21] 13:07 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:07:53] 13:07 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:08:25] 13:08 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:08:57] 13:08 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:09:29] 13:09 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:10:01] 13:09 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.13 vs open 704.89 / VWAP 712.65) | trades today 2/2
+2026-12-17 [18:10:33] 13:10 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.97 vs open 704.89 / VWAP 712.69) | trades today 2/2
+2026-12-17 [18:11:05] 13:11 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.97 vs open 704.89 / VWAP 712.69) | trades today 2/2
+2026-12-17 [18:11:37] 13:11 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.97 vs open 704.89 / VWAP 712.69) | trades today 2/2
+2026-12-17 [18:12:09] 13:12 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.97 vs open 704.89 / VWAP 712.69) | trades today 2/2
+2026-12-17 [18:12:41] 13:12 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.97 vs open 704.89 / VWAP 712.69) | trades today 2/2
+2026-12-17 [18:13:13] 13:13 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.97 vs open 704.89 / VWAP 712.69) | trades today 2/2
+2026-12-17 [18:13:45] 13:13 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.97 vs open 704.89 / VWAP 712.69) | trades today 2/2
+2026-12-17 [18:14:17] 13:14 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.97 vs open 704.89 / VWAP 712.69) | trades today 2/2
+2026-12-17 [18:14:48] 13:14 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.97 vs open 704.89 / VWAP 712.69) | trades today 2/2
+2026-12-17 [18:15:21] 13:15 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.00 vs open 704.89 / VWAP 712.72) | trades today 2/2
+2026-12-17 [18:15:53] 13:15 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.00 vs open 704.89 / VWAP 712.72) | trades today 2/2
+2026-12-17 [18:16:24] 13:16 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.00 vs open 704.89 / VWAP 712.72) | trades today 2/2
+2026-12-17 [18:16:56] 13:16 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.00 vs open 704.89 / VWAP 712.72) | trades today 2/2
+2026-12-17 [18:17:29] 13:17 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.00 vs open 704.89 / VWAP 712.72) | trades today 2/2
+2026-12-17 [18:18:01] 13:17 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.00 vs open 704.89 / VWAP 712.72) | trades today 2/2
+2026-12-17 [18:18:32] 13:18 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.00 vs open 704.89 / VWAP 712.72) | trades today 2/2
+2026-12-17 [18:19:05] 13:19 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.00 vs open 704.89 / VWAP 712.72) | trades today 2/2
+2026-12-17 [18:19:37] 13:19 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.00 vs open 704.89 / VWAP 712.72) | trades today 2/2
+2026-12-17 [18:20:10] 13:20 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:20:42] 13:20 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:21:13] 13:21 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:21:45] 13:21 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:22:17] 13:22 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:22:49] 13:22 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:23:21] 13:23 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:23:53] 13:23 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:24:25] 13:24 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:24:56] 13:24 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.36 vs open 704.89 / VWAP 712.77) | trades today 2/2
+2026-12-17 [18:25:28] 13:25 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.28 vs open 704.89 / VWAP 712.82) | trades today 2/2
+2026-12-17 [18:26:00] 13:25 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.28 vs open 704.89 / VWAP 712.82) | trades today 2/2
+2026-12-17 [18:26:32] 13:26 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.28 vs open 704.89 / VWAP 712.82) | trades today 2/2
+2026-12-17 [18:27:04] 13:27 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.28 vs open 704.89 / VWAP 712.82) | trades today 2/2
+2026-12-17 [18:27:36] 13:27 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.28 vs open 704.89 / VWAP 712.82) | trades today 2/2
+2026-12-17 [18:28:08] 13:28 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.28 vs open 704.89 / VWAP 712.82) | trades today 2/2
+2026-12-17 [18:28:40] 13:28 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.28 vs open 704.89 / VWAP 712.82) | trades today 2/2
+2026-12-17 [18:29:12] 13:29 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.28 vs open 704.89 / VWAP 712.82) | trades today 2/2
+2026-12-17 [18:29:44] 13:29 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.28 vs open 704.89 / VWAP 712.82) | trades today 2/2
+2026-12-17 [18:30:17] NKE: blocked by risk manager - max 2 trades per day reached
+2026-12-17 [18:30:17] 13:30 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.59 vs open 704.89 / VWAP 712.89) | trades today 2/2
+2026-12-17 [18:30:50] 13:30 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.59 vs open 704.89 / VWAP 712.89) | trades today 2/2
+2026-12-17 [18:31:21] 13:31 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.59 vs open 704.89 / VWAP 712.89) | trades today 2/2
+2026-12-17 [18:31:53] 13:31 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.59 vs open 704.89 / VWAP 712.89) | trades today 2/2
+2026-12-17 [18:32:25] 13:32 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.59 vs open 704.89 / VWAP 712.89) | trades today 2/2
+2026-12-17 [18:32:57] 13:32 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.59 vs open 704.89 / VWAP 712.89) | trades today 2/2
+2026-12-17 [18:33:29] 13:33 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.59 vs open 704.89 / VWAP 712.89) | trades today 2/2
+2026-12-17 [18:34:01] 13:33 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.59 vs open 704.89 / VWAP 712.89) | trades today 2/2
+2026-12-17 [18:34:33] 13:34 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.59 vs open 704.89 / VWAP 712.89) | trades today 2/2
+2026-12-17 [18:35:06] 13:35 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:35:38] 13:35 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:36:10] 13:36 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:36:41] 13:36 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:37:13] 13:37 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:37:45] 13:37 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:38:17] 13:38 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:38:49] 13:38 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:39:21] 13:39 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:39:52] 13:39 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.43 vs open 704.89 / VWAP 712.95) | trades today 2/2
+2026-12-17 [18:40:24] 13:40 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.05 vs open 704.89 / VWAP 712.99) | trades today 2/2
+2026-12-17 [18:40:56] 13:40 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.05 vs open 704.89 / VWAP 712.99) | trades today 2/2
+2026-12-17 [18:41:28] 13:41 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.05 vs open 704.89 / VWAP 712.99) | trades today 2/2
+2026-12-17 [18:42:00] 13:41 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.05 vs open 704.89 / VWAP 712.99) | trades today 2/2
+2026-12-17 [18:42:32] 13:42 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.05 vs open 704.89 / VWAP 712.99) | trades today 2/2
+2026-12-17 [18:43:04] 13:43 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.05 vs open 704.89 / VWAP 712.99) | trades today 2/2
+2026-12-17 [18:43:36] 13:43 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.05 vs open 704.89 / VWAP 712.99) | trades today 2/2
+2026-12-17 [18:44:08] 13:44 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.05 vs open 704.89 / VWAP 712.99) | trades today 2/2
+2026-12-17 [18:44:40] 13:44 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.05 vs open 704.89 / VWAP 712.99) | trades today 2/2
+2026-12-17 [18:45:13] 13:45 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:45:44] 13:45 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:46:16] 13:46 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:46:48] 13:46 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:47:20] 13:47 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:47:52] 13:47 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:48:23] 13:48 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:48:55] 13:48 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:49:27] 13:49 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:49:59] 13:49 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.54 vs open 704.89 / VWAP 713.02) | trades today 2/2
+2026-12-17 [18:50:31] 13:50 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.84 vs open 704.89 / VWAP 713.04) | trades today 2/2
+2026-12-17 [18:51:03] 13:51 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.84 vs open 704.89 / VWAP 713.04) | trades today 2/2
+2026-12-17 [18:51:35] 13:51 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.84 vs open 704.89 / VWAP 713.04) | trades today 2/2
+2026-12-17 [18:52:06] 13:52 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.84 vs open 704.89 / VWAP 713.04) | trades today 2/2
+2026-12-17 [18:52:38] 13:52 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.84 vs open 704.89 / VWAP 713.04) | trades today 2/2
+2026-12-17 [18:53:10] 13:53 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.84 vs open 704.89 / VWAP 713.04) | trades today 2/2
+2026-12-17 [18:53:42] 13:53 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.84 vs open 704.89 / VWAP 713.04) | trades today 2/2
+2026-12-17 [18:54:14] 13:54 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.84 vs open 704.89 / VWAP 713.04) | trades today 2/2
+2026-12-17 [18:54:46] 13:54 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.84 vs open 704.89 / VWAP 713.04) | trades today 2/2
+2026-12-17 [18:55:17] 13:55 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.08 vs open 704.89 / VWAP 713.06) | trades today 2/2
+2026-12-17 [18:55:49] 13:55 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.08 vs open 704.89 / VWAP 713.06) | trades today 2/2
+2026-12-17 [18:56:21] 13:56 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.08 vs open 704.89 / VWAP 713.06) | trades today 2/2
+2026-12-17 [18:56:53] 13:56 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.08 vs open 704.89 / VWAP 713.06) | trades today 2/2
+2026-12-17 [18:57:25] 13:57 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.08 vs open 704.89 / VWAP 713.06) | trades today 2/2
+2026-12-17 [18:57:57] 13:57 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.08 vs open 704.89 / VWAP 713.06) | trades today 2/2
+2026-12-17 [18:58:29] 13:58 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.08 vs open 704.89 / VWAP 713.06) | trades today 2/2
+2026-12-17 [18:59:01] 13:58 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.08 vs open 704.89 / VWAP 713.06) | trades today 2/2
+2026-12-17 [18:59:33] 13:59 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.08 vs open 704.89 / VWAP 713.06) | trades today 2/2
+2026-12-17 [19:00:08] 14:00 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:00:40] 14:00 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:01:13] 14:01 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:01:45] 14:01 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:02:16] NEWS [ ] NFLX: Netflix and Other Streaming Services to Face Stricter UK Regulations
+2026-12-17 [19:02:16] NEWS [-] NVDA: Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation
+2026-12-17 [19:02:16] NEWS [ ] AAPL: Apple Launches Self Service Repair Program in India
+2026-12-17 [19:02:16] NEWS [ ] MSFT: Microsoft Joins US Government Voluntary AI Safety Agreement
+2026-12-17 [19:02:16] NEWS [ ] AMZN: Amazon Joins Voluntary AI Safety Agreement
+2026-12-17 [19:02:16] NEWS [ ] AMD: Wells Fargo Maintains Buy Rating on Advanced Micro Devices
+2026-12-17 [19:02:16] NEWS [ ] DIS: ABC Renews 'Jimmy Kimmel Live!' Through May 2028
+2026-12-17 [19:02:16] NEWS [ ] JPM: J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE)
+2026-12-17 [19:02:17] 14:02 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:02:49] 14:02 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:03:20] NEWS [ ] COIN: Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryptography
+2026-12-17 [19:03:20] NEWS [ ] HOOD: Robinhood Applies to Establish National Trust Bank
+2026-12-17 [19:03:21] 14:03 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:03:53] 14:03 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:04:26] 14:04 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:04:58] 14:04 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.10 vs open 704.89 / VWAP 713.08) | trades today 2/2
+2026-12-17 [19:05:29] NEWS [ ] GM: General Motors Expands Energy Pass Charging Network with Red E Sites
+2026-12-17 [19:05:30] 14:05 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.22 vs open 704.89 / VWAP 713.14) | trades today 2/2
+2026-12-17 [19:06:02] 14:06 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.22 vs open 704.89 / VWAP 713.14) | trades today 2/2
+2026-12-17 [19:06:35] 14:06 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.22 vs open 704.89 / VWAP 713.14) | trades today 2/2
+2026-12-17 [19:07:07] 14:07 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.22 vs open 704.89 / VWAP 713.14) | trades today 2/2
+2026-12-17 [19:07:39] 14:07 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.22 vs open 704.89 / VWAP 713.14) | trades today 2/2
+2026-12-17 [19:08:11] 14:08 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.22 vs open 704.89 / VWAP 713.14) | trades today 2/2
+2026-12-17 [19:08:43] 14:08 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.22 vs open 704.89 / VWAP 713.14) | trades today 2/2
+2026-12-17 [19:09:15] 14:09 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.22 vs open 704.89 / VWAP 713.14) | trades today 2/2
+2026-12-17 [19:09:47] 14:09 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.22 vs open 704.89 / VWAP 713.14) | trades today 2/2
+2026-12-17 [19:10:20] 14:10 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.44 vs open 704.89 / VWAP 713.16) | trades today 2/2
+2026-12-17 [19:10:52] 14:10 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.44 vs open 704.89 / VWAP 713.16) | trades today 2/2
+2026-12-17 [19:11:24] 14:11 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.44 vs open 704.89 / VWAP 713.16) | trades today 2/2
+2026-12-17 [19:11:56] 14:11 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.44 vs open 704.89 / VWAP 713.16) | trades today 2/2
+2026-12-17 [19:12:28] 14:12 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.44 vs open 704.89 / VWAP 713.16) | trades today 2/2
+2026-12-17 [19:13:00] 14:12 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.44 vs open 704.89 / VWAP 713.16) | trades today 2/2
+2026-12-17 [19:13:32] 14:13 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.44 vs open 704.89 / VWAP 713.16) | trades today 2/2
+2026-12-17 [19:14:05] 14:14 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.44 vs open 704.89 / VWAP 713.16) | trades today 2/2
+2026-12-17 [19:14:37] 14:14 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.44 vs open 704.89 / VWAP 713.16) | trades today 2/2
+2026-12-17 [19:15:11] 14:15 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:15:43] 14:15 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:16:16] 14:16 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:16:48] 14:16 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:17:20] 14:17 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:17:52] 14:17 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:18:24] 14:18 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:18:56] 14:18 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:19:28] 14:19 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:20:01] 14:19 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.61 vs open 704.89 / VWAP 713.21) | trades today 2/2
+2026-12-17 [19:20:33] 14:20 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.67 vs open 704.89 / VWAP 713.24) | trades today 2/2
+2026-12-17 [19:21:06] 14:21 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.67 vs open 704.89 / VWAP 713.24) | trades today 2/2
+2026-12-17 [19:21:38] 14:21 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.67 vs open 704.89 / VWAP 713.24) | trades today 2/2
+2026-12-17 [19:22:10] 14:22 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.67 vs open 704.89 / VWAP 713.24) | trades today 2/2
+2026-12-17 [19:22:42] 14:22 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.67 vs open 704.89 / VWAP 713.24) | trades today 2/2
+2026-12-17 [19:23:14] 14:23 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.67 vs open 704.89 / VWAP 713.24) | trades today 2/2
+2026-12-17 [19:23:46] 14:23 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.67 vs open 704.89 / VWAP 713.24) | trades today 2/2
+2026-12-17 [19:24:18] 14:24 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.67 vs open 704.89 / VWAP 713.24) | trades today 2/2
+2026-12-17 [19:24:50] 14:24 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.67 vs open 704.89 / VWAP 713.24) | trades today 2/2
+2026-12-17 [19:25:22] 14:25 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.66 vs open 704.89 / VWAP 713.28) | trades today 2/2
+2026-12-17 [19:25:54] 14:25 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.66 vs open 704.89 / VWAP 713.28) | trades today 2/2
+2026-12-17 [19:26:26] 14:26 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.66 vs open 704.89 / VWAP 713.28) | trades today 2/2
+2026-12-17 [19:26:59] 14:26 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.66 vs open 704.89 / VWAP 713.28) | trades today 2/2
+2026-12-17 [19:27:31] 14:27 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.66 vs open 704.89 / VWAP 713.28) | trades today 2/2
+2026-12-17 [19:28:03] 14:28 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.66 vs open 704.89 / VWAP 713.28) | trades today 2/2
+2026-12-17 [19:28:35] 14:28 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.66 vs open 704.89 / VWAP 713.28) | trades today 2/2
+2026-12-17 [19:29:07] 14:29 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.66 vs open 704.89 / VWAP 713.28) | trades today 2/2
+2026-12-17 [19:29:39] 14:29 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.66 vs open 704.89 / VWAP 713.28) | trades today 2/2
+2026-12-17 [19:30:13] 14:30 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.33 vs open 704.89 / VWAP 713.32) | trades today 2/2
+2026-12-17 [19:30:46] 14:30 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.33 vs open 704.89 / VWAP 713.32) | trades today 2/2
+2026-12-17 [19:31:18] 14:31 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.33 vs open 704.89 / VWAP 713.32) | trades today 2/2
+2026-12-17 [19:31:50] 14:31 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.33 vs open 704.89 / VWAP 713.32) | trades today 2/2
+2026-12-17 [19:32:22] 14:32 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.33 vs open 704.89 / VWAP 713.32) | trades today 2/2
+2026-12-17 [19:32:55] 14:32 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.33 vs open 704.89 / VWAP 713.32) | trades today 2/2
+2026-12-17 [19:33:27] 14:33 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.33 vs open 704.89 / VWAP 713.32) | trades today 2/2
+2026-12-17 [19:33:59] 14:33 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.33 vs open 704.89 / VWAP 713.32) | trades today 2/2
+2026-12-17 [19:34:31] 14:34 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.33 vs open 704.89 / VWAP 713.32) | trades today 2/2
+2026-12-17 [19:35:04] 14:35 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:35:36] 14:35 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:36:09] 14:36 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:36:41] 14:36 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:37:13] 14:37 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:37:45] 14:37 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:38:17] 14:38 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:38:49] 14:38 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:39:22] 14:39 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:39:54] 14:39 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.19 vs open 704.89 / VWAP 713.40) | trades today 2/2
+2026-12-17 [19:40:26] 14:40 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.55 vs open 704.89 / VWAP 713.43) | trades today 2/2
+2026-12-17 [19:40:58] 14:40 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.55 vs open 704.89 / VWAP 713.43) | trades today 2/2
+2026-12-17 [19:41:30] 14:41 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.55 vs open 704.89 / VWAP 713.43) | trades today 2/2
+2026-12-17 [19:42:03] 14:42 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.55 vs open 704.89 / VWAP 713.43) | trades today 2/2
+2026-12-17 [19:42:35] 14:42 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.55 vs open 704.89 / VWAP 713.43) | trades today 2/2
+2026-12-17 [19:43:08] 14:43 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.55 vs open 704.89 / VWAP 713.43) | trades today 2/2
+2026-12-17 [19:43:40] 14:43 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.55 vs open 704.89 / VWAP 713.43) | trades today 2/2
+2026-12-17 [19:44:12] 14:44 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.55 vs open 704.89 / VWAP 713.43) | trades today 2/2
+2026-12-17 [19:44:45] 14:44 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 716.55 vs open 704.89 / VWAP 713.43) | trades today 2/2
+2026-12-17 [19:45:17] 14:45 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.35 vs open 704.89 / VWAP 713.46) | trades today 2/2
+2026-12-17 [19:45:50] 14:45 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.35 vs open 704.89 / VWAP 713.46) | trades today 2/2
+2026-12-17 [19:46:22] 14:46 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.35 vs open 704.89 / VWAP 713.46) | trades today 2/2
+2026-12-17 [19:46:54] 14:46 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.35 vs open 704.89 / VWAP 713.46) | trades today 2/2
+2026-12-17 [19:47:26] 14:47 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.35 vs open 704.89 / VWAP 713.46) | trades today 2/2
+2026-12-17 [19:47:58] 14:47 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.35 vs open 704.89 / VWAP 713.46) | trades today 2/2
+2026-12-17 [19:48:31] 14:48 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.35 vs open 704.89 / VWAP 713.46) | trades today 2/2
+2026-12-17 [19:49:03] 14:49 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.35 vs open 704.89 / VWAP 713.46) | trades today 2/2
+2026-12-17 [19:49:35] 14:49 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.35 vs open 704.89 / VWAP 713.46) | trades today 2/2
+2026-12-17 [19:50:09] 14:50 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:50:41] 14:50 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:51:13] 14:51 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:51:45] 14:51 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:52:18] 14:52 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:52:50] 14:52 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:53:22] 14:53 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:53:54] 14:53 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:54:26] 14:54 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:54:59] 14:54 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.34 vs open 704.89 / VWAP 713.49) | trades today 2/2
+2026-12-17 [19:55:31] 14:55 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.82 vs open 704.89 / VWAP 713.52) | trades today 2/2
+2026-12-17 [19:56:03] 14:56 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.82 vs open 704.89 / VWAP 713.52) | trades today 2/2
+2026-12-17 [19:56:35] 14:56 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.82 vs open 704.89 / VWAP 713.52) | trades today 2/2
+2026-12-17 [19:57:08] 14:57 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.82 vs open 704.89 / VWAP 713.52) | trades today 2/2
+2026-12-17 [19:57:40] 14:57 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.82 vs open 704.89 / VWAP 713.52) | trades today 2/2
+2026-12-17 [19:58:12] 14:58 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.82 vs open 704.89 / VWAP 713.52) | trades today 2/2
+2026-12-17 [19:58:45] 14:58 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.82 vs open 704.89 / VWAP 713.52) | trades today 2/2
+2026-12-17 [19:59:17] 14:59 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.82 vs open 704.89 / VWAP 713.52) | trades today 2/2
+2026-12-17 [19:59:49] 14:59 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.82 vs open 704.89 / VWAP 713.52) | trades today 2/2
+2026-12-17 [20:00:23] 15:00 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.21 vs open 704.89 / VWAP 713.56) | trades today 2/2
+2026-12-17 [20:00:56] 15:00 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.21 vs open 704.89 / VWAP 713.56) | trades today 2/2
+2026-12-17 [20:01:28] 15:01 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.21 vs open 704.89 / VWAP 713.56) | trades today 2/2
+2026-12-17 [20:02:00] 15:01 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.21 vs open 704.89 / VWAP 713.56) | trades today 2/2
+2026-12-17 [20:02:31] NEWS [ ] JPM: J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey
+2026-12-17 [20:02:33] 15:02 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.21 vs open 704.89 / VWAP 713.56) | trades today 2/2
+2026-12-17 [20:03:05] 15:03 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.21 vs open 704.89 / VWAP 713.56) | trades today 2/2
+2026-12-17 [20:03:37] 15:03 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.21 vs open 704.89 / VWAP 713.56) | trades today 2/2
+2026-12-17 [20:04:09] 15:04 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.21 vs open 704.89 / VWAP 713.56) | trades today 2/2
+2026-12-17 [20:04:41] 15:04 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.21 vs open 704.89 / VWAP 713.56) | trades today 2/2
+2026-12-17 [20:05:14] 15:05 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.37 vs open 704.89 / VWAP 713.63) | trades today 2/2
+2026-12-17 [20:05:47] 15:05 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.37 vs open 704.89 / VWAP 713.63) | trades today 2/2
+2026-12-17 [20:06:19] 15:06 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.37 vs open 704.89 / VWAP 713.63) | trades today 2/2
+2026-12-17 [20:06:51] 15:06 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.37 vs open 704.89 / VWAP 713.63) | trades today 2/2
+2026-12-17 [20:07:23] 15:07 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.37 vs open 704.89 / VWAP 713.63) | trades today 2/2
+2026-12-17 [20:07:56] 15:07 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.37 vs open 704.89 / VWAP 713.63) | trades today 2/2
+2026-12-17 [20:08:28] 15:08 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.37 vs open 704.89 / VWAP 713.63) | trades today 2/2
+2026-12-17 [20:09:00] 15:08 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.37 vs open 704.89 / VWAP 713.63) | trades today 2/2
+2026-12-17 [20:09:32] 15:09 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.37 vs open 704.89 / VWAP 713.63) | trades today 2/2
+2026-12-17 [20:10:06] 15:10 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:10:38] 15:10 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:11:10] 15:11 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:11:42] 15:11 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:12:15] 15:12 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:12:47] 15:12 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:13:19] 15:13 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:13:51] 15:13 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:14:24] 15:14 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:14:56] 15:14 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.00 vs open 704.89 / VWAP 713.69) | trades today 2/2
+2026-12-17 [20:15:29] 15:15 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.31 vs open 704.89 / VWAP 713.80) | trades today 2/2
+2026-12-17 [20:16:01] 15:15 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.31 vs open 704.89 / VWAP 713.80) | trades today 2/2
+2026-12-17 [20:16:33] 15:16 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.31 vs open 704.89 / VWAP 713.80) | trades today 2/2
+2026-12-17 [20:17:05] 15:17 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.31 vs open 704.89 / VWAP 713.80) | trades today 2/2
+2026-12-17 [20:17:38] 15:17 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.31 vs open 704.89 / VWAP 713.80) | trades today 2/2
+2026-12-17 [20:18:10] 15:18 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.31 vs open 704.89 / VWAP 713.80) | trades today 2/2
+2026-12-17 [20:18:42] 15:18 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.31 vs open 704.89 / VWAP 713.80) | trades today 2/2
+2026-12-17 [20:19:14] 15:19 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.31 vs open 704.89 / VWAP 713.80) | trades today 2/2
+2026-12-17 [20:19:46] 15:19 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.31 vs open 704.89 / VWAP 713.80) | trades today 2/2
+2026-12-17 [20:20:18] 15:20 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.28 vs open 704.89 / VWAP 713.88) | trades today 2/2
+2026-12-17 [20:20:51] 15:20 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.28 vs open 704.89 / VWAP 713.88) | trades today 2/2
+2026-12-17 [20:21:23] 15:21 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.28 vs open 704.89 / VWAP 713.88) | trades today 2/2
+2026-12-17 [20:21:55] 15:21 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.28 vs open 704.89 / VWAP 713.88) | trades today 2/2
+2026-12-17 [20:22:27] 15:22 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.28 vs open 704.89 / VWAP 713.88) | trades today 2/2
+2026-12-17 [20:22:59] 15:22 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.28 vs open 704.89 / VWAP 713.88) | trades today 2/2
+2026-12-17 [20:23:32] 15:23 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.28 vs open 704.89 / VWAP 713.88) | trades today 2/2
+2026-12-17 [20:24:04] 15:24 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.28 vs open 704.89 / VWAP 713.88) | trades today 2/2
+2026-12-17 [20:24:36] 15:24 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.28 vs open 704.89 / VWAP 713.88) | trades today 2/2
+2026-12-17 [20:25:11] 15:25 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:25:43] 15:25 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:26:15] 15:26 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:26:47] 15:26 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:27:19] 15:27 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:27:52] 15:27 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:28:24] 15:28 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:28:56] 15:28 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:29:28] 15:29 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:30:01] 15:29 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.38 vs open 704.89 / VWAP 713.93) | trades today 2/2
+2026-12-17 [20:30:34] 15:30 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.53 vs open 704.89 / VWAP 713.97) | trades today 2/2
+2026-12-17 [20:31:07] 15:31 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.53 vs open 704.89 / VWAP 713.97) | trades today 2/2
+2026-12-17 [20:31:39] 15:31 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.53 vs open 704.89 / VWAP 713.97) | trades today 2/2
+2026-12-17 [20:32:11] 15:32 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.53 vs open 704.89 / VWAP 713.97) | trades today 2/2
+2026-12-17 [20:32:43] 15:32 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.53 vs open 704.89 / VWAP 713.97) | trades today 2/2
+2026-12-17 [20:33:16] 15:33 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.53 vs open 704.89 / VWAP 713.97) | trades today 2/2
+2026-12-17 [20:33:48] 15:33 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.53 vs open 704.89 / VWAP 713.97) | trades today 2/2
+2026-12-17 [20:34:20] 15:34 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.53 vs open 704.89 / VWAP 713.97) | trades today 2/2
+2026-12-17 [20:34:52] 15:34 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 718.53 vs open 704.89 / VWAP 713.97) | trades today 2/2
+2026-12-17 [20:35:24] 15:35 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.93 vs open 704.89 / VWAP 714.05) | trades today 2/2
+2026-12-17 [20:35:56] 15:35 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.93 vs open 704.89 / VWAP 714.05) | trades today 2/2
+2026-12-17 [20:36:29] 15:36 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.93 vs open 704.89 / VWAP 714.05) | trades today 2/2
+2026-12-17 [20:37:01] 15:36 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.93 vs open 704.89 / VWAP 714.05) | trades today 2/2
+2026-12-17 [20:37:33] 15:37 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.93 vs open 704.89 / VWAP 714.05) | trades today 2/2
+2026-12-17 [20:38:05] 15:38 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.93 vs open 704.89 / VWAP 714.05) | trades today 2/2
+2026-12-17 [20:38:38] 15:38 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.93 vs open 704.89 / VWAP 714.05) | trades today 2/2
+2026-12-17 [20:39:10] 15:39 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.93 vs open 704.89 / VWAP 714.05) | trades today 2/2
+2026-12-17 [20:39:42] 15:39 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.93 vs open 704.89 / VWAP 714.05) | trades today 2/2
+2026-12-17 [20:40:16] 15:40 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.45 vs open 704.89 / VWAP 714.11) | trades today 2/2
+2026-12-17 [20:40:48] 15:40 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.45 vs open 704.89 / VWAP 714.11) | trades today 2/2
+2026-12-17 [20:41:20] 15:41 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.45 vs open 704.89 / VWAP 714.11) | trades today 2/2
+2026-12-17 [20:41:53] 15:41 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.45 vs open 704.89 / VWAP 714.11) | trades today 2/2
+2026-12-17 [20:42:25] 15:42 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.45 vs open 704.89 / VWAP 714.11) | trades today 2/2
+2026-12-17 [20:42:57] 15:42 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.45 vs open 704.89 / VWAP 714.11) | trades today 2/2
+2026-12-17 [20:43:30] 15:43 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.45 vs open 704.89 / VWAP 714.11) | trades today 2/2
+2026-12-17 [20:44:02] 15:44 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.45 vs open 704.89 / VWAP 714.11) | trades today 2/2
+2026-12-17 [20:44:35] 15:44 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.45 vs open 704.89 / VWAP 714.11) | trades today 2/2
+2026-12-17 [20:45:10] 15:45 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:45:43] 15:45 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:46:15] 15:46 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:46:47] 15:46 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:47:20] 15:47 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:47:52] 15:47 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:48:24] 15:48 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:48:56] 15:48 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:49:28] 15:49 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:50:01] 15:49 ET | in play: SHOP, UBER, SMCI, NKE | market filter ON (SPY 717.50 vs open 704.89 / VWAP 714.15) | trades today 2/2
+2026-12-17 [20:50:32] Risk manager: closing all positions before the bell.
+2026-12-17 [20:51:03] Risk manager: closing all positions before the bell.
+2026-12-17 [21:00:22] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-17 [21:00:22] No more trading today. Shutting down until the next scheduled start.
