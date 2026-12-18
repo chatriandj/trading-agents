@@ -15594,3 +15594,441 @@ TimeoutError: The read operation timed out
 2026-12-17 [20:51:03] Risk manager: closing all positions before the bell.
 2026-12-17 [21:00:22] Market closed. Next open: 2026-12-18 09:30 ET
 2026-12-17 [21:00:22] No more trading today. Shutting down until the next scheduled start.
+2026-12-18 [11:41:59] Connected (strategy v2: stocks in play). Paper equity 100,021.70 | bot budget 10,000 | $50 risk per trade
+2026-12-18 [11:42:00] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [11:47:01] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [11:52:01] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [11:57:02] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:02:02] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:07:03] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:12:04] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:17:04] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:22:05] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:27:05] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:32:06] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:37:07] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:42:07] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:47:08] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:52:08] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [12:57:09] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:02:09] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:07:10] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:12:11] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:17:11] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:22:12] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:27:12] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:32:13] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:37:14] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:42:14] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:47:15] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:52:15] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [13:57:16] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [14:02:17] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [14:07:17] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [14:12:18] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [14:17:18] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [14:22:19] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [14:27:20] Market closed. Next open: 2026-12-18 09:30 ET
+2026-12-18 [14:30:04] NEWS [+] UBER: Uber and Darden Restaurants Form Exclusive Long-Term Partnership
+2026-12-18 [14:30:04] NEWS [ ] AAPL: Apple Inc. Legal Proceedings Regarding iOS 26 Leaks
+2026-12-18 [14:30:04] NEWS [-] NVDA: US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe
+2026-12-18 [14:30:04] NEWS [ ] COIN: Coinbase Launches 'Coinbase Collect' for On-Chain Trading Cards
+2026-12-18 [14:30:04] NEWS [ ] CRM: Ellipsis Health Raises $70 Million Series B Funding Co-Led by Salesforce
+2026-12-18 [14:30:04] NEWS [+] MU: Micron Technology Reports Record First-Quarter Fiscal 2027 Results and Announces $36 Billion Stock R
+2026-12-18 [14:30:04] NEWS [ ] AAPL: 00x Expands Research Farm Using Apple Mac mini M4 Computers
+2026-12-18 [14:30:04] NEWS [ ] CRM: Salesforce Contributes to NVIDIA Nemotron Model Performance Gains
+2026-12-18 [14:30:04] NEWS [ ] CRM: CloudFiles Launches MCP Server for Salesforce Integration
+2026-12-18 [14:30:04] NEWS [-] META: UK High Court Dismisses Meta's Legal Challenge Against Ofcom Penalty Calculations
+2026-12-18 [14:30:04] NEWS [ ] INTC: Intel Releases Slim Bootloader 26.06
+2026-12-18 [14:30:04] NEWS [ ] INTC: DFI Presents Intel-Powered Edge-AI Platforms at Embedded World 2026
+2026-12-18 [14:30:04] NEWS [ ] NFLX: Netflix Korea Greenlights 'Men of the Harem' Adaptation
+2026-12-18 [14:30:04] NEWS [-] AMZN: Amazon Pay India CEO Vikas Bansal Resigns
+2026-12-18 [14:30:04] NEWS [-] MSFT: Microsoft Issues Security Guidance on Agentic AI Cyberattacks
+2026-12-18 [14:30:04] NEWS [ ] META: Meta Plans Enterprise Version of Muse AI Assistant for 2027
+2026-12-18 [14:30:04] NEWS [ ] MU: Micron and Wolfspeed Announce $600 Million Strategic Collaboration
+2026-12-18 [14:30:04] NEWS [+] ORCL: Natural Gas Pipeline Approved for Oracle's AI Data Center
+2026-12-18 [14:30:04] NEWS [ ] AMZN: Amazon Advances Reclaimed Water Project for Canton Data Center
+2026-12-18 [14:30:04] NEWS [ ] NVDA: NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers
+2026-12-18 [14:30:04] NEWS [ ] AMD: Advanced Micro Devices Insider Sold Shares Worth $4,165,304
+2026-12-18 [14:30:04] NEWS [+] MU: Micron Reports Record Fiscal Q1 2027 Financial Results
+2026-12-18 [14:30:04] NEWS [ ] AMZN: New York City Council Passes Delivery Protection Act Targeting Amazon's DSP Model
+2026-12-18 [14:30:04] NEWS [ ] ORCL: Oracle Reports $555 Million Restructuring Charge
+2026-12-18 [14:30:04] NEWS [ ] ORCL: VeriKlick Joins Oracle PartnerNetwork
+2026-12-18 [14:30:04] NEWS [ ] COIN: Coinbase's Base Network Forms Working Group for Quantum-Resistant Cryptography
+2026-12-18 [14:30:04] NEWS [ ] NFLX: Netflix and Other Streaming Services to Face Stricter UK Regulations
+2026-12-18 [14:30:04] NEWS [-] NVDA: Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation
+2026-12-18 [14:30:04] NEWS [ ] AAPL: Apple Launches Self Service Repair Program in India
+2026-12-18 [14:30:04] NEWS [ ] MSFT: Microsoft Joins US Government Voluntary AI Safety Agreement
+2026-12-18 [14:30:04] NEWS [ ] AMZN: Amazon Joins Voluntary AI Safety Agreement
+2026-12-18 [14:30:04] NEWS [ ] AMD: Wells Fargo Maintains Buy Rating on Advanced Micro Devices
+2026-12-18 [14:30:04] NEWS [ ] CRM: Morgan Stanley Adjusts Salesforce Price Target
+2026-12-18 [14:30:04] NEWS [ ] SHOP: Piper Sandler Raises Shopify Price Target
+2026-12-18 [14:30:04] NEWS [ ] MU: Micron Announces $25 Billion Investment in New York Advanced Packaging Facility
+2026-12-18 [14:30:04] NEWS [ ] META: Meta to Implement Monthly AI Token Budgets for Employees
+2026-12-18 [14:30:04] NEWS [ ] AMZN: Amazon Opposes New York City Legislative Ordinance
+2026-12-18 [14:30:04] NEWS [ ] SMCI: Supermicro Launches 20PB Petascale All-Flash Storage Server
+2026-12-18 [14:30:04] NEWS [ ] NVDA: Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls
+2026-12-18 [14:30:04] NEWS [+] MSFT: Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit
+2026-12-18 [14:30:04] NEWS [ ] AMD: AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China
+2026-12-18 [14:30:04] NEWS [ ] NKE: Analysts Adjust Nike Price Targets Following Quarterly Results
+2026-12-18 [14:30:04] NEWS [ ] DIS: EU Reviews Regulations for Streaming Content Quotas
+2026-12-18 [14:30:04] NEWS [ ] JPM: JPMorgan Chase and Bank of America to Finance GlobalFoundries Chip Project
+2026-12-18 [14:30:04] NEWS [ ] JPM: JPMorgan Chase Targeting July 2027 for Post-Quantum Encryption
+2026-12-18 [14:30:04] NEWS [ ] BA: Boeing and Airbus Aircraft Deliveries to VietJet to Resume Following Settlement
+2026-12-18 [14:30:04] NEWS [+] COST: Sports Research Expands Costco Partnership with Five New Product Launches
+2026-12-18 [14:30:04] NEWS [ ] DIS: Disney Executive Vice President Sells Company Shares
+2026-12-18 [14:30:04] NEWS [+] F: Ford Reports 40% Increase in Electric Vehicle Sales in Greece
+2026-12-18 [14:30:04] NEWS [ ] CVX: Chevron-Operated Offshore Exploration in Uruguay Paused by Court Injunction
+2026-12-18 [14:30:04] NEWS [ ] NKE: NIKE, Inc. Reports Fiscal Q2 2027 Financial Results
+2026-12-18 [14:30:04] NEWS [+] DIS: Disney Receives Court Approval to License Character.AI Technology
+2026-12-18 [14:30:04] NEWS [ ] JPM: J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey
+2026-12-18 [14:30:04] NEWS [ ] GM: General Motors Expands Energy Pass Charging Network with Red E Sites
+2026-12-18 [14:30:04] NEWS [ ] HOOD: Robinhood Applies to Establish National Trust Bank
+2026-12-18 [14:30:04] NEWS [ ] DIS: ABC Renews 'Jimmy Kimmel Live!' Through May 2028
+2026-12-18 [14:30:04] NEWS [ ] JPM: J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE)
+2026-12-18 [14:30:04] NEWS [ ] BA: UPS Orders 20 Boeing 777 and 777-8 Freighters
+2026-12-18 [14:30:04] NEWS [ ] JPM: JPMorgan Chase Increases Stake in Vistry Group
+2026-12-18 [14:30:04] NEWS [ ] BAC: JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50
+2026-12-18 [14:30:04] NEWS [ ] PYPL: Autonomous Research Adjusts PayPal Price Target to $46 From $51
+2026-12-18 [14:30:04] NEWS [ ] COST: Costco Executive Vice President Sells $2.06 Million in Shares
+2026-12-18 [14:30:04] NEWS [ ] SNAP: Snapchat Launches 'The Real Christmas by Snapchat' UK Campaign
+2026-12-18 [14:30:04] NEWS [ ] DIS: Disney x Blockbuster Collectibles Launch at CVS
+2026-12-18 [14:30:04] NEWS [ ] CVX: Chevron CEO Mike Wirth to Participate in Goldman Sachs Energy, CleanTech & Utilities Conference 2027
+2026-12-18 [14:30:18] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-18 [14:30:19] 09:30 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-18 [14:30:52] 09:30 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-18 [14:31:24] 09:31 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-18 [14:31:55] 09:31 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-18 [14:32:26] NEWS [ ] NVDA: NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers
+2026-12-18 [14:32:26] NEWS [ ] PYPL: BMO Capital Adjusts Price Target on PayPal Holdings to $56 From $59
+2026-12-18 [14:32:26] NEWS [ ] BAC: US Banks Face Heightened Cybersecurity Concerns Amid AI-Driven Threats
+2026-12-18 [14:32:27] 09:32 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-18 [14:32:59] 09:32 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-18 [14:33:30] NEWS [ ] TSLA: Tesla Cybercab Involved in Road Barrier Collision
+2026-12-18 [14:33:30] NEWS [ ] TSLA: Seaport Global Securities Adjusts Tesla Price Target
+2026-12-18 [14:33:30] NEWS [ ] COST: Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs
+2026-12-18 [14:33:30] NEWS [+] XOM: Mizuho Securities Upgrades Exxon Mobil to Outperform
+2026-12-18 [14:33:30] NEWS [+] GM: GM Defense Awarded Subcontract to Manufacture Tomahawk Missile Components
+2026-12-18 [14:33:31] 09:33 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-18 [14:34:03] 09:34 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-18 [14:34:34] 09:34 ET | in play: none | market filter off (no SPY data) | trades today 0/2
+2026-12-18 [14:35:07] Scanner: today's stocks in play: GM 6.1x, PYPL 5.1x, NKE 3.5x
+2026-12-18 [14:35:09] 09:35 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:35:41] 09:35 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:36:14] 09:36 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:36:46] 09:36 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:37:18] 09:37 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:37:50] 09:37 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:38:22] 09:38 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:38:53] 09:38 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:39:25] 09:39 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:39:57] 09:39 ET | in play: GM, PYPL, NKE | market filter off (SPY 715.85 vs open 716.89 / VWAP 716.20) | trades today 0/2
+2026-12-18 [14:40:29] 09:40 ET | in play: GM, PYPL, NKE | market filter off (SPY 716.81 vs open 716.89 / VWAP 716.42) | trades today 0/2
+2026-12-18 [14:41:01] 09:40 ET | in play: GM, PYPL, NKE | market filter off (SPY 716.81 vs open 716.89 / VWAP 716.42) | trades today 0/2
+2026-12-18 [14:41:33] 09:41 ET | in play: GM, PYPL, NKE | market filter off (SPY 716.81 vs open 716.89 / VWAP 716.42) | trades today 0/2
+2026-12-18 [14:42:06] 09:42 ET | in play: GM, PYPL, NKE | market filter off (SPY 716.81 vs open 716.89 / VWAP 716.42) | trades today 0/2
+2026-12-18 [14:42:37] 09:42 ET | in play: GM, PYPL, NKE | market filter off (SPY 716.81 vs open 716.89 / VWAP 716.42) | trades today 0/2
+2026-12-18 [14:43:09] 09:43 ET | in play: GM, PYPL, NKE | market filter off (SPY 716.81 vs open 716.89 / VWAP 716.42) | trades today 0/2
+2026-12-18 [14:43:41] 09:43 ET | in play: GM, PYPL, NKE | market filter off (SPY 716.81 vs open 716.89 / VWAP 716.42) | trades today 0/2
+2026-12-18 [14:44:13] 09:44 ET | in play: GM, PYPL, NKE | market filter off (SPY 716.81 vs open 716.89 / VWAP 716.42) | trades today 0/2
+2026-12-18 [14:44:45] 09:44 ET | in play: GM, PYPL, NKE | market filter off (SPY 716.81 vs open 716.89 / VWAP 716.42) | trades today 0/2
+2026-12-18 [14:45:21] BUY 19 GM @~84.7 stop 82.15 target 92.35 | 19 sh, risking $48.45 (0.48% of budget)
+2026-12-18 [14:45:23] BUY 166 PYPL @~54.54 stop 54.24 target 55.44 | 166 sh, risking $49.80 (0.50% of budget)
+2026-12-18 [14:45:24] 09:45 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 716.57) | trades today 0/2
+2026-12-18 [14:45:56] 09:45 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 716.57) | trades today 2/2
+2026-12-18 [14:46:28] 09:46 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 716.57) | trades today 2/2
+2026-12-18 [14:47:00] 09:46 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 716.57) | trades today 2/2
+2026-12-18 [14:47:32] 09:47 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 716.57) | trades today 2/2
+2026-12-18 [14:48:04] 09:48 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 716.57) | trades today 2/2
+2026-12-18 [14:48:36] 09:48 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 716.57) | trades today 2/2
+2026-12-18 [14:49:08] 09:49 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 716.57) | trades today 2/2
+2026-12-18 [14:49:40] 09:49 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 716.57) | trades today 2/2
+2026-12-18 [14:50:12] 09:50 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:50:44] 09:50 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:51:16] 09:51 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:51:48] 09:51 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:52:20] 09:52 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:52:52] 09:52 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:53:24] 09:53 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:53:56] 09:53 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:54:27] 09:54 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:54:59] 09:54 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.71 vs open 716.89 / VWAP 717.14) | trades today 2/2
+2026-12-18 [14:55:31] 09:55 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.74 vs open 716.89 / VWAP 717.46) | trades today 2/2
+2026-12-18 [14:56:03] 09:56 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.74 vs open 716.89 / VWAP 717.46) | trades today 2/2
+2026-12-18 [14:56:35] 09:56 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.74 vs open 716.89 / VWAP 717.46) | trades today 2/2
+2026-12-18 [14:57:07] 09:57 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.74 vs open 716.89 / VWAP 717.46) | trades today 2/2
+2026-12-18 [14:57:39] 09:57 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.74 vs open 716.89 / VWAP 717.46) | trades today 2/2
+2026-12-18 [14:58:11] 09:58 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.74 vs open 716.89 / VWAP 717.46) | trades today 2/2
+2026-12-18 [14:58:43] 09:58 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.74 vs open 716.89 / VWAP 717.46) | trades today 2/2
+2026-12-18 [14:59:15] 09:59 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.74 vs open 716.89 / VWAP 717.46) | trades today 2/2
+2026-12-18 [14:59:46] 09:59 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.74 vs open 716.89 / VWAP 717.46) | trades today 2/2
+2026-12-18 [15:00:23] 10:00 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.13 vs open 716.89 / VWAP 717.58) | trades today 2/2
+2026-12-18 [15:00:55] 10:00 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.13 vs open 716.89 / VWAP 717.58) | trades today 2/2
+2026-12-18 [15:01:27] 10:01 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.13 vs open 716.89 / VWAP 717.58) | trades today 2/2
+2026-12-18 [15:02:00] 10:01 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.13 vs open 716.89 / VWAP 717.58) | trades today 2/2
+2026-12-18 [15:02:31] 10:02 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.13 vs open 716.89 / VWAP 717.58) | trades today 2/2
+2026-12-18 [15:03:04] 10:03 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.13 vs open 716.89 / VWAP 717.58) | trades today 2/2
+2026-12-18 [15:03:36] 10:03 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.13 vs open 716.89 / VWAP 717.58) | trades today 2/2
+2026-12-18 [15:04:08] 10:04 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.13 vs open 716.89 / VWAP 717.58) | trades today 2/2
+2026-12-18 [15:04:40] 10:04 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.13 vs open 716.89 / VWAP 717.58) | trades today 2/2
+2026-12-18 [15:05:14] 10:05 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 717.65) | trades today 2/2
+2026-12-18 [15:05:46] 10:05 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 717.65) | trades today 2/2
+2026-12-18 [15:06:18] 10:06 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 717.65) | trades today 2/2
+2026-12-18 [15:06:50] 10:06 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 717.65) | trades today 2/2
+2026-12-18 [15:07:22] 10:07 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 717.65) | trades today 2/2
+2026-12-18 [15:07:54] 10:07 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 717.65) | trades today 2/2
+2026-12-18 [15:08:26] 10:08 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 717.65) | trades today 2/2
+2026-12-18 [15:08:58] 10:08 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 717.65) | trades today 2/2
+2026-12-18 [15:09:30] 10:09 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.05 vs open 716.89 / VWAP 717.65) | trades today 2/2
+2026-12-18 [15:10:03] 10:10 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:10:35] 10:10 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:11:08] 10:11 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:11:40] 10:11 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:12:12] 10:12 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:12:44] 10:12 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:13:15] 10:13 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:13:47] 10:13 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:14:19] 10:14 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:14:51] 10:14 ET | in play: GM, PYPL, NKE | market filter ON (SPY 718.86 vs open 716.89 / VWAP 717.71) | trades today 2/2
+2026-12-18 [15:15:24] 10:15 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.16 vs open 716.89 / VWAP 717.81) | trades today 2/2
+2026-12-18 [15:15:56] 10:15 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.16 vs open 716.89 / VWAP 717.81) | trades today 2/2
+2026-12-18 [15:16:28] 10:16 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.16 vs open 716.89 / VWAP 717.81) | trades today 2/2
+2026-12-18 [15:17:00] 10:16 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.16 vs open 716.89 / VWAP 717.81) | trades today 2/2
+2026-12-18 [15:17:32] 10:17 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.16 vs open 716.89 / VWAP 717.81) | trades today 2/2
+2026-12-18 [15:18:04] 10:18 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.16 vs open 716.89 / VWAP 717.81) | trades today 2/2
+2026-12-18 [15:18:36] 10:18 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.16 vs open 716.89 / VWAP 717.81) | trades today 2/2
+2026-12-18 [15:19:08] 10:19 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.16 vs open 716.89 / VWAP 717.81) | trades today 2/2
+2026-12-18 [15:19:40] 10:19 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.16 vs open 716.89 / VWAP 717.81) | trades today 2/2
+2026-12-18 [15:20:12] 10:20 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:20:44] 10:20 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:21:17] 10:21 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:21:49] 10:21 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:22:21] 10:22 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:22:52] 10:22 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:23:24] 10:23 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:23:56] 10:23 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:24:28] 10:24 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:25:00] 10:24 ET | in play: GM, PYPL, NKE | market filter ON (SPY 719.64 vs open 716.89 / VWAP 717.90) | trades today 2/2
+2026-12-18 [15:25:32] 10:25 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.21 vs open 716.89 / VWAP 718.19) | trades today 2/2
+2026-12-18 [15:26:05] 10:26 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.21 vs open 716.89 / VWAP 718.19) | trades today 2/2
+2026-12-18 [15:26:37] 10:26 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.21 vs open 716.89 / VWAP 718.19) | trades today 2/2
+2026-12-18 [15:27:09] 10:27 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.21 vs open 716.89 / VWAP 718.19) | trades today 2/2
+2026-12-18 [15:27:41] 10:27 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.21 vs open 716.89 / VWAP 718.19) | trades today 2/2
+2026-12-18 [15:28:12] 10:28 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.21 vs open 716.89 / VWAP 718.19) | trades today 2/2
+2026-12-18 [15:28:44] 10:28 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.21 vs open 716.89 / VWAP 718.19) | trades today 2/2
+2026-12-18 [15:29:16] 10:29 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.21 vs open 716.89 / VWAP 718.19) | trades today 2/2
+2026-12-18 [15:29:48] 10:29 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.21 vs open 716.89 / VWAP 718.19) | trades today 2/2
+2026-12-18 [15:30:23] 10:30 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.60 vs open 716.89 / VWAP 718.41) | trades today 2/2
+2026-12-18 [15:30:56] 10:30 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.60 vs open 716.89 / VWAP 718.41) | trades today 2/2
+2026-12-18 [15:31:28] 10:31 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.60 vs open 716.89 / VWAP 718.41) | trades today 2/2
+2026-12-18 [15:32:00] 10:31 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.60 vs open 716.89 / VWAP 718.41) | trades today 2/2
+2026-12-18 [15:32:32] 10:32 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.60 vs open 716.89 / VWAP 718.41) | trades today 2/2
+2026-12-18 [15:33:04] 10:33 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.60 vs open 716.89 / VWAP 718.41) | trades today 2/2
+2026-12-18 [15:33:36] 10:33 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.60 vs open 716.89 / VWAP 718.41) | trades today 2/2
+2026-12-18 [15:34:08] 10:34 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.60 vs open 716.89 / VWAP 718.41) | trades today 2/2
+2026-12-18 [15:34:40] 10:34 ET | in play: GM, PYPL, NKE | market filter ON (SPY 721.60 vs open 716.89 / VWAP 718.41) | trades today 2/2
+2026-12-18 [15:35:13] 10:35 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:35:45] 10:35 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:36:17] 10:36 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:36:48] 10:36 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:37:20] 10:37 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:37:52] 10:37 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:38:24] 10:38 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:38:56] 10:38 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:39:28] 10:39 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:40:00] 10:39 ET | in play: GM, PYPL, NKE | market filter ON (SPY 720.49 vs open 716.89 / VWAP 718.70) | trades today 2/2
+2026-12-18 [15:40:32] 10:40 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.10 vs open 716.89 / VWAP 718.99) | trades today 2/2
+2026-12-18 [15:41:05] 10:41 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.10 vs open 716.89 / VWAP 718.99) | trades today 2/2
+2026-12-18 [15:41:37] 10:41 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.10 vs open 716.89 / VWAP 718.99) | trades today 2/2
+2026-12-18 [15:42:09] 10:42 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.10 vs open 716.89 / VWAP 718.99) | trades today 2/2
+2026-12-18 [15:42:41] 10:42 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.10 vs open 716.89 / VWAP 718.99) | trades today 2/2
+2026-12-18 [15:43:13] 10:43 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.10 vs open 716.89 / VWAP 718.99) | trades today 2/2
+2026-12-18 [15:43:44] 10:43 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.10 vs open 716.89 / VWAP 718.99) | trades today 2/2
+2026-12-18 [15:44:16] 10:44 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.10 vs open 716.89 / VWAP 718.99) | trades today 2/2
+2026-12-18 [15:44:48] 10:44 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.10 vs open 716.89 / VWAP 718.99) | trades today 2/2
+2026-12-18 [15:45:21] 10:45 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.50 vs open 716.89 / VWAP 719.12) | trades today 2/2
+2026-12-18 [15:45:53] 10:45 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.50 vs open 716.89 / VWAP 719.12) | trades today 2/2
+2026-12-18 [15:46:25] 10:46 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.50 vs open 716.89 / VWAP 719.12) | trades today 2/2
+2026-12-18 [15:46:56] 10:46 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.50 vs open 716.89 / VWAP 719.12) | trades today 2/2
+2026-12-18 [15:47:29] 10:47 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.50 vs open 716.89 / VWAP 719.12) | trades today 2/2
+2026-12-18 [15:48:01] 10:47 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.50 vs open 716.89 / VWAP 719.12) | trades today 2/2
+2026-12-18 [15:48:33] 10:48 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.50 vs open 716.89 / VWAP 719.12) | trades today 2/2
+2026-12-18 [15:49:05] 10:49 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.50 vs open 716.89 / VWAP 719.12) | trades today 2/2
+2026-12-18 [15:49:37] 10:49 ET | in play: GM, PYPL, NKE | market filter ON (SPY 722.50 vs open 716.89 / VWAP 719.12) | trades today 2/2
+2026-12-18 [15:50:10] 10:50 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:50:42] 10:50 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:51:14] 10:51 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:51:46] 10:51 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:52:18] 10:52 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:52:50] 10:52 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:53:22] 10:53 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:53:54] 10:53 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:54:26] 10:54 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:54:58] 10:54 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.58 vs open 716.89 / VWAP 719.35) | trades today 2/2
+2026-12-18 [15:55:30] 10:55 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.93 vs open 716.89 / VWAP 719.57) | trades today 2/2
+2026-12-18 [15:56:02] 10:56 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.93 vs open 716.89 / VWAP 719.57) | trades today 2/2
+2026-12-18 [15:56:34] 10:56 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.93 vs open 716.89 / VWAP 719.57) | trades today 2/2
+2026-12-18 [15:57:07] 10:57 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.93 vs open 716.89 / VWAP 719.57) | trades today 2/2
+2026-12-18 [15:57:39] 10:57 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.93 vs open 716.89 / VWAP 719.57) | trades today 2/2
+2026-12-18 [15:58:11] 10:58 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.93 vs open 716.89 / VWAP 719.57) | trades today 2/2
+2026-12-18 [15:58:43] 10:58 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.93 vs open 716.89 / VWAP 719.57) | trades today 2/2
+2026-12-18 [15:59:15] 10:59 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.93 vs open 716.89 / VWAP 719.57) | trades today 2/2
+2026-12-18 [15:59:47] 10:59 ET | in play: GM, PYPL, NKE | market filter ON (SPY 723.93 vs open 716.89 / VWAP 719.57) | trades today 2/2
+2026-12-18 [16:00:20] 11:00 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.62 vs open 716.89 / VWAP 719.80) | trades today 2/2
+2026-12-18 [16:00:53] 11:00 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.62 vs open 716.89 / VWAP 719.80) | trades today 2/2
+2026-12-18 [16:01:25] 11:01 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.62 vs open 716.89 / VWAP 719.80) | trades today 2/2
+2026-12-18 [16:01:57] 11:01 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.62 vs open 716.89 / VWAP 719.80) | trades today 2/2
+2026-12-18 [16:02:29] NEWS [ ] MSFT: Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growt
+2026-12-18 [16:02:29] NEWS [ ] AMZN: Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light
+2026-12-18 [16:02:29] 11:02 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.62 vs open 716.89 / VWAP 719.80) | trades today 2/2
+2026-12-18 [16:03:02] 11:02 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.62 vs open 716.89 / VWAP 719.80) | trades today 2/2
+2026-12-18 [16:03:33] NEWS [ ] HOOD: Robinhood Launches AI Connector Supporting Muse, ChatGPT, and Grok
+2026-12-18 [16:03:34] 11:03 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.62 vs open 716.89 / VWAP 719.80) | trades today 2/2
+2026-12-18 [16:04:06] 11:04 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.62 vs open 716.89 / VWAP 719.80) | trades today 2/2
+2026-12-18 [16:04:38] 11:04 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.62 vs open 716.89 / VWAP 719.80) | trades today 2/2
+2026-12-18 [16:05:11] 11:05 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:05:43] 11:05 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:06:15] 11:06 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:06:46] 11:06 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:07:18] 11:07 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:07:50] 11:07 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:08:22] 11:08 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:08:54] 11:08 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:09:26] 11:09 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:09:58] 11:09 ET | in play: GM, PYPL, NKE | market filter ON (SPY 724.58 vs open 716.89 / VWAP 719.99) | trades today 2/2
+2026-12-18 [16:10:30] 11:10 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.44 vs open 716.89 / VWAP 720.12) | trades today 2/2
+2026-12-18 [16:11:03] 11:11 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.44 vs open 716.89 / VWAP 720.12) | trades today 2/2
+2026-12-18 [16:11:35] 11:11 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.44 vs open 716.89 / VWAP 720.12) | trades today 2/2
+2026-12-18 [16:12:07] 11:12 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.44 vs open 716.89 / VWAP 720.12) | trades today 2/2
+2026-12-18 [16:12:39] 11:12 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.44 vs open 716.89 / VWAP 720.12) | trades today 2/2
+2026-12-18 [16:13:11] 11:13 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.44 vs open 716.89 / VWAP 720.12) | trades today 2/2
+2026-12-18 [16:13:43] 11:13 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.44 vs open 716.89 / VWAP 720.12) | trades today 2/2
+2026-12-18 [16:14:15] 11:14 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.44 vs open 716.89 / VWAP 720.12) | trades today 2/2
+2026-12-18 [16:14:47] 11:14 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.44 vs open 716.89 / VWAP 720.12) | trades today 2/2
+2026-12-18 [16:15:20] 11:15 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.68 vs open 716.89 / VWAP 720.29) | trades today 2/2
+2026-12-18 [16:15:52] 11:15 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.68 vs open 716.89 / VWAP 720.29) | trades today 2/2
+2026-12-18 [16:16:24] 11:16 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.68 vs open 716.89 / VWAP 720.29) | trades today 2/2
+2026-12-18 [16:16:56] 11:16 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.68 vs open 716.89 / VWAP 720.29) | trades today 2/2
+2026-12-18 [16:17:28] 11:17 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.68 vs open 716.89 / VWAP 720.29) | trades today 2/2
+2026-12-18 [16:18:00] 11:17 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.68 vs open 716.89 / VWAP 720.29) | trades today 2/2
+2026-12-18 [16:18:33] 11:18 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.68 vs open 716.89 / VWAP 720.29) | trades today 2/2
+2026-12-18 [16:19:05] 11:19 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.68 vs open 716.89 / VWAP 720.29) | trades today 2/2
+2026-12-18 [16:19:37] 11:19 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.68 vs open 716.89 / VWAP 720.29) | trades today 2/2
+2026-12-18 [16:20:10] 11:20 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:20:42] 11:20 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:21:14] 11:21 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:21:46] 11:21 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:22:18] 11:22 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:22:50] 11:22 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:23:22] 11:23 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:23:54] 11:23 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:24:26] 11:24 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:24:58] 11:24 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.27 vs open 716.89 / VWAP 720.39) | trades today 2/2
+2026-12-18 [16:25:30] 11:25 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.83 vs open 716.89 / VWAP 720.49) | trades today 2/2
+2026-12-18 [16:26:02] 11:26 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.83 vs open 716.89 / VWAP 720.49) | trades today 2/2
+2026-12-18 [16:26:34] 11:26 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.83 vs open 716.89 / VWAP 720.49) | trades today 2/2
+2026-12-18 [16:27:06] 11:27 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.83 vs open 716.89 / VWAP 720.49) | trades today 2/2
+2026-12-18 [16:27:39] 11:27 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.83 vs open 716.89 / VWAP 720.49) | trades today 2/2
+2026-12-18 [16:28:11] 11:28 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.83 vs open 716.89 / VWAP 720.49) | trades today 2/2
+2026-12-18 [16:28:43] 11:28 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.83 vs open 716.89 / VWAP 720.49) | trades today 2/2
+2026-12-18 [16:29:15] 11:29 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.83 vs open 716.89 / VWAP 720.49) | trades today 2/2
+2026-12-18 [16:29:47] 11:29 ET | in play: GM, PYPL, NKE | market filter ON (SPY 725.83 vs open 716.89 / VWAP 720.49) | trades today 2/2
+2026-12-18 [16:30:20] 11:30 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.10 vs open 716.89 / VWAP 720.63) | trades today 2/2
+2026-12-18 [16:30:53] 11:30 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.10 vs open 716.89 / VWAP 720.63) | trades today 2/2
+2026-12-18 [16:31:25] 11:31 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.10 vs open 716.89 / VWAP 720.63) | trades today 2/2
+2026-12-18 [16:31:57] 11:31 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.10 vs open 716.89 / VWAP 720.63) | trades today 2/2
+2026-12-18 [16:32:29] 11:32 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.10 vs open 716.89 / VWAP 720.63) | trades today 2/2
+2026-12-18 [16:33:01] 11:32 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.10 vs open 716.89 / VWAP 720.63) | trades today 2/2
+2026-12-18 [16:33:33] 11:33 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.10 vs open 716.89 / VWAP 720.63) | trades today 2/2
+2026-12-18 [16:34:05] 11:34 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.10 vs open 716.89 / VWAP 720.63) | trades today 2/2
+2026-12-18 [16:34:37] 11:34 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.10 vs open 716.89 / VWAP 720.63) | trades today 2/2
+2026-12-18 [16:35:10] 11:35 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:35:42] 11:35 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:36:14] 11:36 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:36:46] 11:36 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:37:18] 11:37 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:37:50] 11:37 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:38:22] 11:38 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:38:54] 11:38 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:39:26] 11:39 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:39:58] 11:39 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.63 vs open 716.89 / VWAP 720.87) | trades today 2/2
+2026-12-18 [16:40:30] 11:40 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.87 vs open 716.89 / VWAP 720.97) | trades today 2/2
+2026-12-18 [16:41:02] 11:41 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.87 vs open 716.89 / VWAP 720.97) | trades today 2/2
+2026-12-18 [16:41:34] 11:41 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.87 vs open 716.89 / VWAP 720.97) | trades today 2/2
+2026-12-18 [16:42:07] 11:42 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.87 vs open 716.89 / VWAP 720.97) | trades today 2/2
+2026-12-18 [16:42:39] 11:42 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.87 vs open 716.89 / VWAP 720.97) | trades today 2/2
+2026-12-18 [16:43:11] 11:43 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.87 vs open 716.89 / VWAP 720.97) | trades today 2/2
+2026-12-18 [16:43:43] 11:43 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.87 vs open 716.89 / VWAP 720.97) | trades today 2/2
+2026-12-18 [16:44:15] 11:44 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.87 vs open 716.89 / VWAP 720.97) | trades today 2/2
+2026-12-18 [16:44:46] 11:44 ET | in play: GM, PYPL, NKE | market filter ON (SPY 726.87 vs open 716.89 / VWAP 720.97) | trades today 2/2
+2026-12-18 [16:45:19] 11:45 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.42 vs open 716.89 / VWAP 721.10) | trades today 2/2
+2026-12-18 [16:45:51] 11:45 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.42 vs open 716.89 / VWAP 721.10) | trades today 2/2
+2026-12-18 [16:46:23] 11:46 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.42 vs open 716.89 / VWAP 721.10) | trades today 2/2
+2026-12-18 [16:46:55] 11:46 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.42 vs open 716.89 / VWAP 721.10) | trades today 2/2
+2026-12-18 [16:47:27] 11:47 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.42 vs open 716.89 / VWAP 721.10) | trades today 2/2
+2026-12-18 [16:47:59] 11:47 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.42 vs open 716.89 / VWAP 721.10) | trades today 2/2
+2026-12-18 [16:48:31] 11:48 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.42 vs open 716.89 / VWAP 721.10) | trades today 2/2
+2026-12-18 [16:49:03] 11:49 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.42 vs open 716.89 / VWAP 721.10) | trades today 2/2
+2026-12-18 [16:49:35] 11:49 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.42 vs open 716.89 / VWAP 721.10) | trades today 2/2
+2026-12-18 [16:50:09] 11:50 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:50:41] 11:50 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:51:13] 11:51 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:51:45] 11:51 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:52:17] 11:52 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:52:49] 11:52 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:53:21] 11:53 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:53:53] 11:53 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:54:25] 11:54 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:54:57] 11:54 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.26) | trades today 2/2
+2026-12-18 [16:55:29] 11:55 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.42) | trades today 2/2
+2026-12-18 [16:56:01] 11:55 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.42) | trades today 2/2
+2026-12-18 [16:56:33] 11:56 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.42) | trades today 2/2
+2026-12-18 [16:57:05] 11:57 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.42) | trades today 2/2
+2026-12-18 [16:57:37] 11:57 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.42) | trades today 2/2
+2026-12-18 [16:58:09] 11:58 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.42) | trades today 2/2
+2026-12-18 [16:58:41] 11:58 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.42) | trades today 2/2
+2026-12-18 [16:59:13] 11:59 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.42) | trades today 2/2
+2026-12-18 [16:59:45] 11:59 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.97 vs open 716.89 / VWAP 721.42) | trades today 2/2
+2026-12-18 [17:00:18] 12:00 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.31 vs open 716.89 / VWAP 721.57) | trades today 2/2
+2026-12-18 [17:00:50] 12:00 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.31 vs open 716.89 / VWAP 721.57) | trades today 2/2
+2026-12-18 [17:01:22] 12:01 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.31 vs open 716.89 / VWAP 721.57) | trades today 2/2
+2026-12-18 [17:01:54] 12:01 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.31 vs open 716.89 / VWAP 721.57) | trades today 2/2
+2026-12-18 [17:02:26] 12:02 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.31 vs open 716.89 / VWAP 721.57) | trades today 2/2
+2026-12-18 [17:02:58] 12:02 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.31 vs open 716.89 / VWAP 721.57) | trades today 2/2
+2026-12-18 [17:03:30] 12:03 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.31 vs open 716.89 / VWAP 721.57) | trades today 2/2
+2026-12-18 [17:04:03] 12:04 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.31 vs open 716.89 / VWAP 721.57) | trades today 2/2
+2026-12-18 [17:04:35] 12:04 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.31 vs open 716.89 / VWAP 721.57) | trades today 2/2
+2026-12-18 [17:05:08] 12:05 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:05:40] 12:05 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:06:12] 12:06 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:06:44] 12:06 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:07:16] 12:07 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:07:48] 12:07 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:08:20] 12:08 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:08:52] 12:08 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:09:24] 12:09 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:09:56] 12:09 ET | in play: GM, PYPL, NKE | market filter ON (SPY 728.02 vs open 716.89 / VWAP 721.83) | trades today 2/2
+2026-12-18 [17:10:28] 12:10 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.09 vs open 716.89 / VWAP 721.93) | trades today 2/2
+2026-12-18 [17:11:00] 12:10 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.09 vs open 716.89 / VWAP 721.93) | trades today 2/2
+2026-12-18 [17:11:32] 12:11 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.09 vs open 716.89 / VWAP 721.93) | trades today 2/2
+2026-12-18 [17:12:05] 12:12 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.09 vs open 716.89 / VWAP 721.93) | trades today 2/2
+2026-12-18 [17:12:37] 12:12 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.09 vs open 716.89 / VWAP 721.93) | trades today 2/2
+2026-12-18 [17:13:09] 12:13 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.09 vs open 716.89 / VWAP 721.93) | trades today 2/2
+2026-12-18 [17:13:40] 12:13 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.09 vs open 716.89 / VWAP 721.93) | trades today 2/2
+2026-12-18 [17:14:12] 12:14 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.09 vs open 716.89 / VWAP 721.93) | trades today 2/2
+2026-12-18 [17:14:44] 12:14 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.09 vs open 716.89 / VWAP 721.93) | trades today 2/2
+2026-12-18 [17:15:17] 12:15 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.68 vs open 716.89 / VWAP 722.05) | trades today 2/2
+2026-12-18 [17:15:50] 12:15 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.68 vs open 716.89 / VWAP 722.05) | trades today 2/2
+2026-12-18 [17:16:22] 12:16 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.68 vs open 716.89 / VWAP 722.05) | trades today 2/2
+2026-12-18 [17:16:54] 12:16 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.68 vs open 716.89 / VWAP 722.05) | trades today 2/2
+2026-12-18 [17:17:26] 12:17 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.68 vs open 716.89 / VWAP 722.05) | trades today 2/2
+2026-12-18 [17:17:58] 12:17 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.68 vs open 716.89 / VWAP 722.05) | trades today 2/2
+2026-12-18 [17:18:30] 12:18 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.68 vs open 716.89 / VWAP 722.05) | trades today 2/2
+2026-12-18 [17:19:02] 12:19 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.68 vs open 716.89 / VWAP 722.05) | trades today 2/2
+2026-12-18 [17:19:34] 12:19 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.68 vs open 716.89 / VWAP 722.05) | trades today 2/2
+2026-12-18 [17:20:07] 12:20 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.86 vs open 716.89 / VWAP 722.13) | trades today 2/2
+2026-12-18 [17:20:39] 12:20 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.86 vs open 716.89 / VWAP 722.13) | trades today 2/2
+2026-12-18 [17:21:11] 12:21 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.86 vs open 716.89 / VWAP 722.13) | trades today 2/2
+2026-12-18 [17:21:44] 12:21 ET | in play: GM, PYPL, NKE | market filter ON (SPY 727.86 vs open 716.89 / VWAP 722.13) | trades today 2/2
+2026-12-18 [17:22:14] Reached the 340-minute run limit.
+2026-12-18 [17:22:15] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
