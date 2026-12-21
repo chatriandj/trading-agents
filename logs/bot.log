@@ -16987,3 +16987,451 @@ TimeoutError: The read operation timed out
 2026-12-21 [17:28:26] 12:28 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 728.92 vs open 731.46 / VWAP 730.71) | trades today 2/2
 2026-12-21 [17:28:56] Reached the 340-minute run limit.
 2026-12-21 [17:28:57] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
+2026-12-21 [17:29:11] Connected (strategy v2: stocks in play). Paper equity 100,198.40 | bot budget 10,000 | $50 risk per trade
+2026-12-21 [17:29:12] NEWS [ ] META: Meta Expands Instagram Affiliate and WhatsApp Payment Initiatives in India
+2026-12-21 [17:29:12] NEWS [+] TSLA: Tesla Receives Swiss Regulatory Approval for Assisted Driving System
+2026-12-21 [17:29:12] NEWS [ ] SHOP: Shopify Participates in OpenAI's New 'Voyager' AI Testing Program
+2026-12-21 [17:29:12] NEWS [-] ORCL: Cognizant Launches AI Offering Integrating OpenAI Models with Oracle Finance Workflows
+2026-12-21 [17:29:12] NEWS [ ] ORCL: Oracle Joins Labor Department's SI Workforce Hub as Founding Member
+2026-12-21 [17:29:12] NEWS [ ] MU: Argus Research Adjusts Micron Technology Price Target to $1,200
+2026-12-21 [17:29:12] NEWS [ ] MU: UBS Maintains Buy Rating on Micron Technology
+2026-12-21 [17:29:12] NEWS [ ] MU: Counterpoint Research Projects Micron HBM Market Share Growth
+2026-12-21 [17:29:12] NEWS [ ] AMZN: Instinct Partners with Amazon for AI Product Recommendations
+2026-12-21 [17:29:12] NEWS [ ] META: Meta Joins SAIL Collaborative AI Licensing Framework
+2026-12-21 [17:29:12] NEWS [ ] NVDA: NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China
+2026-12-21 [17:29:12] NEWS [ ] AMZN: Blackstone Digital Infrastructure Trust Completes $5 Billion Data Center Joint Venture Acquisition
+2026-12-21 [17:29:12] NEWS [ ] MSFT: Microsoft Announces Upcoming Security Exposure Management and Perception Tools
+2026-12-21 [17:29:12] NEWS [+] PLTR: Palantir CEO Alex Karp Discusses Strategy to Shorten Customer Contract Terms
+2026-12-21 [17:29:12] NEWS [ ] COIN: Mizuho Securities Adjusts Price Target on Coinbase Global
+2026-12-21 [17:29:12] NEWS [ ] NVDA: Activist Investors Propose Board Changes at NVIDIA
+2026-12-21 [17:29:12] NEWS [ ] MU: Citic Securities Adjusts Price Target on Micron Technology
+2026-12-21 [17:29:12] NEWS [ ] AVGO: Broadcom Agrees to Guarantee Financing for OpenAI Custom Chip Deployment
+2026-12-21 [17:29:12] NEWS [ ] MSFT: Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models
+2026-12-21 [17:29:12] NEWS [ ] NVDA: European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face
+2026-12-21 [17:29:12] NEWS [ ] NVDA: NVIDIA Partners with Sheba Medical Center to Launch AI Research Hub in Israel
+2026-12-21 [17:29:12] NEWS [ ] TSLA: Tesla Launches Supervised Pilot Shuttle Program in Grünheide
+2026-12-21 [17:29:12] NEWS [ ] AMZN: Amazon, X-energy, and Vistra Announce New Nuclear Energy Collaboration
+2026-12-21 [17:29:12] NEWS [ ] NVDA: US Senate Passes AI Chip Export-Control Package
+2026-12-21 [17:29:12] NEWS [ ] BAC: Bank of America Institute Releases 2026 Year in Review
+2026-12-21 [17:29:12] NEWS [ ] WMT: GROWNSY Expands Baby-Care Lineup to Walmart Stores
+2026-12-21 [17:29:12] NEWS [ ] WMT: FCL-X Fire & Safety Inc. Expands Online Distribution to Walmart Marketplace
+2026-12-21 [17:29:12] NEWS [+] F: 1776 Off-Road Launches 2027 Ford Vehicle Modification Range
+2026-12-21 [17:29:12] NEWS [ ] COST: Aqua Sola to Launch in Select Costco Ontario Warehouses
+2026-12-21 [17:29:12] NEWS [+] WMT: SellCord Announces Partnership with Vibe.co for Walmart Connect CTV Advertising
+2026-12-21 [17:29:12] NEWS [-] MARA: Cantor Fitzgerald Downgrades MARA Holdings to Neutral
+2026-12-21 [17:29:12] NEWS [ ] LCID: Lucid Appoints Fahad Al Obailan as President, Middle East
+2026-12-21 [17:29:12] NEWS [ ] HOOD: Mizuho Adjusts Price Target on Robinhood Markets to $110 From $130
+2026-12-21 [17:29:12] NEWS [ ] NKE: Cantor Fitzgerald Adjusts Nike Price Target
+2026-12-21 [17:29:12] NEWS [-] NKE: Williams Trading Downgrades Nike to Sell
+2026-12-21 [17:29:12] NEWS [ ] NKE: Nike EMEA CFO Melinda Vaccaro Departs for Ingka Group
+2026-12-21 [17:29:12] NEWS [ ] BA: US State Department Announces $3.2 Billion Guided Munitions Sale to Israel Involving Boeing
+2026-12-21 [17:29:12] NEWS [+] BA: Atlas Air and Nippon Cargo Airlines Expand Partnership with Two Additional Boeing 747-400 Freighters
+2026-12-21 [17:29:12] NEWS [-] BAC: Bank of America Strategists Warn of Risks to S&P 500 Index Fund Strategy
+2026-12-21 [17:29:12] NEWS [ ] BAC: Jefferies Adjusts Price Target on Bank of America to $55 From $60
+2026-12-21 [17:29:12] NEWS [ ] HOOD: Robinhood Expands Agentic Trading Capabilities with Level 3 Options
+2026-12-21 [17:29:12] NEWS [ ] JPM: Jefferies Adjusts Price Target on JPMorgan Chase to $315 From $360
+2026-12-21 [17:29:12] NEWS [ ] DIS: Brazilian Court Grants Injunction Against Disney Over HDR Video Patents
+2026-12-21 [17:29:12] NEWS [ ] DIS: Disney Explores AI for Predictive Ride Maintenance
+2026-12-21 [17:29:12] NEWS [ ] COST: Costco Reports Strong Fiscal First-Quarter Sales and Tariff Refund Progress
+2026-12-21 [17:29:12] NEWS [+] DIS: Marvel Studios' 'Avengers: Doomsday' Sets North American Box Office Record
+2026-12-21 [17:29:20] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-21 [17:29:21] Scanner: today's stocks in play: GM 3.9x, GOOGL 3.5x, XOM 3.5x, PLTR 2.9x
+2026-12-21 [17:29:21] 12:29 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 728.92 vs open 731.46 / VWAP 730.71) | trades today 2/2
+2026-12-21 [17:29:52] 12:29 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 728.92 vs open 731.46 / VWAP 730.71) | trades today 2/2
+2026-12-21 [17:30:24] 12:30 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.36 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:30:55] 12:30 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.36 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:31:26] 12:31 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.36 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:31:57] 12:31 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.36 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:32:29] 12:32 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.36 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:33:00] 12:32 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.36 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:33:31] 12:33 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.36 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:34:02] 12:34 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.36 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:34:34] 12:34 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.36 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:35:06] 12:35 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:35:37] 12:35 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:36:08] 12:36 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:36:40] 12:36 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:37:11] 12:37 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:37:42] 12:37 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:38:13] 12:38 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:38:44] 12:38 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:39:16] 12:39 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:39:47] 12:39 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 729.59 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:40:18] 12:40 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:40:49] 12:40 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:41:20] 12:41 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:41:52] 12:41 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:42:23] 12:42 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:42:54] 12:42 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:43:25] 12:43 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:43:56] 12:43 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:44:28] 12:44 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:44:59] 12:44 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:45:30] 12:45 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.65 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:46:02] 12:46 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.65 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:46:33] 12:46 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.65 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:47:04] 12:47 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.65 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:47:35] 12:47 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.65 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:48:07] 12:48 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.65 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:48:38] 12:48 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.65 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:49:09] 12:49 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.65 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:49:41] 12:49 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.65 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [17:50:12] 12:50 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:50:44] 12:50 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:51:15] 12:51 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:51:46] 12:51 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:52:17] 12:52 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:52:48] 12:52 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:53:19] 12:53 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:53:50] 12:53 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:54:21] 12:54 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:54:52] 12:54 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.94 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [17:55:23] 12:55 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.86 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:55:55] 12:55 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.86 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:56:26] 12:56 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.86 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:56:57] 12:56 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.86 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:57:28] 12:57 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.86 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:57:59] 12:57 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.86 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:58:31] 12:58 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.86 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:59:02] 12:59 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.86 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [17:59:33] 12:59 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.86 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:00:06] 13:00 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:00:38] 13:00 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:01:09] 13:01 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:01:40] 13:01 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:02:12] 13:02 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:02:43] 13:02 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:03:14] 13:03 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:03:46] 13:03 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:04:17] 13:04 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:04:48] 13:04 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.78 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:05:20] 13:05 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:05:51] 13:05 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:06:22] 13:06 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:06:53] 13:06 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:07:25] 13:07 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:07:56] 13:07 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:08:27] 13:08 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:08:58] 13:08 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:09:29] 13:09 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:10:01] 13:09 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.69) | trades today 2/2
+2026-12-21 [18:10:32] 13:10 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.35 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:11:03] 13:11 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.35 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:11:34] 13:11 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.35 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:12:06] 13:12 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.35 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:12:37] 13:12 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.35 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:13:08] 13:13 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.35 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:13:39] 13:13 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.35 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:14:11] 13:14 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.35 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:14:42] 13:14 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.35 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:15:14] 13:15 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:15:45] 13:15 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:16:17] 13:16 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:16:48] 13:16 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:17:19] 13:17 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:17:50] 13:17 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:18:21] 13:18 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:18:52] 13:18 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:19:23] 13:19 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:19:54] 13:19 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:20:26] 13:20 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:20:57] 13:20 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:21:28] 13:21 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:21:59] 13:21 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:22:30] 13:22 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:23:02] 13:23 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:23:34] 13:23 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:24:05] 13:24 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:24:36] 13:24 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:25:08] 13:25 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:25:39] 13:25 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:26:11] 13:26 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:26:42] 13:26 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:27:13] 13:27 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:27:44] 13:27 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:28:15] 13:28 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:28:46] 13:28 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:29:17] 13:29 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:29:48] 13:29 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.69 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [18:30:20] 13:30 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.13 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:30:51] 13:30 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.13 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:31:23] 13:31 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.13 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:31:54] 13:31 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.13 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:32:25] 13:32 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.13 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:32:56] 13:32 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.13 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:33:27] 13:33 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.13 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:33:58] 13:33 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.13 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:34:30] 13:34 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.13 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:35:01] 13:35 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:35:32] 13:35 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:36:04] 13:36 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:36:35] 13:36 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:37:06] 13:37 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:37:38] 13:37 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:38:09] 13:38 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:38:40] 13:38 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:39:11] 13:39 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:39:43] 13:39 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:40:14] 13:40 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:40:45] 13:40 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:41:17] 13:41 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:41:48] 13:41 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:42:19] 13:42 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:42:51] 13:42 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:43:22] 13:43 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:43:53] 13:43 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:44:24] 13:44 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:44:55] 13:44 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:45:27] 13:45 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.75 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:45:58] 13:45 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.75 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:46:29] 13:46 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.75 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:47:01] 13:46 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.75 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:47:32] 13:47 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.75 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:48:03] 13:48 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.75 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:48:34] 13:48 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.75 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:49:06] 13:49 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.75 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:49:37] 13:49 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.75 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:50:09] 13:50 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:50:40] 13:50 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:51:11] 13:51 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:51:43] 13:51 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:52:14] 13:52 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:52:45] 13:52 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:53:16] 13:53 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:53:47] 13:53 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:54:19] 13:54 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:54:50] 13:54 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.74 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:55:21] 13:55 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:55:52] 13:55 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:56:24] 13:56 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:56:55] 13:56 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:57:26] 13:57 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:57:57] 13:57 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:58:29] 13:58 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:59:00] 13:58 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [18:59:31] 13:59 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.67 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:00:04] 14:00 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:00:35] 14:00 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:01:07] 14:01 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:01:38] 14:01 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:02:09] NEWS [-] AMZN: Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit
+2026-12-21 [19:02:09] NEWS [ ] AMZN: NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers
+2026-12-21 [19:02:09] NEWS [ ] XOM: ExxonMobil and partners win Brazilian oil cargo auction
+2026-12-21 [19:02:10] 14:02 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:02:41] 14:02 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:03:12] NEWS [ ] COIN: Coinbase CEO Brian Armstrong Comments on Future of Crypto Tokens
+2026-12-21 [19:03:12] NEWS [ ] BA: Boeing 777-9 Flight Testing Progress
+2026-12-21 [19:03:12] NEWS [-] BAC: BofA Global Research Issues 2027 Macroeconomic Outlook
+2026-12-21 [19:03:12] NEWS [ ] JPM: JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project
+2026-12-21 [19:03:12] NEWS [+] HOOD: Robinhood Director Meyer Malka Acquires 222,000 Shares
+2026-12-21 [19:03:13] 14:03 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:03:44] 14:03 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:04:15] 14:04 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:04:46] 14:04 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.52 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [19:05:19] 14:05 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.14 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [19:05:50] 14:05 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.14 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [19:06:22] 14:06 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.14 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [19:06:53] 14:06 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.14 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [19:07:24] 14:07 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.14 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [19:07:56] 14:07 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.14 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [19:08:27] 14:08 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.14 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [19:08:58] 14:08 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.14 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [19:09:30] 14:09 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.14 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [19:10:01] 14:10 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:10:32] 14:10 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:11:04] 14:11 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:11:35] 14:11 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:12:07] 14:12 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:12:38] 14:12 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:13:09] 14:13 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:13:41] 14:13 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:14:12] 14:14 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:14:44] 14:14 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.22 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:15:16] 14:15 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:15:47] 14:15 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:16:19] 14:16 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:16:50] 14:16 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:17:22] 14:17 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:17:53] 14:17 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:18:24] 14:18 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:18:56] 14:18 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:19:27] 14:19 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:19:58] 14:19 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.25 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:20:30] 14:20 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.31 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:21:01] 14:21 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.31 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:21:32] 14:21 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.31 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:22:04] 14:22 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.31 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:22:35] 14:22 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.31 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:23:06] 14:23 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.31 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:23:38] 14:23 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.31 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:24:09] 14:24 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.31 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:24:40] 14:24 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.31 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:25:12] 14:25 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:25:43] 14:25 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:26:15] 14:26 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:26:46] 14:26 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:27:18] 14:27 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:27:49] 14:27 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:28:20] 14:28 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:28:52] 14:28 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:29:23] 14:29 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:29:54] 14:29 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.29 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [19:30:27] 14:30 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.33 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:30:59] 14:30 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.33 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:31:30] 14:31 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.33 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:32:01] 14:32 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.33 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:32:33] 14:32 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.33 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:33:04] 14:33 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.33 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:33:36] 14:33 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.33 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:34:07] 14:34 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.33 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:34:39] 14:34 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.33 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:35:10] 14:35 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:35:42] 14:35 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:36:13] 14:36 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:36:45] 14:36 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:37:16] 14:37 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:37:47] 14:37 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:38:19] 14:38 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:38:50] 14:38 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:39:21] 14:39 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:39:52] 14:39 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.43 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:40:24] 14:40 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:40:55] 14:40 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:41:26] 14:41 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:41:58] 14:41 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:42:29] 14:42 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:43:01] 14:42 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:43:32] 14:43 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:44:04] 14:44 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:44:35] 14:44 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.42 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:45:08] 14:45 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:45:40] 14:45 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:46:11] 14:46 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:46:42] 14:46 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:47:14] 14:47 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:47:45] 14:47 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:48:16] 14:48 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:48:48] 14:48 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:49:19] 14:49 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:49:50] 14:49 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.21 vs open 731.46 / VWAP 730.64) | trades today 2/2
+2026-12-21 [19:50:22] 14:50 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:50:53] 14:50 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:51:25] 14:51 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:51:56] 14:51 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:52:28] 14:52 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:52:59] 14:52 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:53:30] 14:53 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:54:02] 14:54 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:54:33] 14:54 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.39 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:55:05] 14:55 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:55:37] 14:55 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:56:08] 14:56 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:56:39] 14:56 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:57:11] 14:57 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:57:42] 14:57 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:58:13] 14:58 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:58:45] 14:58 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:59:16] 14:59 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [19:59:48] 14:59 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.48 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:00:20] 15:00 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:00:51] 15:00 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:01:23] 15:01 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:01:54] 15:01 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:02:25] NEWS [ ] META: Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms
+2026-12-21 [20:02:25] NEWS [ ] AAPL: Apple Expands AirPods Hearing Aid Support to Mexico
+2026-12-21 [20:02:25] NEWS [+] CVX: Chevron Secures Contract Area 106 in Libya's Sirte Basin
+2026-12-21 [20:02:25] 15:02 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:02:57] 15:02 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:03:28] 15:03 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:03:59] 15:03 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:04:31] 15:04 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.55 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:05:03] 15:05 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:05:34] 15:05 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:06:06] 15:06 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:06:37] 15:06 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:07:08] 15:07 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:07:40] 15:07 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:08:11] 15:08 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:08:42] 15:08 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:09:14] 15:09 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:09:45] 15:09 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.61 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:10:17] 15:10 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:10:48] 15:10 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:11:20] 15:11 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:11:51] 15:11 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:12:23] 15:12 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:12:55] 15:12 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:13:26] 15:13 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:13:58] 15:13 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:14:29] 15:14 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:15:01] 15:14 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.02 vs open 731.46 / VWAP 730.63) | trades today 2/2
+2026-12-21 [20:15:33] 15:15 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.23 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:16:04] 15:16 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.23 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:16:36] 15:16 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.23 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:17:07] 15:17 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.23 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:17:39] 15:17 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.23 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:18:10] 15:18 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.23 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:18:41] 15:18 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.23 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:19:13] 15:19 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.23 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:19:44] 15:19 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.23 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:20:16] 15:20 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:20:48] 15:20 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:21:19] 15:21 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:21:51] 15:21 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:22:22] 15:22 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:22:54] 15:22 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:23:25] 15:23 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:23:56] 15:23 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:24:28] 15:24 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:24:59] 15:24 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.03 vs open 731.46 / VWAP 730.65) | trades today 2/2
+2026-12-21 [20:25:30] 15:25 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.04 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:26:02] 15:26 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.04 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:26:33] 15:26 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.04 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:27:05] 15:27 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.04 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:27:36] 15:27 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.04 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:28:08] 15:28 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.04 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:28:39] 15:28 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.04 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:29:11] 15:29 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.04 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:29:42] 15:29 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.04 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:30:16] 15:30 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:30:47] 15:30 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:31:19] 15:31 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:31:50] 15:31 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:32:22] 15:32 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:32:53] 15:32 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:33:25] 15:33 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:33:56] 15:33 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:34:28] 15:34 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:34:59] 15:34 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.08 vs open 731.46 / VWAP 730.66) | trades today 2/2
+2026-12-21 [20:35:31] 15:35 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.90 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:36:02] 15:36 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.90 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:36:33] 15:36 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.90 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:37:05] 15:37 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.90 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:37:37] 15:37 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.90 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:38:08] 15:38 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.90 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:38:39] 15:38 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.90 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:39:11] 15:39 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.90 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:39:42] 15:39 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.90 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:40:15] 15:40 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:40:46] 15:40 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:41:17] 15:41 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:41:49] 15:41 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:42:20] 15:42 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:42:51] 15:42 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:43:23] 15:43 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:43:54] 15:43 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:44:25] 15:44 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:44:57] 15:44 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 730.93 vs open 731.46 / VWAP 730.67) | trades today 2/2
+2026-12-21 [20:45:29] 15:45 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.17 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [20:46:01] 15:46 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.17 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [20:46:33] 15:46 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.17 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [20:47:04] 15:47 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.17 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [20:47:36] 15:47 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.17 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [20:48:07] 15:48 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.17 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [20:48:38] 15:48 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.17 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [20:49:10] 15:49 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.17 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [20:49:41] 15:49 ET | in play: GM, GOOGL, XOM, PLTR | market filter off (SPY 731.17 vs open 731.46 / VWAP 730.68) | trades today 2/2
+2026-12-21 [20:50:12] Risk manager: closing all positions before the bell.
+2026-12-21 [20:50:44] Risk manager: closing all positions before the bell.
+2026-12-21 [21:00:25] Market closed. Next open: 2026-12-22 09:30 ET
+2026-12-21 [21:00:25] No more trading today. Shutting down until the next scheduled start.
