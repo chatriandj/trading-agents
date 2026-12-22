@@ -17435,3 +17435,411 @@ TimeoutError: The read operation timed out
 2026-12-21 [20:50:44] Risk manager: closing all positions before the bell.
 2026-12-21 [21:00:25] Market closed. Next open: 2026-12-22 09:30 ET
 2026-12-21 [21:00:25] No more trading today. Shutting down until the next scheduled start.
+2026-12-22 [17:56:56] Connected (strategy v2: stocks in play). Paper equity 100,300.25 | bot budget 10,000 | $50 risk per trade
+2026-12-22 [17:56:56] NEWS [ ] MU: Congress Passes Export Controls Modernization Act of 2026
+2026-12-22 [17:56:56] NEWS [ ] NVDA: CEO Jensen Huang Confirms Succession Plan for NVIDIA
+2026-12-22 [17:56:56] NEWS [ ] TSLA: FP Markets Extends Trading Hours for Tesla Share CFDs
+2026-12-22 [17:56:56] NEWS [ ] COIN: Coinbase Joins Post-Quantum Institutional Alliance
+2026-12-22 [17:56:56] NEWS [+] UBER: Uber Expands Intercity Partnership with Zoomcar in India
+2026-12-22 [17:56:56] NEWS [ ] AMD: Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610
+2026-12-22 [17:56:56] NEWS [ ] TSLA: Piper Sandler Maintains Buy Rating and Raises Tesla Price Target to $490
+2026-12-22 [17:56:56] NEWS [ ] MU: Semiconductor Stocks Decline Following Export-Controls Legislation
+2026-12-22 [17:56:56] NEWS [ ] AVGO: Wells Fargo Names Broadcom a Top Pick for 2027
+2026-12-22 [17:56:56] NEWS [ ] TSLA: JPMorgan Adjusts Tesla Price Target to $385
+2026-12-22 [17:56:56] NEWS [ ] COIN: Keefe, Bruyette & Woods Downgrades Coinbase Global to Market Perform
+2026-12-22 [17:56:56] NEWS [ ] SMCI: Mizuho Adjusts Price Target on Super Micro Computer to $28 From $36
+2026-12-22 [17:56:56] NEWS [ ] META: KeyBanc Adjusts Meta Platforms Price Target to $880
+2026-12-22 [17:56:56] NEWS [ ] INTC: Intel Secures $20 Billion in AI Chip Purchase Commitments from Chinese Tech Giants
+2026-12-22 [17:56:56] NEWS [-] MSFT: Alphabet and Microsoft Targeted by Italian Competition Authority Probe
+2026-12-22 [17:56:56] NEWS [ ] PLTR: Palantir Technologies CFO David A. Glazer Sells Shares
+2026-12-22 [17:56:56] NEWS [ ] META: Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp
+2026-12-22 [17:56:56] NEWS [ ] ORCL: Oracle Joins Board of SAIL
+2026-12-22 [17:56:56] NEWS [ ] AMD: US Congress Passes New Export Restrictions on Advanced Microchips
+2026-12-22 [17:56:56] NEWS [ ] NVDA: US Congress Passes New Export Restrictions on Advanced Semiconductors
+2026-12-22 [17:56:56] NEWS [ ] AAPL: Apple Releases Security Updates for watchOS, visionOS, and tvOS
+2026-12-22 [17:56:56] NEWS [ ] AAPL: Apple Siri Settlement Claims Open for iPhone Owners
+2026-12-22 [17:56:56] NEWS [ ] AAPL: Apple Releases macOS Security Updates
+2026-12-22 [17:56:56] NEWS [ ] TSLA: Tesla Expands FSD (Supervised) Availability to 25 Countries
+2026-12-22 [17:56:56] NEWS [ ] UBER: Truist Securities Lowers Uber Technologies Price Target
+2026-12-22 [17:56:56] NEWS [-] NVDA: NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms
+2026-12-22 [17:56:56] NEWS [ ] META: Meta Accelerates Transition to Post-Quantum Cryptography
+2026-12-22 [17:56:56] NEWS [ ] COIN: Coinbase to Reorganize Exchange Business into Standalone Unit
+2026-12-22 [17:56:56] NEWS [ ] COIN: Coinbase and Kakao Pay Explore Won-Pegged Stablecoin
+2026-12-22 [17:56:56] NEWS [ ] UBER: Rosenblatt Securities Maintains Bullish Rating on Uber Technologies
+2026-12-22 [17:56:56] NEWS [ ] META: Meta Announces First Canadian Data Center in Alberta
+2026-12-22 [17:56:56] NEWS [ ] TSLA: Tesla Plans Significant Workforce Expansion at Grünheide Facility
+2026-12-22 [17:56:56] NEWS [-] NVDA: NVIDIA CEO Jensen Huang Issues Year-End Letter Addressing Controversies and Future Projects
+2026-12-22 [17:56:56] NEWS [ ] SHOP: Shopify Unveils AI-Powered Platform "Shell"
+2026-12-22 [17:56:56] NEWS [ ] META: Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms
+2026-12-22 [17:56:56] NEWS [ ] AAPL: Apple Expands AirPods Hearing Aid Support to Mexico
+2026-12-22 [17:56:56] NEWS [ ] COIN: Coinbase CEO Brian Armstrong Comments on Future of Crypto Tokens
+2026-12-22 [17:56:56] NEWS [-] AMZN: Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit
+2026-12-22 [17:56:56] NEWS [ ] AMZN: NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers
+2026-12-22 [17:56:56] NEWS [ ] COST: Roth Capital Partners Maintains Sell Rating on Costco Wholesale
+2026-12-22 [17:56:56] NEWS [-] COST: Costco Wholesale Corporation Announces Exclusive Curél Skincare Offering
+2026-12-22 [17:56:56] NEWS [ ] WMT: Walmart Expands Retail Distribution of AXIL Brands Products
+2026-12-22 [17:56:56] NEWS [+] NKE: Nike Terminates Lifetime Partnership with Kevin Durant
+2026-12-22 [17:56:56] NEWS [ ] NKE: Daiwa Adjusts Price Target on Nike to $31
+2026-12-22 [17:56:56] NEWS [ ] GM: Honda and General Motors Terminate Joint Venture in the United States
+2026-12-22 [17:56:56] NEWS [ ] BA: Korea Aerospace Industries Secures Additional Boeing 787 Supply Order
+2026-12-22 [17:56:56] NEWS [ ] JPM: JPMorgan Chase and Bank of America Avoid Higher Capital Surcharges
+2026-12-22 [17:56:56] NEWS [ ] BAC: Federal Reserve Informs Bank of America and JPMorgan Chase of Unchanged Capital Requirements for 202
+2026-12-22 [17:56:56] NEWS [ ] NKE: OptionMetrics Reports Potential Dividend Cut Risk for Nike
+2026-12-22 [17:56:56] NEWS [-] F: Families of Deceased Students File Wrongful Death Lawsuits Against Ford Motor Company
+2026-12-22 [17:56:56] NEWS [ ] JPM: JPMorgan to Open Blockchain Payment Platform to Japanese Banks
+2026-12-22 [17:56:56] NEWS [ ] COST: Gourmia XL 13-in-1 French Door Countertop Oven Launches at Costco
+2026-12-22 [17:56:56] NEWS [ ] HOOD: Cantor Fitzgerald Maintains Overweight Rating on Robinhood Markets, Lowers Price Target to $105
+2026-12-22 [17:56:56] NEWS [+] CVX: Chevron Secures Contract Area 106 in Libya's Sirte Basin
+2026-12-22 [17:56:56] NEWS [ ] BA: Boeing 777-9 Flight Testing Progress
+2026-12-22 [17:56:56] NEWS [-] BAC: BofA Global Research Issues 2027 Macroeconomic Outlook
+2026-12-22 [17:56:56] NEWS [ ] JPM: JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project
+2026-12-22 [17:56:56] NEWS [+] HOOD: Robinhood Director Meyer Malka Acquires 222,000 Shares
+2026-12-22 [17:56:56] NEWS [ ] XOM: ExxonMobil and partners win Brazilian oil cargo auction
+2026-12-22 [17:57:06] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-22 [17:57:06] Scanner: today's stocks in play: none (no stock hit 2.5x)
+2026-12-22 [17:57:07] 12:56 ET | in play: none | market filter off (SPY 725.94 vs open 728.86 / VWAP 726.82) | trades today 0/2
+2026-12-22 [17:57:38] 12:57 ET | in play: none | market filter off (SPY 725.94 vs open 728.86 / VWAP 726.82) | trades today 0/2
+2026-12-22 [17:58:09] 12:58 ET | in play: none | market filter off (SPY 725.94 vs open 728.86 / VWAP 726.82) | trades today 0/2
+2026-12-22 [17:58:41] 12:58 ET | in play: none | market filter off (SPY 725.94 vs open 728.86 / VWAP 726.82) | trades today 0/2
+2026-12-22 [17:59:12] 12:59 ET | in play: none | market filter off (SPY 725.94 vs open 728.86 / VWAP 726.82) | trades today 0/2
+2026-12-22 [17:59:43] 12:59 ET | in play: none | market filter off (SPY 725.94 vs open 728.86 / VWAP 726.82) | trades today 0/2
+2026-12-22 [18:00:16] 13:00 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:00:48] 13:00 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:01:20] 13:01 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:01:51] 13:01 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:02:22] 13:02 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:02:54] 13:02 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:03:26] 13:03 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:03:57] 13:03 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:04:28] 13:04 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:05:00] 13:04 ET | in play: none | market filter off (SPY 725.79 vs open 728.86 / VWAP 726.81) | trades today 0/2
+2026-12-22 [18:05:31] 13:05 ET | in play: none | market filter off (SPY 726.36 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:06:03] 13:06 ET | in play: none | market filter off (SPY 726.36 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:06:35] 13:06 ET | in play: none | market filter off (SPY 726.36 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:07:07] 13:07 ET | in play: none | market filter off (SPY 726.36 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:07:38] 13:07 ET | in play: none | market filter off (SPY 726.36 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:08:10] 13:08 ET | in play: none | market filter off (SPY 726.36 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:08:41] 13:08 ET | in play: none | market filter off (SPY 726.36 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:09:12] 13:09 ET | in play: none | market filter off (SPY 726.36 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:09:44] 13:09 ET | in play: none | market filter off (SPY 726.36 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:10:15] 13:10 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:10:47] 13:10 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:11:18] 13:11 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:11:50] 13:11 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:12:21] 13:12 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:12:52] 13:12 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:13:24] 13:13 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:13:55] 13:13 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:14:26] 13:14 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:14:58] 13:14 ET | in play: none | market filter off (SPY 726.14 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:15:30] 13:15 ET | in play: none | market filter off (SPY 726.30 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:16:02] 13:16 ET | in play: none | market filter off (SPY 726.30 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:16:34] 13:16 ET | in play: none | market filter off (SPY 726.30 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:17:06] 13:17 ET | in play: none | market filter off (SPY 726.30 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:17:37] 13:17 ET | in play: none | market filter off (SPY 726.30 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:18:08] 13:18 ET | in play: none | market filter off (SPY 726.30 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:18:39] 13:18 ET | in play: none | market filter off (SPY 726.30 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:19:11] 13:19 ET | in play: none | market filter off (SPY 726.30 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:19:47] 13:19 ET | in play: none | market filter off (SPY 726.30 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:20:19] 13:20 ET | in play: none | market filter off (SPY 726.37 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:20:51] 13:20 ET | in play: none | market filter off (SPY 726.37 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:21:22] 13:21 ET | in play: none | market filter off (SPY 726.37 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:21:53] 13:21 ET | in play: none | market filter off (SPY 726.37 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:22:25] 13:22 ET | in play: none | market filter off (SPY 726.37 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:22:56] 13:22 ET | in play: none | market filter off (SPY 726.37 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:23:27] 13:23 ET | in play: none | market filter off (SPY 726.37 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:23:59] 13:23 ET | in play: none | market filter off (SPY 726.37 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:24:30] 13:24 ET | in play: none | market filter off (SPY 726.37 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:25:02] 13:25 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:25:33] 13:25 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:26:05] 13:26 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:26:36] 13:26 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:27:08] 13:27 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:27:39] 13:27 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:28:10] 13:28 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:28:42] 13:28 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:29:13] 13:29 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:29:44] 13:29 ET | in play: none | market filter off (SPY 726.72 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:30:17] 13:30 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:30:49] 13:30 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:31:20] 13:31 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:31:52] 13:31 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:32:23] 13:32 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:32:54] 13:32 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:33:25] 13:33 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:33:57] 13:33 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:34:28] 13:34 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:34:59] 13:34 ET | in play: none | market filter off (SPY 727.16 vs open 728.86 / VWAP 726.79) | trades today 0/2
+2026-12-22 [18:35:30] 13:35 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:36:02] 13:36 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:36:33] 13:36 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:37:05] 13:37 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:37:36] 13:37 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:38:07] 13:38 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:38:39] 13:38 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:39:10] 13:39 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:39:41] 13:39 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:40:13] 13:40 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:40:45] 13:40 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:41:16] 13:41 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:41:47] 13:41 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:42:19] 13:42 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:42:50] 13:42 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:43:21] 13:43 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:43:53] 13:43 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:44:24] 13:44 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:44:55] 13:44 ET | in play: none | market filter off (SPY 727.59 vs open 728.86 / VWAP 726.80) | trades today 0/2
+2026-12-22 [18:45:27] 13:45 ET | in play: none | market filter off (SPY 728.37 vs open 728.86 / VWAP 726.83) | trades today 0/2
+2026-12-22 [18:45:58] 13:45 ET | in play: none | market filter off (SPY 728.37 vs open 728.86 / VWAP 726.83) | trades today 0/2
+2026-12-22 [18:46:30] 13:46 ET | in play: none | market filter off (SPY 728.37 vs open 728.86 / VWAP 726.83) | trades today 0/2
+2026-12-22 [18:47:01] 13:47 ET | in play: none | market filter off (SPY 728.37 vs open 728.86 / VWAP 726.83) | trades today 0/2
+2026-12-22 [18:47:32] 13:47 ET | in play: none | market filter off (SPY 728.37 vs open 728.86 / VWAP 726.83) | trades today 0/2
+2026-12-22 [18:48:04] 13:48 ET | in play: none | market filter off (SPY 728.37 vs open 728.86 / VWAP 726.83) | trades today 0/2
+2026-12-22 [18:48:35] 13:48 ET | in play: none | market filter off (SPY 728.37 vs open 728.86 / VWAP 726.83) | trades today 0/2
+2026-12-22 [18:49:07] 13:49 ET | in play: none | market filter off (SPY 728.37 vs open 728.86 / VWAP 726.83) | trades today 0/2
+2026-12-22 [18:49:39] 13:49 ET | in play: none | market filter off (SPY 728.37 vs open 728.86 / VWAP 726.83) | trades today 0/2
+2026-12-22 [18:50:11] 13:50 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:50:42] 13:50 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:51:14] 13:51 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:51:45] 13:51 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:52:16] 13:52 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:52:48] 13:52 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:53:19] 13:53 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:53:50] 13:53 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:54:22] 13:54 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:54:53] 13:54 ET | in play: none | market filter off (SPY 728.31 vs open 728.86 / VWAP 726.86) | trades today 0/2
+2026-12-22 [18:55:25] 13:55 ET | in play: none | market filter off (SPY 728.28 vs open 728.86 / VWAP 726.87) | trades today 0/2
+2026-12-22 [18:55:56] 13:55 ET | in play: none | market filter off (SPY 728.28 vs open 728.86 / VWAP 726.87) | trades today 0/2
+2026-12-22 [18:56:27] 13:56 ET | in play: none | market filter off (SPY 728.28 vs open 728.86 / VWAP 726.87) | trades today 0/2
+2026-12-22 [18:56:59] 13:56 ET | in play: none | market filter off (SPY 728.28 vs open 728.86 / VWAP 726.87) | trades today 0/2
+2026-12-22 [18:57:30] 13:57 ET | in play: none | market filter off (SPY 728.28 vs open 728.86 / VWAP 726.87) | trades today 0/2
+2026-12-22 [18:58:02] 13:58 ET | in play: none | market filter off (SPY 728.28 vs open 728.86 / VWAP 726.87) | trades today 0/2
+2026-12-22 [18:58:33] 13:58 ET | in play: none | market filter off (SPY 728.28 vs open 728.86 / VWAP 726.87) | trades today 0/2
+2026-12-22 [18:59:04] 13:59 ET | in play: none | market filter off (SPY 728.28 vs open 728.86 / VWAP 726.87) | trades today 0/2
+2026-12-22 [18:59:36] 13:59 ET | in play: none | market filter off (SPY 728.28 vs open 728.86 / VWAP 726.87) | trades today 0/2
+2026-12-22 [19:00:10] 14:00 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:00:42] 14:00 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:01:13] 14:01 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:01:44] 14:01 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:02:15] NEWS [ ] SOFI: Attorneys Investigate SoFi Over Alleged Unauthorized Data Sharing
+2026-12-22 [19:02:15] NEWS [ ] MSFT: Microsoft Reports Ongoing Xbox Live Outage
+2026-12-22 [19:02:15] NEWS [ ] AAPL: Apple Releases Security Updates for iOS and iPadOS
+2026-12-22 [19:02:15] NEWS [ ] DIS: FCC Appeals Ruling Blocking Early Review of Disney's ABC Stations
+2026-12-22 [19:02:15] NEWS [ ] BAC: Bank of America CEO Brian Moynihan Discusses Congressional Outlook for Banking
+2026-12-22 [19:02:15] NEWS [ ] BAC: Bank of America Corporation Discloses Change in Holding of Workspace Group PLC
+2026-12-22 [19:02:15] NEWS [ ] GM: General Motors and Google Cloud Collaborate on Gemini-Powered OnStar AI Assistant
+2026-12-22 [19:02:15] NEWS [ ] COST: Lucas Oil Launches Enhanced Fuel Treatment at Costco
+2026-12-22 [19:02:15] NEWS [ ] JPM: J.P. Morgan Asset Management Announces Estimated December 2026 Cash Distributions for JPMorgan ETFs
+2026-12-22 [19:02:16] 14:02 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:02:47] 14:02 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:03:18] 14:03 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:03:50] 14:03 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:04:21] 14:04 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:04:52] 14:04 ET | in play: none | market filter off (SPY 728.23 vs open 728.86 / VWAP 726.90) | trades today 0/2
+2026-12-22 [19:05:24] 14:05 ET | in play: none | market filter off (SPY 727.97 vs open 728.86 / VWAP 726.92) | trades today 0/2
+2026-12-22 [19:05:55] 14:05 ET | in play: none | market filter off (SPY 727.97 vs open 728.86 / VWAP 726.92) | trades today 0/2
+2026-12-22 [19:06:27] 14:06 ET | in play: none | market filter off (SPY 727.97 vs open 728.86 / VWAP 726.92) | trades today 0/2
+2026-12-22 [19:06:59] 14:06 ET | in play: none | market filter off (SPY 727.97 vs open 728.86 / VWAP 726.92) | trades today 0/2
+2026-12-22 [19:07:30] 14:07 ET | in play: none | market filter off (SPY 727.97 vs open 728.86 / VWAP 726.92) | trades today 0/2
+2026-12-22 [19:08:02] 14:08 ET | in play: none | market filter off (SPY 727.97 vs open 728.86 / VWAP 726.92) | trades today 0/2
+2026-12-22 [19:08:33] 14:08 ET | in play: none | market filter off (SPY 727.97 vs open 728.86 / VWAP 726.92) | trades today 0/2
+2026-12-22 [19:09:04] 14:09 ET | in play: none | market filter off (SPY 727.97 vs open 728.86 / VWAP 726.92) | trades today 0/2
+2026-12-22 [19:09:36] 14:09 ET | in play: none | market filter off (SPY 727.97 vs open 728.86 / VWAP 726.92) | trades today 0/2
+2026-12-22 [19:10:09] 14:10 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:10:40] 14:10 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:11:12] 14:11 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:11:43] 14:11 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:12:14] 14:12 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:12:46] 14:12 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:13:18] 14:13 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:13:49] 14:13 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:14:21] 14:14 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:14:52] 14:14 ET | in play: none | market filter off (SPY 727.83 vs open 728.86 / VWAP 726.93) | trades today 0/2
+2026-12-22 [19:15:24] 14:15 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 726.94) | trades today 0/2
+2026-12-22 [19:15:55] 14:15 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 726.94) | trades today 0/2
+2026-12-22 [19:16:27] 14:16 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 726.94) | trades today 0/2
+2026-12-22 [19:16:58] 14:16 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 726.94) | trades today 0/2
+2026-12-22 [19:17:30] 14:17 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 726.94) | trades today 0/2
+2026-12-22 [19:18:02] 14:18 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 726.94) | trades today 0/2
+2026-12-22 [19:18:34] 14:18 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 726.94) | trades today 0/2
+2026-12-22 [19:19:05] 14:19 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 726.94) | trades today 0/2
+2026-12-22 [19:19:37] 14:19 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 726.94) | trades today 0/2
+2026-12-22 [19:20:09] 14:20 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:20:40] 14:20 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:21:12] 14:21 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:21:43] 14:21 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:22:15] 14:22 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:22:47] 14:22 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:23:18] 14:23 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:23:50] 14:23 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:24:21] 14:24 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:24:53] 14:24 ET | in play: none | market filter off (SPY 727.27 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:25:24] 14:25 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:25:56] 14:25 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:26:27] 14:26 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:26:59] 14:26 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:27:30] 14:27 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:28:02] 14:28 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:28:34] 14:28 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:29:06] 14:29 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:29:37] 14:29 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.95) | trades today 0/2
+2026-12-22 [19:30:10] 14:30 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:30:42] 14:30 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:31:14] 14:31 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:31:45] 14:31 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:32:17] 14:32 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:32:49] 14:32 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:33:20] 14:33 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:33:51] 14:33 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:34:23] 14:34 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:34:55] 14:34 ET | in play: none | market filter off (SPY 727.17 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:35:26] 14:35 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:35:58] 14:35 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:36:29] 14:36 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:37:01] 14:36 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:37:32] 14:37 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:38:04] 14:38 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:38:36] 14:38 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:39:07] 14:39 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:39:39] 14:39 ET | in play: none | market filter off (SPY 727.46 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:40:11] 14:40 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:40:43] 14:40 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:41:14] 14:41 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:41:46] 14:41 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:42:17] 14:42 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:42:49] 14:42 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:43:20] 14:43 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:43:52] 14:43 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:44:24] 14:44 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:44:55] 14:44 ET | in play: none | market filter off (SPY 727.60 vs open 728.86 / VWAP 726.96) | trades today 0/2
+2026-12-22 [19:45:27] 14:45 ET | in play: none | market filter off (SPY 727.65 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:45:58] 14:45 ET | in play: none | market filter off (SPY 727.65 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:46:30] 14:46 ET | in play: none | market filter off (SPY 727.65 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:47:02] 14:47 ET | in play: none | market filter off (SPY 727.65 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:47:33] 14:47 ET | in play: none | market filter off (SPY 727.65 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:48:05] 14:48 ET | in play: none | market filter off (SPY 727.65 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:48:37] 14:48 ET | in play: none | market filter off (SPY 727.65 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:49:08] 14:49 ET | in play: none | market filter off (SPY 727.65 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:49:40] 14:49 ET | in play: none | market filter off (SPY 727.65 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:50:12] 14:50 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:50:44] 14:50 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:51:16] 14:51 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:51:47] 14:51 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:52:18] 14:52 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:52:50] 14:52 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:53:21] 14:53 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:53:53] 14:53 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:54:24] 14:54 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:54:55] 14:54 ET | in play: none | market filter off (SPY 727.48 vs open 728.86 / VWAP 726.98) | trades today 0/2
+2026-12-22 [19:55:27] 14:55 ET | in play: none | market filter off (SPY 727.33 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [19:55:59] 14:55 ET | in play: none | market filter off (SPY 727.33 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [19:56:30] 14:56 ET | in play: none | market filter off (SPY 727.33 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [19:57:02] 14:57 ET | in play: none | market filter off (SPY 727.33 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [19:57:33] 14:57 ET | in play: none | market filter off (SPY 727.33 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [19:58:05] 14:58 ET | in play: none | market filter off (SPY 727.33 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [19:58:37] 14:58 ET | in play: none | market filter off (SPY 727.33 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [19:59:08] 14:59 ET | in play: none | market filter off (SPY 727.33 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [19:59:40] 14:59 ET | in play: none | market filter off (SPY 727.33 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:00:14] 15:00 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:00:46] 15:00 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:01:17] 15:01 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:01:49] 15:01 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:02:19] NEWS [ ] CRM: Salesforce Security Chief Recognized in CI50 AI Defense Ranking
+2026-12-22 [20:02:19] NEWS [ ] ORCL: Oracle Corporation Japan Reports First Half Fiscal Results
+2026-12-22 [20:02:19] NEWS [ ] MSFT: Microsoft Resolves Xbox Service Outage
+2026-12-22 [20:02:20] 15:02 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:02:52] 15:02 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:03:22] NEWS [ ] UBER: Uber to Bring WeRide Autonomous Vehicles to London
+2026-12-22 [20:03:22] NEWS [-] NVDA: S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook
+2026-12-22 [20:03:22] NEWS [ ] JPM: JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC
+2026-12-22 [20:03:23] 15:03 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:03:55] 15:03 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:04:26] 15:04 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:04:57] 15:04 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 726.99) | trades today 0/2
+2026-12-22 [20:05:29] 15:05 ET | in play: none | market filter off (SPY 727.29 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:06:01] 15:05 ET | in play: none | market filter off (SPY 727.29 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:06:32] 15:06 ET | in play: none | market filter off (SPY 727.29 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:07:04] 15:07 ET | in play: none | market filter off (SPY 727.29 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:07:36] 15:07 ET | in play: none | market filter off (SPY 727.29 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:08:07] 15:08 ET | in play: none | market filter off (SPY 727.29 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:08:39] 15:08 ET | in play: none | market filter off (SPY 727.29 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:09:11] 15:09 ET | in play: none | market filter off (SPY 727.29 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:09:43] 15:09 ET | in play: none | market filter off (SPY 727.29 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:10:15] 15:10 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:10:46] 15:10 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:11:18] 15:11 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:11:49] 15:11 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:12:21] 15:12 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:12:52] 15:12 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:13:24] 15:13 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:13:56] 15:13 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:14:27] 15:14 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:14:59] 15:14 ET | in play: none | market filter off (SPY 727.06 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:15:30] 15:15 ET | in play: none | market filter off (SPY 726.86 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:16:02] 15:16 ET | in play: none | market filter off (SPY 726.86 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:16:34] 15:16 ET | in play: none | market filter off (SPY 726.86 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:17:05] 15:17 ET | in play: none | market filter off (SPY 726.86 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:17:37] 15:17 ET | in play: none | market filter off (SPY 726.86 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:18:08] 15:18 ET | in play: none | market filter off (SPY 726.86 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:18:40] 15:18 ET | in play: none | market filter off (SPY 726.86 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:19:12] 15:19 ET | in play: none | market filter off (SPY 726.86 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:19:43] 15:19 ET | in play: none | market filter off (SPY 726.86 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:20:16] 15:20 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:20:47] 15:20 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:21:19] 15:21 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:21:50] 15:21 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:22:22] 15:22 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:22:53] 15:22 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:23:25] 15:23 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:23:56] 15:23 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:24:28] 15:24 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:24:59] 15:24 ET | in play: none | market filter off (SPY 726.99 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:25:31] 15:25 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:26:03] 15:26 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:26:34] 15:26 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:27:06] 15:27 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:27:37] 15:27 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:28:09] 15:28 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:28:40] 15:28 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:29:12] 15:29 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:29:43] 15:29 ET | in play: none | market filter off (SPY 727.25 vs open 728.86 / VWAP 727.00) | trades today 0/2
+2026-12-22 [20:30:18] 15:30 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 727.01) | trades today 0/2
+2026-12-22 [20:30:50] 15:30 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 727.01) | trades today 0/2
+2026-12-22 [20:31:22] 15:31 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 727.01) | trades today 0/2
+2026-12-22 [20:31:54] 15:31 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 727.01) | trades today 0/2
+2026-12-22 [20:32:25] 15:32 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 727.01) | trades today 0/2
+2026-12-22 [20:32:57] 15:32 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 727.01) | trades today 0/2
+2026-12-22 [20:33:28] 15:33 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 727.01) | trades today 0/2
+2026-12-22 [20:34:00] 15:33 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 727.01) | trades today 0/2
+2026-12-22 [20:34:31] 15:34 ET | in play: none | market filter off (SPY 727.61 vs open 728.86 / VWAP 727.01) | trades today 0/2
+2026-12-22 [20:35:04] 15:35 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:35:35] 15:35 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:36:07] 15:36 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:36:39] 15:36 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:37:10] 15:37 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:37:42] 15:37 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:38:14] 15:38 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:38:45] 15:38 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:39:17] 15:39 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:39:48] 15:39 ET | in play: none | market filter off (SPY 727.81 vs open 728.86 / VWAP 727.02) | trades today 0/2
+2026-12-22 [20:40:20] 15:40 ET | in play: none | market filter off (SPY 727.88 vs open 728.86 / VWAP 727.03) | trades today 0/2
+2026-12-22 [20:40:52] 15:40 ET | in play: none | market filter off (SPY 727.88 vs open 728.86 / VWAP 727.03) | trades today 0/2
+2026-12-22 [20:41:23] 15:41 ET | in play: none | market filter off (SPY 727.88 vs open 728.86 / VWAP 727.03) | trades today 0/2
+2026-12-22 [20:41:55] 15:41 ET | in play: none | market filter off (SPY 727.88 vs open 728.86 / VWAP 727.03) | trades today 0/2
+2026-12-22 [20:42:27] 15:42 ET | in play: none | market filter off (SPY 727.88 vs open 728.86 / VWAP 727.03) | trades today 0/2
+2026-12-22 [20:42:58] 15:42 ET | in play: none | market filter off (SPY 727.88 vs open 728.86 / VWAP 727.03) | trades today 0/2
+2026-12-22 [20:43:30] 15:43 ET | in play: none | market filter off (SPY 727.88 vs open 728.86 / VWAP 727.03) | trades today 0/2
+2026-12-22 [20:44:02] 15:44 ET | in play: none | market filter off (SPY 727.88 vs open 728.86 / VWAP 727.03) | trades today 0/2
+2026-12-22 [20:44:34] 15:44 ET | in play: none | market filter off (SPY 727.88 vs open 728.86 / VWAP 727.03) | trades today 0/2
+2026-12-22 [20:45:07] 15:45 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [20:45:39] 15:45 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [20:46:11] 15:46 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [20:46:43] 15:46 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [20:47:14] 15:47 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [20:47:46] 15:47 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [20:48:17] 15:48 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [20:48:49] 15:48 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [20:49:20] 15:49 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [20:49:52] 15:49 ET | in play: none | market filter off (SPY 728.04 vs open 728.86 / VWAP 727.05) | trades today 0/2
+2026-12-22 [21:00:06] Market closed. Next open: 2026-12-23 09:30 ET
+2026-12-22 [21:00:06] No more trading today. Shutting down until the next scheduled start.
