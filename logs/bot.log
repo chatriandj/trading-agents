@@ -17849,3 +17849,225 @@ TimeoutError: The read operation timed out
 2026-12-22 [21:37:05] Connected (strategy v2: stocks in play). Paper equity 100,300.25 | bot budget 10,000 | $50 risk per trade
 2026-12-22 [21:37:06] Market closed. Next open: 2026-12-23 09:30 ET
 2026-12-22 [21:37:06] No more trading today. Shutting down until the next scheduled start.
+2026-12-23 [19:16:25] Connected (strategy v2: stocks in play). Paper equity 100,300.25 | bot budget 10,000 | $50 risk per trade
+2026-12-23 [19:16:27] NEWS [ ] COIN: Coinbase Adds Dawn (DAWN) to Its Listing Roadmap
+2026-12-23 [19:16:27] NEWS [+] META: UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan
+2026-12-23 [19:16:27] NEWS [ ] META: Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands
+2026-12-23 [19:16:27] NEWS [ ] TSLA: Tesla Launches FSD (Supervised) in Germany
+2026-12-23 [19:16:27] NEWS [ ] NVDA: NVIDIA CEO Announces New Supply Chain Control Measures
+2026-12-23 [19:16:27] NEWS [ ] SHOP: Personizely Outlines A/B Testing Strategies for Growing Shopify Stores
+2026-12-23 [19:16:27] NEWS [ ] PLTR: Palantir Faces Increasing Resistance in European Government Adoption
+2026-12-23 [19:16:27] NEWS [ ] ORCL: Oracle Commodity Holding Corp. Announces Amendment to Outstanding Warrants
+2026-12-23 [19:16:27] NEWS [-] TSLA: Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois
+2026-12-23 [19:16:27] NEWS [ ] NVDA: NVIDIA Reports $70 Billion in 2026 AI Investments
+2026-12-23 [19:16:27] NEWS [+] AVGO: Erste Group Upgrades Broadcom to Buy Rating
+2026-12-23 [19:16:27] NEWS [+] TSLA: Tesla Receives German Approval to Acquire Assets of EMAG
+2026-12-23 [19:16:27] NEWS [ ] MU: Phillip Securities Adjusts Price Target on Micron Technology to $1,800 From $1,950
+2026-12-23 [19:16:27] NEWS [+] UBER: Uber, Pony AI, and Verne Announce Plans for Autonomous Rides in Berlin
+2026-12-23 [19:16:27] NEWS [ ] AMZN: Rosenblatt Securities Raises Price Target for Amazon.com
+2026-12-23 [19:16:27] NEWS [+] NVDA: SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027
+2026-12-23 [19:16:27] NEWS [ ] NVDA: NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges
+2026-12-23 [19:16:27] NEWS [ ] ORCL: DZ Bank Adjusts Price Target on Oracle to $234 From $225
+2026-12-23 [19:16:27] NEWS [ ] ORCL: Reports of Potential Workforce Reductions at Oracle
+2026-12-23 [19:16:27] NEWS [ ] NVDA: Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition
+2026-12-23 [19:16:27] NEWS [ ] AMD: HCLTech Launches AMD AI Factory Hub in Chennai
+2026-12-23 [19:16:27] NEWS [ ] AMZN: Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation
+2026-12-23 [19:16:27] NEWS [ ] AAPL: Apple Posts Government-Mandated Notice on South Korean App Store Violations
+2026-12-23 [19:16:27] NEWS [ ] UBER: Uber to Bring WeRide Autonomous Vehicles to London
+2026-12-23 [19:16:27] NEWS [-] NVDA: S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook
+2026-12-23 [19:16:27] NEWS [ ] CRM: Salesforce Security Chief Recognized in CI50 AI Defense Ranking
+2026-12-23 [19:16:27] NEWS [ ] ORCL: Oracle Corporation Japan Reports First Half Fiscal Results
+2026-12-23 [19:16:27] NEWS [ ] MSFT: Microsoft Resolves Xbox Service Outage
+2026-12-23 [19:16:27] NEWS [ ] DIS: Needham Maintains Buy Rating and Raises Price Target on The Walt Disney Company
+2026-12-23 [19:16:27] NEWS [ ] F: Ford Territory Platinum Launched in the Middle East
+2026-12-23 [19:16:27] NEWS [ ] DIS: Needham & Co. Maintains Neutral Rating on The Walt Disney Company
+2026-12-23 [19:16:27] NEWS [ ] DIS: Goldman Sachs Adjusts Price Target on Walt Disney to $155 From $143
+2026-12-23 [19:16:27] NEWS [ ] COST: Deutsche Bank Adjusts Price Target on Costco Wholesale to $1,155 From $1,082
+2026-12-23 [19:16:27] NEWS [ ] CVX: Chevron, Shell, and Chinese Firms Sign Gas Exploration Deal With Kazakhstan
+2026-12-23 [19:16:27] NEWS [ ] BA: EVA Airways Signs $6.76 Billion Deal for 16 Boeing 787-9 Aircraft
+2026-12-23 [19:16:27] NEWS [ ] WMT: Citic Securities Adjusts Price Target on Walmart to $125 From $120
+2026-12-23 [19:16:27] NEWS [ ] BAC: BofA Securities Adjusts Price Target for The New York Times
+2026-12-23 [19:16:27] NEWS [+] BA: Boeing Unit Awarded $913 Million US Special Operations Command Contract
+2026-12-23 [19:16:27] NEWS [ ] GM: General Motors Added to Nasdaq-100 Index
+2026-12-23 [19:16:27] NEWS [ ] DIS: Hong Kong Disneyland Resort Introduces Robotic Olaf Character
+2026-12-23 [19:16:27] NEWS [ ] JPM: JPMorgan Chase & Co. Reports Increase in Voting Rights in Intertek Group
+2026-12-23 [19:16:27] NEWS [ ] JPM: JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC
+2026-12-23 [19:16:41] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-23 [19:16:41] Scanner: today's stocks in play: CVX 2.6x
+2026-12-23 [19:16:41] CVX: first breakout already happened earlier today, not chasing it.
+2026-12-23 [19:16:42] 14:16 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.37) | trades today 0/2
+2026-12-23 [19:17:14] 14:17 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.37) | trades today 0/2
+2026-12-23 [19:17:46] 14:17 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.37) | trades today 0/2
+2026-12-23 [19:18:18] 14:18 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.37) | trades today 0/2
+2026-12-23 [19:18:50] 14:18 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.37) | trades today 0/2
+2026-12-23 [19:19:22] 14:19 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.37) | trades today 0/2
+2026-12-23 [19:19:55] 14:19 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.37) | trades today 0/2
+2026-12-23 [19:20:27] 14:20 ET | in play: CVX | market filter ON (SPY 732.52 vs open 728.48 / VWAP 730.39) | trades today 0/2
+2026-12-23 [19:20:59] 14:20 ET | in play: CVX | market filter ON (SPY 732.52 vs open 728.48 / VWAP 730.39) | trades today 0/2
+2026-12-23 [19:21:32] 14:21 ET | in play: CVX | market filter ON (SPY 732.52 vs open 728.48 / VWAP 730.39) | trades today 0/2
+2026-12-23 [19:22:04] 14:22 ET | in play: CVX | market filter ON (SPY 732.52 vs open 728.48 / VWAP 730.39) | trades today 0/2
+2026-12-23 [19:22:36] 14:22 ET | in play: CVX | market filter ON (SPY 732.52 vs open 728.48 / VWAP 730.39) | trades today 0/2
+2026-12-23 [19:23:09] 14:23 ET | in play: CVX | market filter ON (SPY 732.52 vs open 728.48 / VWAP 730.39) | trades today 0/2
+2026-12-23 [19:23:41] 14:23 ET | in play: CVX | market filter ON (SPY 732.52 vs open 728.48 / VWAP 730.39) | trades today 0/2
+2026-12-23 [19:24:13] 14:24 ET | in play: CVX | market filter ON (SPY 732.52 vs open 728.48 / VWAP 730.39) | trades today 0/2
+2026-12-23 [19:24:46] 14:24 ET | in play: CVX | market filter ON (SPY 732.52 vs open 728.48 / VWAP 730.39) | trades today 0/2
+2026-12-23 [19:25:18] 14:25 ET | in play: CVX | market filter ON (SPY 732.41 vs open 728.48 / VWAP 730.43) | trades today 0/2
+2026-12-23 [19:25:51] 14:25 ET | in play: CVX | market filter ON (SPY 732.41 vs open 728.48 / VWAP 730.43) | trades today 0/2
+2026-12-23 [19:26:23] 14:26 ET | in play: CVX | market filter ON (SPY 732.41 vs open 728.48 / VWAP 730.43) | trades today 0/2
+2026-12-23 [19:26:55] 14:26 ET | in play: CVX | market filter ON (SPY 732.41 vs open 728.48 / VWAP 730.43) | trades today 0/2
+2026-12-23 [19:27:28] 14:27 ET | in play: CVX | market filter ON (SPY 732.41 vs open 728.48 / VWAP 730.43) | trades today 0/2
+2026-12-23 [19:28:01] 14:27 ET | in play: CVX | market filter ON (SPY 732.41 vs open 728.48 / VWAP 730.43) | trades today 0/2
+2026-12-23 [19:28:33] 14:28 ET | in play: CVX | market filter ON (SPY 732.41 vs open 728.48 / VWAP 730.43) | trades today 0/2
+2026-12-23 [19:29:06] 14:29 ET | in play: CVX | market filter ON (SPY 732.41 vs open 728.48 / VWAP 730.43) | trades today 0/2
+2026-12-23 [19:29:38] 14:29 ET | in play: CVX | market filter ON (SPY 732.41 vs open 728.48 / VWAP 730.43) | trades today 0/2
+2026-12-23 [19:30:12] 14:30 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.45) | trades today 0/2
+2026-12-23 [19:30:44] 14:30 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.45) | trades today 0/2
+2026-12-23 [19:31:17] 14:31 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.45) | trades today 0/2
+2026-12-23 [19:31:49] 14:31 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.45) | trades today 0/2
+2026-12-23 [19:32:23] 14:32 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.45) | trades today 0/2
+2026-12-23 [19:32:55] 14:32 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.45) | trades today 0/2
+2026-12-23 [19:33:27] 14:33 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.45) | trades today 0/2
+2026-12-23 [19:34:00] 14:33 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.45) | trades today 0/2
+2026-12-23 [19:34:32] 14:34 ET | in play: CVX | market filter ON (SPY 732.67 vs open 728.48 / VWAP 730.45) | trades today 0/2
+2026-12-23 [19:35:05] 14:35 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:35:37] 14:35 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:36:10] 14:36 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:36:42] 14:36 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:37:15] 14:37 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:37:47] 14:37 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:38:20] 14:38 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:38:52] 14:38 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:39:25] 14:39 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:39:57] 14:39 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.48) | trades today 0/2
+2026-12-23 [19:40:29] 14:40 ET | in play: CVX | market filter ON (SPY 732.77 vs open 728.48 / VWAP 730.52) | trades today 0/2
+2026-12-23 [19:41:02] 14:41 ET | in play: CVX | market filter ON (SPY 732.77 vs open 728.48 / VWAP 730.52) | trades today 0/2
+2026-12-23 [19:41:34] 14:41 ET | in play: CVX | market filter ON (SPY 732.77 vs open 728.48 / VWAP 730.52) | trades today 0/2
+2026-12-23 [19:42:07] 14:42 ET | in play: CVX | market filter ON (SPY 732.77 vs open 728.48 / VWAP 730.52) | trades today 0/2
+2026-12-23 [19:42:39] 14:42 ET | in play: CVX | market filter ON (SPY 732.77 vs open 728.48 / VWAP 730.52) | trades today 0/2
+2026-12-23 [19:43:12] 14:43 ET | in play: CVX | market filter ON (SPY 732.77 vs open 728.48 / VWAP 730.52) | trades today 0/2
+2026-12-23 [19:43:44] 14:43 ET | in play: CVX | market filter ON (SPY 732.77 vs open 728.48 / VWAP 730.52) | trades today 0/2
+2026-12-23 [19:44:16] 14:44 ET | in play: CVX | market filter ON (SPY 732.77 vs open 728.48 / VWAP 730.52) | trades today 0/2
+2026-12-23 [19:44:49] 14:44 ET | in play: CVX | market filter ON (SPY 732.77 vs open 728.48 / VWAP 730.52) | trades today 0/2
+2026-12-23 [19:45:22] 14:45 ET | in play: CVX | market filter ON (SPY 732.75 vs open 728.48 / VWAP 730.54) | trades today 0/2
+2026-12-23 [19:45:54] 14:45 ET | in play: CVX | market filter ON (SPY 732.75 vs open 728.48 / VWAP 730.54) | trades today 0/2
+2026-12-23 [19:46:26] 14:46 ET | in play: CVX | market filter ON (SPY 732.75 vs open 728.48 / VWAP 730.54) | trades today 0/2
+2026-12-23 [19:46:59] 14:46 ET | in play: CVX | market filter ON (SPY 732.75 vs open 728.48 / VWAP 730.54) | trades today 0/2
+2026-12-23 [19:47:31] 14:47 ET | in play: CVX | market filter ON (SPY 732.75 vs open 728.48 / VWAP 730.54) | trades today 0/2
+2026-12-23 [19:48:04] 14:48 ET | in play: CVX | market filter ON (SPY 732.75 vs open 728.48 / VWAP 730.54) | trades today 0/2
+2026-12-23 [19:48:37] 14:48 ET | in play: CVX | market filter ON (SPY 732.75 vs open 728.48 / VWAP 730.54) | trades today 0/2
+2026-12-23 [19:49:09] 14:49 ET | in play: CVX | market filter ON (SPY 732.75 vs open 728.48 / VWAP 730.54) | trades today 0/2
+2026-12-23 [19:49:42] 14:49 ET | in play: CVX | market filter ON (SPY 732.75 vs open 728.48 / VWAP 730.54) | trades today 0/2
+2026-12-23 [19:50:15] 14:50 ET | in play: CVX | market filter ON (SPY 732.64 vs open 728.48 / VWAP 730.59) | trades today 0/2
+2026-12-23 [19:50:47] 14:50 ET | in play: CVX | market filter ON (SPY 732.64 vs open 728.48 / VWAP 730.59) | trades today 0/2
+2026-12-23 [19:51:20] 14:51 ET | in play: CVX | market filter ON (SPY 732.64 vs open 728.48 / VWAP 730.59) | trades today 0/2
+2026-12-23 [19:51:52] 14:51 ET | in play: CVX | market filter ON (SPY 732.64 vs open 728.48 / VWAP 730.59) | trades today 0/2
+2026-12-23 [19:52:25] 14:52 ET | in play: CVX | market filter ON (SPY 732.64 vs open 728.48 / VWAP 730.59) | trades today 0/2
+2026-12-23 [19:52:57] 14:52 ET | in play: CVX | market filter ON (SPY 732.64 vs open 728.48 / VWAP 730.59) | trades today 0/2
+2026-12-23 [19:53:30] 14:53 ET | in play: CVX | market filter ON (SPY 732.64 vs open 728.48 / VWAP 730.59) | trades today 0/2
+2026-12-23 [19:54:02] 14:54 ET | in play: CVX | market filter ON (SPY 732.64 vs open 728.48 / VWAP 730.59) | trades today 0/2
+2026-12-23 [19:54:34] 14:54 ET | in play: CVX | market filter ON (SPY 732.64 vs open 728.48 / VWAP 730.59) | trades today 0/2
+2026-12-23 [19:55:08] 14:55 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [19:55:40] 14:55 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [19:56:12] 14:56 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [19:56:45] 14:56 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [19:57:17] 14:57 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [19:57:50] 14:57 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [19:58:22] 14:58 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [19:58:54] 14:58 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [19:59:26] 14:59 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [19:59:59] 14:59 ET | in play: CVX | market filter ON (SPY 732.81 vs open 728.48 / VWAP 730.62) | trades today 0/2
+2026-12-23 [20:00:32] 15:00 ET | in play: CVX | market filter ON (SPY 732.86 vs open 728.48 / VWAP 730.68) | trades today 0/2
+2026-12-23 [20:01:05] 15:01 ET | in play: CVX | market filter ON (SPY 732.86 vs open 728.48 / VWAP 730.68) | trades today 0/2
+2026-12-23 [20:01:37] 15:01 ET | in play: CVX | market filter ON (SPY 732.86 vs open 728.48 / VWAP 730.68) | trades today 0/2
+2026-12-23 [20:02:09] NEWS [-] MSFT: UK CMA Continues Investigation into Microsoft's Business Software Ecosystem
+2026-12-23 [20:02:10] 15:02 ET | in play: CVX | market filter ON (SPY 732.86 vs open 728.48 / VWAP 730.68) | trades today 0/2
+2026-12-23 [20:02:42] 15:02 ET | in play: CVX | market filter ON (SPY 732.86 vs open 728.48 / VWAP 730.68) | trades today 0/2
+2026-12-23 [20:03:15] 15:03 ET | in play: CVX | market filter ON (SPY 732.86 vs open 728.48 / VWAP 730.68) | trades today 0/2
+2026-12-23 [20:03:47] 15:03 ET | in play: CVX | market filter ON (SPY 732.86 vs open 728.48 / VWAP 730.68) | trades today 0/2
+2026-12-23 [20:04:20] 15:04 ET | in play: CVX | market filter ON (SPY 732.86 vs open 728.48 / VWAP 730.68) | trades today 0/2
+2026-12-23 [20:04:52] 15:04 ET | in play: CVX | market filter ON (SPY 732.86 vs open 728.48 / VWAP 730.68) | trades today 0/2
+2026-12-23 [20:05:25] 15:05 ET | in play: CVX | market filter ON (SPY 732.91 vs open 728.48 / VWAP 730.71) | trades today 0/2
+2026-12-23 [20:05:57] 15:05 ET | in play: CVX | market filter ON (SPY 732.91 vs open 728.48 / VWAP 730.71) | trades today 0/2
+2026-12-23 [20:06:30] 15:06 ET | in play: CVX | market filter ON (SPY 732.91 vs open 728.48 / VWAP 730.71) | trades today 0/2
+2026-12-23 [20:07:02] 15:07 ET | in play: CVX | market filter ON (SPY 732.91 vs open 728.48 / VWAP 730.71) | trades today 0/2
+2026-12-23 [20:07:35] 15:07 ET | in play: CVX | market filter ON (SPY 732.91 vs open 728.48 / VWAP 730.71) | trades today 0/2
+2026-12-23 [20:08:07] 15:08 ET | in play: CVX | market filter ON (SPY 732.91 vs open 728.48 / VWAP 730.71) | trades today 0/2
+2026-12-23 [20:08:40] 15:08 ET | in play: CVX | market filter ON (SPY 732.91 vs open 728.48 / VWAP 730.71) | trades today 0/2
+2026-12-23 [20:09:12] 15:09 ET | in play: CVX | market filter ON (SPY 732.91 vs open 728.48 / VWAP 730.71) | trades today 0/2
+2026-12-23 [20:09:44] 15:09 ET | in play: CVX | market filter ON (SPY 732.91 vs open 728.48 / VWAP 730.71) | trades today 0/2
+2026-12-23 [20:10:17] 15:10 ET | in play: CVX | market filter ON (SPY 732.88 vs open 728.48 / VWAP 730.76) | trades today 0/2
+2026-12-23 [20:10:50] 15:10 ET | in play: CVX | market filter ON (SPY 732.88 vs open 728.48 / VWAP 730.76) | trades today 0/2
+2026-12-23 [20:11:22] 15:11 ET | in play: CVX | market filter ON (SPY 732.88 vs open 728.48 / VWAP 730.76) | trades today 0/2
+2026-12-23 [20:11:54] 15:11 ET | in play: CVX | market filter ON (SPY 732.88 vs open 728.48 / VWAP 730.76) | trades today 0/2
+2026-12-23 [20:12:27] 15:12 ET | in play: CVX | market filter ON (SPY 732.88 vs open 728.48 / VWAP 730.76) | trades today 0/2
+2026-12-23 [20:12:59] 15:12 ET | in play: CVX | market filter ON (SPY 732.88 vs open 728.48 / VWAP 730.76) | trades today 0/2
+2026-12-23 [20:13:32] 15:13 ET | in play: CVX | market filter ON (SPY 732.88 vs open 728.48 / VWAP 730.76) | trades today 0/2
+2026-12-23 [20:14:04] 15:14 ET | in play: CVX | market filter ON (SPY 732.88 vs open 728.48 / VWAP 730.76) | trades today 0/2
+2026-12-23 [20:14:37] 15:14 ET | in play: CVX | market filter ON (SPY 732.88 vs open 728.48 / VWAP 730.76) | trades today 0/2
+2026-12-23 [20:15:12] 15:15 ET | in play: CVX | market filter ON (SPY 733.18 vs open 728.48 / VWAP 730.83) | trades today 0/2
+2026-12-23 [20:15:44] 15:15 ET | in play: CVX | market filter ON (SPY 733.18 vs open 728.48 / VWAP 730.83) | trades today 0/2
+2026-12-23 [20:16:17] 15:16 ET | in play: CVX | market filter ON (SPY 733.18 vs open 728.48 / VWAP 730.83) | trades today 0/2
+2026-12-23 [20:16:49] 15:16 ET | in play: CVX | market filter ON (SPY 733.18 vs open 728.48 / VWAP 730.83) | trades today 0/2
+2026-12-23 [20:17:21] 15:17 ET | in play: CVX | market filter ON (SPY 733.18 vs open 728.48 / VWAP 730.83) | trades today 0/2
+2026-12-23 [20:17:54] 15:17 ET | in play: CVX | market filter ON (SPY 733.18 vs open 728.48 / VWAP 730.83) | trades today 0/2
+2026-12-23 [20:18:26] 15:18 ET | in play: CVX | market filter ON (SPY 733.18 vs open 728.48 / VWAP 730.83) | trades today 0/2
+2026-12-23 [20:18:59] 15:18 ET | in play: CVX | market filter ON (SPY 733.18 vs open 728.48 / VWAP 730.83) | trades today 0/2
+2026-12-23 [20:19:31] 15:19 ET | in play: CVX | market filter ON (SPY 733.18 vs open 728.48 / VWAP 730.83) | trades today 0/2
+2026-12-23 [20:20:04] 15:20 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:20:37] 15:20 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:21:09] 15:21 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:21:41] 15:21 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:22:14] 15:22 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:22:46] 15:22 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:23:19] 15:23 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:23:51] 15:23 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:24:23] 15:24 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:24:56] 15:24 ET | in play: CVX | market filter ON (SPY 733.15 vs open 728.48 / VWAP 730.89) | trades today 0/2
+2026-12-23 [20:25:28] 15:25 ET | in play: CVX | market filter ON (SPY 733.23 vs open 728.48 / VWAP 731.00) | trades today 0/2
+2026-12-23 [20:26:01] 15:25 ET | in play: CVX | market filter ON (SPY 733.23 vs open 728.48 / VWAP 731.00) | trades today 0/2
+2026-12-23 [20:26:33] 15:26 ET | in play: CVX | market filter ON (SPY 733.23 vs open 728.48 / VWAP 731.00) | trades today 0/2
+2026-12-23 [20:27:06] 15:27 ET | in play: CVX | market filter ON (SPY 733.23 vs open 728.48 / VWAP 731.00) | trades today 0/2
+2026-12-23 [20:27:38] 15:27 ET | in play: CVX | market filter ON (SPY 733.23 vs open 728.48 / VWAP 731.00) | trades today 0/2
+2026-12-23 [20:28:11] 15:28 ET | in play: CVX | market filter ON (SPY 733.23 vs open 728.48 / VWAP 731.00) | trades today 0/2
+2026-12-23 [20:28:43] 15:28 ET | in play: CVX | market filter ON (SPY 733.23 vs open 728.48 / VWAP 731.00) | trades today 0/2
+2026-12-23 [20:29:16] 15:29 ET | in play: CVX | market filter ON (SPY 733.23 vs open 728.48 / VWAP 731.00) | trades today 0/2
+2026-12-23 [20:29:48] 15:29 ET | in play: CVX | market filter ON (SPY 733.23 vs open 728.48 / VWAP 731.00) | trades today 0/2
+2026-12-23 [20:30:23] 15:30 ET | in play: CVX | market filter ON (SPY 733.12 vs open 728.48 / VWAP 731.07) | trades today 0/2
+2026-12-23 [20:30:56] 15:30 ET | in play: CVX | market filter ON (SPY 733.12 vs open 728.48 / VWAP 731.07) | trades today 0/2
+2026-12-23 [20:31:29] 15:31 ET | in play: CVX | market filter ON (SPY 733.12 vs open 728.48 / VWAP 731.07) | trades today 0/2
+2026-12-23 [20:32:02] 15:31 ET | in play: CVX | market filter ON (SPY 733.12 vs open 728.48 / VWAP 731.07) | trades today 0/2
+2026-12-23 [20:32:34] 15:32 ET | in play: CVX | market filter ON (SPY 733.12 vs open 728.48 / VWAP 731.07) | trades today 0/2
+2026-12-23 [20:33:07] 15:33 ET | in play: CVX | market filter ON (SPY 733.12 vs open 728.48 / VWAP 731.07) | trades today 0/2
+2026-12-23 [20:33:39] 15:33 ET | in play: CVX | market filter ON (SPY 733.12 vs open 728.48 / VWAP 731.07) | trades today 0/2
+2026-12-23 [20:34:12] 15:34 ET | in play: CVX | market filter ON (SPY 733.12 vs open 728.48 / VWAP 731.07) | trades today 0/2
+2026-12-23 [20:34:44] 15:34 ET | in play: CVX | market filter ON (SPY 733.12 vs open 728.48 / VWAP 731.07) | trades today 0/2
+2026-12-23 [20:35:17] 15:35 ET | in play: CVX | market filter ON (SPY 733.14 vs open 728.48 / VWAP 731.16) | trades today 0/2
+2026-12-23 [20:35:50] 15:35 ET | in play: CVX | market filter ON (SPY 733.14 vs open 728.48 / VWAP 731.16) | trades today 0/2
+2026-12-23 [20:36:22] 15:36 ET | in play: CVX | market filter ON (SPY 733.14 vs open 728.48 / VWAP 731.16) | trades today 0/2
+2026-12-23 [20:36:55] 15:36 ET | in play: CVX | market filter ON (SPY 733.14 vs open 728.48 / VWAP 731.16) | trades today 0/2
+2026-12-23 [20:37:27] 15:37 ET | in play: CVX | market filter ON (SPY 733.14 vs open 728.48 / VWAP 731.16) | trades today 0/2
+2026-12-23 [20:37:59] 15:37 ET | in play: CVX | market filter ON (SPY 733.14 vs open 728.48 / VWAP 731.16) | trades today 0/2
+2026-12-23 [20:38:32] 15:38 ET | in play: CVX | market filter ON (SPY 733.14 vs open 728.48 / VWAP 731.16) | trades today 0/2
+2026-12-23 [20:39:04] 15:39 ET | in play: CVX | market filter ON (SPY 733.14 vs open 728.48 / VWAP 731.16) | trades today 0/2
+2026-12-23 [20:39:37] 15:39 ET | in play: CVX | market filter ON (SPY 733.14 vs open 728.48 / VWAP 731.16) | trades today 0/2
+2026-12-23 [20:40:10] 15:40 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:40:43] 15:40 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:41:15] 15:41 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:41:47] 15:41 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:42:20] 15:42 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:42:52] 15:42 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:43:25] 15:43 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:43:57] 15:43 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:44:29] 15:44 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:45:03] 15:44 ET | in play: CVX | market filter ON (SPY 733.29 vs open 728.48 / VWAP 731.22) | trades today 0/2
+2026-12-23 [20:45:36] 15:45 ET | in play: CVX | market filter ON (SPY 733.00 vs open 728.48 / VWAP 731.33) | trades today 0/2
+2026-12-23 [20:46:08] 15:46 ET | in play: CVX | market filter ON (SPY 733.00 vs open 728.48 / VWAP 731.33) | trades today 0/2
+2026-12-23 [20:46:41] 15:46 ET | in play: CVX | market filter ON (SPY 733.00 vs open 728.48 / VWAP 731.33) | trades today 0/2
+2026-12-23 [20:47:13] 15:47 ET | in play: CVX | market filter ON (SPY 733.00 vs open 728.48 / VWAP 731.33) | trades today 0/2
+2026-12-23 [20:47:46] 15:47 ET | in play: CVX | market filter ON (SPY 733.00 vs open 728.48 / VWAP 731.33) | trades today 0/2
+2026-12-23 [20:48:18] 15:48 ET | in play: CVX | market filter ON (SPY 733.00 vs open 728.48 / VWAP 731.33) | trades today 0/2
+2026-12-23 [20:48:50] 15:48 ET | in play: CVX | market filter ON (SPY 733.00 vs open 728.48 / VWAP 731.33) | trades today 0/2
+2026-12-23 [20:49:24] 15:49 ET | in play: CVX | market filter ON (SPY 733.00 vs open 728.48 / VWAP 731.33) | trades today 0/2
+2026-12-23 [20:49:56] 15:49 ET | in play: CVX | market filter ON (SPY 733.00 vs open 728.48 / VWAP 731.33) | trades today 0/2
+2026-12-23 [21:00:19] Market closed. Next open: 2026-12-24 09:30 ET
+2026-12-23 [21:00:19] No more trading today. Shutting down until the next scheduled start.
