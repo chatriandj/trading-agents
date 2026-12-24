@@ -18074,3 +18074,53 @@ TimeoutError: The read operation timed out
 2026-12-23 [21:26:12] Connected (strategy v2: stocks in play). Paper equity 100,300.25 | bot budget 10,000 | $50 risk per trade
 2026-12-23 [21:26:13] Market closed. Next open: 2026-12-24 09:30 ET
 2026-12-23 [21:26:13] No more trading today. Shutting down until the next scheduled start.
+2026-12-24 [17:39:50] Connected (strategy v2: stocks in play). Paper equity 100,300.25 | bot budget 10,000 | $50 risk per trade
+2026-12-24 [17:39:51] NEWS [ ] NVDA: NVIDIA Joins Frontier Model Forum
+2026-12-24 [17:39:51] NEWS [ ] NVDA: Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips
+2026-12-24 [17:39:51] NEWS [ ] MU: Micron Technology Completes $200 Million Equity Investment in Wolfspeed
+2026-12-24 [17:39:51] NEWS [ ] NVDA: Tigress Financial Partners Adjusts NVIDIA Price Target
+2026-12-24 [17:39:51] NEWS [-] META: Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns
+2026-12-24 [17:39:51] NEWS [ ] META: Meta Platforms COO Javier Olivan Sells Shares Worth Over $1 Million
+2026-12-24 [17:39:51] NEWS [-] NVDA: NVIDIA Chips Involved in Singapore Criminal Proceeds Case
+2026-12-24 [17:39:51] NEWS [ ] AMZN: Amazon Declines to Release Film About OpenAI Amid Growing Business Ties
+2026-12-24 [17:39:51] NEWS [ ] MU: Micron Extends Long-Term Memory Supply Agreements to Seven Years
+2026-12-24 [17:39:51] NEWS [ ] MU: Micron Director Executes Insider Stock Sale
+2026-12-24 [17:39:51] NEWS [ ] AVGO: Broadcom Executives Report Insider Stock Sales
+2026-12-24 [17:39:51] NEWS [ ] NVDA: Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order
+2026-12-24 [17:39:51] NEWS [ ] TSLA: Tesla Delivers First Cybercab to Private Customer
+2026-12-24 [17:39:51] NEWS [ ] SHOP: Shopify Expands AI Integration by Opening Platform Capabilities to Third-Party Agents
+2026-12-24 [17:39:51] NEWS [ ] AMZN: Cosmos Health Subsidiary Assigned Reseller Role in Amazon Brand Registry
+2026-12-24 [17:39:51] NEWS [-] MSFT: UK CMA Continues Investigation into Microsoft's Business Software Ecosystem
+2026-12-24 [17:39:51] NEWS [ ] COIN: Coinbase Adds Dawn (DAWN) to Its Listing Roadmap
+2026-12-24 [17:39:51] NEWS [+] META: UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan
+2026-12-24 [17:39:51] NEWS [ ] HOOD: Robinhood Discloses Performance-Based Stock Incentive Package for CEO Vlad Tenev
+2026-12-24 [17:39:51] NEWS [ ] HOOD: Needham Adjusts Price Target on Robinhood Markets to $102 From $105
+2026-12-24 [17:39:51] NEWS [ ] NKE: Nike Confirms Athlete Association Status
+2026-12-24 [17:39:51] NEWS [ ] XOM: ExxonMobil to Sell 70% Stake in Southwest Crete Offshore Block to Hellenic Energy
+2026-12-24 [17:39:51] NEWS [ ] BA: Qatar Airways Cargo Takes Delivery of New Boeing 777 Freighter
+2026-12-24 [17:39:51] NEWS [ ] BA: Vietjet Australia Receives First Boeing 737-8 Aircraft
+2026-12-24 [17:39:51] NEWS [ ] LCID: Weiss Ratings Reiterates 'Sell' Rating on Lucid Group
+2026-12-24 [17:39:51] NEWS [ ] COST: Costco Wholesale Insider Executes Share Sale
+2026-12-24 [17:40:03] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-24 [17:40:03] Scanner: today's stocks in play: HOOD 2.8x
+2026-12-24 [17:40:04] 12:39 ET | in play: HOOD | market filter ON (SPY 739.78 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [17:40:36] 12:40 ET | in play: HOOD | market filter ON (SPY 739.52 vs open 736.66 / VWAP 739.30) | trades today 0/2
+2026-12-24 [17:41:08] 12:41 ET | in play: HOOD | market filter ON (SPY 739.52 vs open 736.66 / VWAP 739.30) | trades today 0/2
+2026-12-24 [17:41:40] 12:41 ET | in play: HOOD | market filter ON (SPY 739.52 vs open 736.66 / VWAP 739.30) | trades today 0/2
+2026-12-24 [17:42:12] 12:42 ET | in play: HOOD | market filter ON (SPY 739.52 vs open 736.66 / VWAP 739.30) | trades today 0/2
+2026-12-24 [17:42:43] 12:42 ET | in play: HOOD | market filter ON (SPY 739.52 vs open 736.66 / VWAP 739.30) | trades today 0/2
+2026-12-24 [17:43:15] 12:43 ET | in play: HOOD | market filter ON (SPY 739.52 vs open 736.66 / VWAP 739.30) | trades today 0/2
+2026-12-24 [17:43:47] 12:43 ET | in play: HOOD | market filter ON (SPY 739.52 vs open 736.66 / VWAP 739.30) | trades today 0/2
+2026-12-24 [17:44:19] 12:44 ET | in play: HOOD | market filter ON (SPY 739.52 vs open 736.66 / VWAP 739.30) | trades today 0/2
+2026-12-24 [17:44:50] 12:44 ET | in play: HOOD | market filter ON (SPY 739.52 vs open 736.66 / VWAP 739.30) | trades today 0/2
+2026-12-24 [17:45:23] 12:45 ET | in play: HOOD | market filter off (SPY 739.13 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [17:45:54] 12:45 ET | in play: HOOD | market filter off (SPY 739.13 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [17:46:26] 12:46 ET | in play: HOOD | market filter off (SPY 739.13 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [17:46:58] 12:46 ET | in play: HOOD | market filter off (SPY 739.13 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [17:47:30] 12:47 ET | in play: HOOD | market filter off (SPY 739.13 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [17:48:02] 12:48 ET | in play: HOOD | market filter off (SPY 739.13 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [17:48:34] 12:48 ET | in play: HOOD | market filter off (SPY 739.13 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [17:49:06] 12:49 ET | in play: HOOD | market filter off (SPY 739.13 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [17:49:38] 12:49 ET | in play: HOOD | market filter off (SPY 739.13 vs open 736.66 / VWAP 739.29) | trades today 0/2
+2026-12-24 [18:00:28] Market closed. Next open: 2026-12-28 09:30 ET
+2026-12-24 [18:00:28] No more trading today. Shutting down until the next scheduled start.
