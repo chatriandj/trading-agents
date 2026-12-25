@@ -1,13 +1,16 @@
 name: Trading bot
 
-# GitHub's scheduled starts often run 1-2+ hours late, so the first run is scheduled hours
-# before the 9:30 ET open (11:05 UTC = 6:05 ET in winter, 7:05 ET in summer). The bot waits
+# GitHub's scheduled starts run late: usually 1-2 hours, but 5-7 hours on Dec 22-24 2026, which
+# missed the whole morning. So the first run is scheduled 7+ hours before the 9:30 ET open
+# (06:05 UTC = 1:05 ET in winter, 2:05 ET in summer). The bot waits
 # for the open, trades, and just before GitHub's 6-hour job limit it starts the next run itself
 # (workflow_dispatch starts within about a minute), so the whole session is covered.
 # The later schedules are only backups in case a run fails to start; the concurrency group
 # makes them wait, and a run that starts after the close just exits.
 on:
   schedule:
+    - cron: "5 6 * * 1-5"
+    - cron: "35 8 * * 1-5"
     - cron: "5 11 * * 1-5"
     - cron: "35 12 * * 1-5"
     - cron: "30 16 * * 1-5"
@@ -49,3 +52,28 @@ jobs:
       - name: Save the log and dashboard to the repo
         if: always()
         run: bash scripts/save_logs.sh
+
+  # If GitHub's machine dies mid-run ("The hosted runner lost communication with the server",
+  # Dec 23 2026), nothing in the job above can react. This job runs on a fresh machine and
+  # starts the bot again. It gives up after 3 failed runs in a day so a real bug can't loop.
+  # On restart the bot recounts today's trades from Alpaca and skips breakouts it missed.
+  recover:
+    needs: trade
+    if: success()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start the bot again
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          earlier=$(gh run list --workflow trading-bot.yml --status failure --created ">=$(date -u +%F)" --json databaseId --jq length)
+          echo "Earlier failed runs today: $earlier"
+          if [ "$earlier" -ge 2 ]; then
+            echo "::error::3 failed runs today, not restarting again. The bot needs a look."
+            exit 1
+          fi
+          gh workflow run trading-bot.yml --ref main
+          echo "Started a new run."
