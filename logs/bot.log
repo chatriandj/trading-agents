@@ -18133,3 +18133,6 @@ TimeoutError: The read operation timed out
 2026-12-25 [17:39:20] Connected (strategy v2: stocks in play). Paper equity 100,300.25 | bot budget 10,000 | $50 risk per trade
 2026-12-25 [17:39:20] Market closed. Next open: 2026-12-28 09:30 ET
 2026-12-25 [17:39:20] No more trading today. Shutting down until the next scheduled start.
+2026-12-25 [18:18:47] Connected (strategy v2: stocks in play). Paper equity 100,300.25 | bot budget 10,000 | $50 risk per trade
+2026-12-25 [18:18:49] Market closed. Next open: 2026-12-28 09:30 ET
+2026-12-25 [18:18:49] No more trading today. Shutting down until the next scheduled start.
