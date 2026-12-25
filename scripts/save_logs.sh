@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 # Commits the bot's log and dashboard and pushes them, even if another run pushed first.
 set -u
+# This script pushes to main, so a run started from another branch must not save (it would merge that branch into main).
+if [ "${GITHUB_REF_NAME:-main}" != "main" ]; then
+  echo "Not on main, not saving."
+  exit 0
+fi
 git config user.name "trading-bot"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 git add logs docs/index.html 2>/dev/null || true
