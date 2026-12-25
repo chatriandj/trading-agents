@@ -59,7 +59,7 @@ jobs:
   # On restart the bot recounts today's trades from Alpaca and skips breakouts it missed.
   recover:
     needs: trade
-    if: success()
+    if: failure()
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
