@@ -19461,3 +19461,99 @@ TimeoutError: The read operation timed out
 2026-12-29 [20:19:02] 15:19 ET | in play: none | market filter off (SPY 735.97 vs open 737.64 / VWAP 736.22) | trades today 0/2
 2026-12-29 [20:19:32] Reached the 340-minute run limit.
 2026-12-29 [20:19:33] Relay: started the next run (HTTP 204). It picks up as soon as this one exits.
+2026-12-29 [20:19:47] Connected (strategy v2: stocks in play). Paper equity 100,300.25 | bot budget 10,000 | $50 risk per trade
+2026-12-29 [20:19:48] NEWS [ ] AAPL: Apple Announces New Year's Promotion in Japan Featuring Limited-Edition AirTags
+2026-12-29 [20:19:48] NEWS [-] COIN: Federal Judge Halts Single-Stock Perpetuals Trading on Coinbase
+2026-12-29 [20:19:48] NEWS [ ] META: Meta CEO to Testify Before U.S. House Panel on AI
+2026-12-29 [20:19:48] NEWS [ ] NVDA: Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment
+2026-12-29 [20:19:48] NEWS [ ] SOFI: SoFi Securities LLC Announces Monthly Distributions for SoFi Social 50 Income ETF (SFYI)
+2026-12-29 [20:19:48] NEWS [ ] CRM: Dark Matter Technologies Announces Integration Between Salesforce and Empower LOS
+2026-12-29 [20:19:48] NEWS [ ] COIN: BTIG Lowers Coinbase Global Price Target to $170
+2026-12-29 [20:19:48] NEWS [ ] META: Kingdom Holding Sells Stakes in Meta Platforms, Inc. and Other Global Companies for $2.07 Billion
+2026-12-29 [20:19:48] NEWS [ ] TSLA: NHTSA Opens Engineering Analysis into Tesla Door Handles
+2026-12-29 [20:19:48] NEWS [ ] TSLA: Judge Closes Tesla-Musk SEC Settlement Fund
+2026-12-29 [20:19:48] NEWS [ ] UBER: Kingdom Holding Company Divests Stake in Uber Technologies, Inc.
+2026-12-29 [20:19:48] NEWS [ ] AVGO: Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs
+2026-12-29 [20:19:48] NEWS [ ] CRM: Salesforce CEO Marc Benioff Uses AI Agent to Unfollow Accounts on X
+2026-12-29 [20:19:48] NEWS [ ] META: Higgsfield Integrates Meta's 'Muse Video 2' Model
+2026-12-29 [20:19:48] NEWS [ ] SMCI: Super Micro Computer Linked to Singapore Criminal Proceedings Against Megaspeed
+2026-12-29 [20:19:48] NEWS [ ] UBER: Upcoming Bellwether Trial Set for Uber Passenger Sexual Assault Litigation
+2026-12-29 [20:19:48] NEWS [-] AAPL: Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy
+2026-12-29 [20:19:48] NEWS [ ] WMT: States Reportedly Considering Fines Against Walmart and Amazon Over Low-Wage Worker Medicaid Usage
+2026-12-29 [20:19:48] NEWS [ ] COST: John Lee Hooker Legacy Spirits Launches Bourbon at Costco
+2026-12-29 [20:19:48] NEWS [ ] COST: TRIP Calming Drinks Launches Nationally at Costco
+2026-12-29 [20:19:48] NEWS [+] RIVN: Volkswagen to Utilize Rivian Software Architecture for Upcoming ID.Up EV
+2026-12-29 [20:19:48] NEWS [ ] F: Ford Motor Company to Present 'The Drive Home VIII' Heritage Tour
+2026-12-29 [20:19:48] NEWS [ ] NKE: Nike Launches 'Year of the Sheep' Chinese New Year Campaign
+2026-12-29 [20:19:48] NEWS [ ] RIVN: Rivian Commercial Van Outfitted as Ice Cream Truck
+2026-12-29 [20:19:48] NEWS [ ] XOM: TD Cowen Adjusts Price Target on Exxon Mobil
+2026-12-29 [20:19:48] NEWS [ ] JPM: JPMorgan Chase Facilitates $747 Million Payment for Zain to Syria
+2026-12-29 [20:19:48] NEWS [+] CVX: Chevron Sets Record for Venezuelan Oil Exports in November
+2026-12-29 [20:19:48] NEWS [ ] JPM: JPMorgan Chase Decreases Holdings in Liontown Resources
+2026-12-29 [20:19:48] NEWS [ ] CVX: President Trump Publicly Criticizes Chevron CEO Mike Wirth
+2026-12-29 [20:19:48] NEWS [ ] RIVN: Rivian Automotive Surpassed in 2027 Consumer Reports Owner Satisfaction Survey
+2026-12-29 [20:19:48] NEWS [ ] GM: General Motors Reaches $52.5 Million Settlement with Texas Attorney General
+2026-12-29 [20:19:48] NEWS [+] DIS: Reports Link Disney to Potential DAZN Partnership or Acquisition
+2026-12-29 [20:19:48] NEWS [ ] WMT: Appellate Court Reinstates $6.2 Million Jury Award Against Walmart
+2026-12-29 [20:19:56] Scanner: loaded 10-day opening volume for 40 stocks.
+2026-12-29 [20:19:57] Scanner: today's stocks in play: none (no stock hit 2.5x)
+2026-12-29 [20:19:57] 15:19 ET | in play: none | market filter off (SPY 735.97 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:20:28] 15:20 ET | in play: none | market filter off (SPY 736.25 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:21:00] 15:20 ET | in play: none | market filter off (SPY 736.25 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:21:32] 15:21 ET | in play: none | market filter off (SPY 736.25 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:22:04] 15:22 ET | in play: none | market filter off (SPY 736.25 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:22:35] 15:22 ET | in play: none | market filter off (SPY 736.25 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:23:07] 15:23 ET | in play: none | market filter off (SPY 736.25 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:23:39] 15:23 ET | in play: none | market filter off (SPY 736.25 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:24:10] 15:24 ET | in play: none | market filter off (SPY 736.25 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:24:42] 15:24 ET | in play: none | market filter off (SPY 736.25 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:25:13] 15:25 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:25:45] 15:25 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:26:17] 15:26 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:26:49] 15:26 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:27:21] 15:27 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:27:52] 15:27 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:28:24] 15:28 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:28:55] 15:28 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:29:27] 15:29 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:29:59] 15:29 ET | in play: none | market filter off (SPY 736.17 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:30:30] 15:30 ET | in play: none | market filter off (SPY 736.24 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:31:02] 15:31 ET | in play: none | market filter off (SPY 736.24 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:31:33] 15:31 ET | in play: none | market filter off (SPY 736.24 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:32:05] 15:32 ET | in play: none | market filter off (SPY 736.24 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:32:37] 15:32 ET | in play: none | market filter off (SPY 736.24 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:33:08] 15:33 ET | in play: none | market filter off (SPY 736.24 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:33:40] 15:33 ET | in play: none | market filter off (SPY 736.24 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:34:12] 15:34 ET | in play: none | market filter off (SPY 736.24 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:34:43] 15:34 ET | in play: none | market filter off (SPY 736.24 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:35:15] 15:35 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:35:47] 15:35 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:36:19] 15:36 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:36:50] 15:36 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:37:22] 15:37 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:37:53] 15:37 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:38:25] 15:38 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:38:57] 15:38 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:39:28] 15:39 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:40:00] 15:39 ET | in play: none | market filter off (SPY 736.44 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:40:32] 15:40 ET | in play: none | market filter off (SPY 736.18 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:41:03] 15:41 ET | in play: none | market filter off (SPY 736.18 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:41:35] 15:41 ET | in play: none | market filter off (SPY 736.18 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:42:07] 15:42 ET | in play: none | market filter off (SPY 736.18 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:42:38] 15:42 ET | in play: none | market filter off (SPY 736.18 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:43:10] 15:43 ET | in play: none | market filter off (SPY 736.18 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:43:41] 15:43 ET | in play: none | market filter off (SPY 736.18 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:44:13] 15:44 ET | in play: none | market filter off (SPY 736.18 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:44:44] 15:44 ET | in play: none | market filter off (SPY 736.18 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:45:16] 15:45 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:45:48] 15:45 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:46:19] 15:46 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:46:51] 15:46 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:47:22] 15:47 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:47:54] 15:47 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:48:26] 15:48 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:48:57] 15:48 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:49:29] 15:49 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [20:50:01] 15:49 ET | in play: none | market filter off (SPY 736.15 vs open 737.64 / VWAP 736.22) | trades today 0/2
+2026-12-29 [21:00:15] Market closed. Next open: 2026-12-30 09:30 ET
+2026-12-29 [21:00:15] No more trading today. Shutting down until the next scheduled start.
